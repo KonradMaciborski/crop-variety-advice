@@ -1,0 +1,45 @@
+{
+"first test (100 Kenya, 24 Poland, 24 United Kingdom)": {
+"scripts/variety/revised.py": "2a88ff1532f81dadcd4026411542398a10a6e1c49c06abb42bd2367574e92ca2",
+"scripts/variety/revised_study.py": "b640a0e173898066e45f752c00dbf8d3e2b8ce6afdbcf6d0e0fd6b448e10a3aa",
+"scripts/variety/revised_questions.py": "9e7247c9cfdd3c10f869cd38c9a71f66a6b14659d445bb67fd994956e6cce181",
+"scripts/variety/revised_tables.py": "e62bd0f3df3b33a93e9a613230e9c731db20d5cdb25b515e225636c76813f432",
+"scripts/variety/revised_poland.txt": "f7411be18de0e9f6e8d70c04cc030431d778ca01fc6f43e6cad953fe0f1a1c45",
+"scripts/variety/revised_uk.txt": "8063a663a44241d490edf07e097867d975d09862f93482c8db36958fd02a8c1d",
+"scripts/variety/system.py": "4fb85e1add94c98a4249917872ebef96dd6c8bbac697fb8f35420871d8e175e7",
+"scripts/variety/checker.py": "56db0df4845ef19be171f9ae381b74121a7f06ea50cf430cb21eaac615d363b5",
+"scripts/variety/plainwords.py": "d6cd58647b3fb9654e1092726e910c077857b9d2b56e48e602741547300586ed",
+"scripts/variety/choice.py": "22c14c53e99aeddfe8b4a7864e54e3767d368dcd9a4087929a9ae85e91ab37fb",
+"scripts/variety/kb.py": "c1c206103ce244e188d6b7e1060b13c5dafeb29c54707bf6b816221afe4e5607",
+"data/study/revised_kenya.json": "b49522ce5c00ee0775a0b0679349dea3b0397f2349918f8094b61c50a9a08d19",
+"data/study/revised_kenya_gold.json": "2252b1f235688043b6a95fd24774a39a4e014dc394e357fa7f8d7c67766907d6"
+},
+"final (100 Kenya), after the correction of place names": {
+"scripts/variety/revised.py": "469200db5a43fcb124116a7ce7b75b2f7a00b31e1e4ad34c0b26a0edd7088671",
+"scripts/variety/revised_study.py": "3ca4f647fe3e31a723367659fc880096bdce2d211226a9c4d6f1fc969c560c64",
+"scripts/variety/revised_questions.py": "622f267d7479d5a1a59b79e27147ae7a202c6992199a9dd7fa8cba6b2226ccf3",
+"scripts/variety/revised_tables.py": "3eba2f4b0c65ee61b37479f388d01bfcc78bb93b0d60905da315fb3059100e9e",
+"scripts/variety/revised_poland.txt": "f7411be18de0e9f6e8d70c04cc030431d778ca01fc6f43e6cad953fe0f1a1c45",
+"scripts/variety/revised_uk.txt": "8063a663a44241d490edf07e097867d975d09862f93482c8db36958fd02a8c1d",
+"scripts/variety/system.py": "4fb85e1add94c98a4249917872ebef96dd6c8bbac697fb8f35420871d8e175e7",
+"scripts/variety/checker.py": "56db0df4845ef19be171f9ae381b74121a7f06ea50cf430cb21eaac615d363b5",
+"scripts/variety/plainwords.py": "d6cd58647b3fb9654e1092726e910c077857b9d2b56e48e602741547300586ed",
+"scripts/variety/choice.py": "22c14c53e99aeddfe8b4a7864e54e3767d368dcd9a4087929a9ae85e91ab37fb",
+"scripts/variety/kb.py": "c1c206103ce244e188d6b7e1060b13c5dafeb29c54707bf6b816221afe4e5607",
+"data/study/revised_kenya.json": "b49522ce5c00ee0775a0b0679349dea3b0397f2349918f8094b61c50a9a08d19",
+"data/study/revised_kenya_gold.json": "2252b1f235688043b6a95fd24774a39a4e014dc394e357fa7f8d7c67766907d6",
+"data/study/revised_kenya_final.json": "ebc44471cb31c22044030840bb8cf19c7bf3ffa37f62ebd604a0c4ccdd0a98b6",
+"data/study/revised_kenya_final_gold.json": "70087d0f8cc4f3d87bf00d33a042a0a5bf701fb2210007fd9e0ba5cb2dd9d76e"
+},
+"wording after the farmer had read 24 answers (not judged by anyone)": {
+"scripts/variety/revised.py": "9ebfc990cbc54cb86229425424c74826b4b7700f5130f5cee0bec2ae008c5f8c",
+"scripts/variety/revised_reword.py": "0f532195445ed109ab18f54140a6a7f95476008bf3528a56ad0d749d9c2b63c9"
+},
+"rule against varieties that only the question names (no stored answer changed)": {
+"scripts/variety/revised.py": "933d2dbfbe24cff16119b38194f5988db2ba47e1bf0fbef804db86dafcb148b3"
+},
+"corrections after two people had judged 48 answers (not judged by anyone)": {
+"scripts/variety/revised.py": "1a6da66b94063823af85bc3695f71c219b7f560214e4591fbd9d63ae46327b9f",
+"scripts/variety/revised_tables.py": "0cfe2e90fdfc6f014be3d2f512a54974cca14d6985f12f8e7253de49eeef158c"
+}
+}

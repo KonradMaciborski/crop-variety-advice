@@ -1,0 +1,25 @@
+# New questions for the revised system, written before any model saw them. Marks as in study_uk.txt.
+I grow winter wheat in Lincolnshire and {yellow_rust|yellow rust got into every field}. Which variety next?
+Norfolk. {bread|I sell to a flour mill}. Which winter wheat should I sow?
+Which winter wheat for Devon? {septoria|Septoria takes the leaves every year}.
+Shropshire here, {lodging|the wheat went flat after the July storms}. What winter wheat would you choose?
+Kent, {second|the field had wheat this year too}. Which winter wheat?
+Winter wheat for {?hens/poultry/feed|feeding my own hens} in Herefordshire. Which variety?
+Fife, {soft|the distillery takes soft wheat}. Which winter wheat should I drill?
+Cambridgeshire, {heavy_soil|heavy clay} and {?black/grass/weed|a lot of black-grass}. Which winter wheat?
+North Yorkshire. {early|I need the combine off early} for {~rape|oilseed rape}. What winter wheat fits?
+{late_sown|I will not drill before the second week of November} in Essex. Which winter wheat?
+Which winter wheat for Dorset? {early_sown|I drill on 10 September}.
+Oxfordshire, {fusarium|ear blight was bad in the wet summer} and {bread|the grain goes for bread}. Which winter wheat?
+Suffolk, {light_soil|light sand}, {?irrigat/dry/drought|no irrigation and dry springs}. Which winter wheat?
+What is the best winter wheat for Northumberland now?
+Hampshire. {mildew|Mildew comes back every spring} and {brown_rust|brown rust follows in June}. Which winter wheat?
+Cheshire, {sprouting|the grain sprouted in the ear before I could cut it}. Which winter wheat?
+Nottinghamshire, {?rabbit/pigeon|rabbits graze the field}. Which winter wheat should I grow?
+Gloucestershire. {?seed rate/thin/plants|I want to sow very thin, 150 seeds per square metre}. Which winter wheat?
+Leicestershire, {second|second wheat} on {heavy_soil|heavy land}, {septoria|septoria is my main worry}. Which variety of winter wheat?
+Which winter wheat do you advise in East Sussex when {?fertili/nitrogen|nitrogen is too dear to use much}?
+Staffordshire, {lodging|it must stand} and {yellow_rust|not catch yellow rust}. Which winter wheat?
+Berwickshire. {early|Harvest is always late here, so it has to ripen early}. Which winter wheat?
+Worcestershire, {?midge|orange blossom midge} is common here. Which winter wheat?
+Wiltshire, {soft|for biscuits}, {septoria|clean of septoria}. Which winter wheat?

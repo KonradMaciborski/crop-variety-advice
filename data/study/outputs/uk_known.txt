@@ -1,0 +1,95 @@
+pairs of crop and harvest whose list has a ratio: {'winter_wheat': '17 of 22, from 2010', 'winter_barley': '17 of 22, from 2010', 'spring_barley': '18 of 23, from 2009'} together 52 of 67
+the ratios used: {2003: None, 2004: None, 2005: None, 2006: None, 2007: None, 2008: 0.679, 2009: 0.748, 2010: 0.761, 2011: 0.791, 2012: 0.796, 2013: 0.797, 2014: 0.788, 2015: 0.775, 2016: 0.768, 2017: 0.778, 2018: 0.778, 2019: 0.789, 2020: 0.794, 2021: 0.796, 2022: 0.802, 2023: 0.819, 2024: 0.814, 2025: 0.803, 2026: 0.803}
+== all pairs, 1 requirement(s), 67 pairs
+   w 0.5: uses the costs +0.25787, keeps every +0.17032, yield alone +0.25672, SAW (0.9) +0.25789, TOPSIS (1.0) +0.25677
+   w 1: uses the costs +0.23034, keeps every +0.16896, yield alone +0.23107, SAW (0.85) +0.23704, TOPSIS (0.95) +0.23474
+   w 2: uses the costs +0.19261, keeps every +0.16622, yield alone +0.17978, SAW (0.85) +0.19722, TOPSIS (0.9) +0.19547
+   w 3: uses the costs +0.17366, keeps every +0.16348, yield alone +0.12848, SAW (0.75) +0.16229, TOPSIS (0.8) +0.16064
+   w 4: uses the costs +0.16287, keeps every +0.16075, yield alone +0.07718, SAW (0.7) +0.13431, TOPSIS (0.75) +0.13505
+   w 6: uses the costs +0.15166, keeps every +0.15528, yield alone -0.02541, SAW (0.55) +0.09294, TOPSIS (0.6) +0.09818
+   at the mean rating of the system, SAW: system rating 0.7822, gain 0.17169 | SAW gain 0.21741, difference +0.04572 t/ha | weights 0.6 (rating 0.7937, gain 0.21165) and 0.65 (rating 0.7634, gain 0.22682)
+   at the mean rating of the system, TOPSIS: system rating 0.7822, gain 0.17169 | TOPSIS gain 0.21484, difference +0.04315 t/ha | weights 0.65 (rating 0.7891, gain 0.21158) and 0.7 (rating 0.7719, gain 0.21978)
+== all pairs, 2 requirement(s), 67 pairs
+   w 0.5: uses the costs +0.23152, keeps every +0.08357, yield alone +0.23070, SAW (0.85) +0.23635, TOPSIS (0.95) +0.23844
+   w 1: uses the costs +0.17935, keeps every +0.07786, yield alone +0.17995, SAW (0.8) +0.19065, TOPSIS (0.95) +0.19180
+   w 2: uses the costs +0.10494, keeps every +0.06646, yield alone +0.07844, SAW (0.75) +0.10716, TOPSIS (0.85) +0.10637
+   w 3: uses the costs +0.06911, keeps every +0.05505, yield alone -0.02307, SAW (0.6) +0.03975, TOPSIS (0.6) +0.04157
+   w 4: uses the costs +0.04388, keeps every +0.04364, yield alone -0.12458, SAW (0.5) -0.01613, TOPSIS (0.5) -0.01204
+   w 6: uses the costs +0.01326, keeps every +0.02083, yield alone -0.32760, SAW (0.3) -0.10688, TOPSIS (0.3) -0.10311
+   at the mean rating of the system, SAW: system rating 0.7600, gain 0.08927 | SAW gain 0.16459, difference +0.07532 t/ha | weights 0.4 (rating 0.7619, gain 0.16255) and 0.45 (rating 0.7444, gain 0.18135)
+   at the mean rating of the system, TOPSIS: system rating 0.7600, gain 0.08927 | TOPSIS gain 0.16225, difference +0.07297 t/ha | weights 0.4 (rating 0.7665, gain 0.15366) and 0.45 (rating 0.7551, gain 0.16866)
+== all pairs, 3 requirement(s), 67 pairs
+   w 0.5: uses the costs +0.20158, keeps every +0.02879, yield alone +0.20359, SAW (0.8) +0.21315, TOPSIS (0.95) +0.21384
+   w 1: uses the costs +0.12975, keeps every +0.01461, yield alone +0.12954, SAW (0.75) +0.14513, TOPSIS (0.9) +0.14485
+   w 2: uses the costs +0.02768, keeps every -0.01375, yield alone -0.01856, SAW (0.55) +0.02175, TOPSIS (0.65) +0.01923
+   w 3: uses the costs -0.02923, keeps every -0.04212, yield alone -0.16667, SAW (0.45) -0.07734, TOPSIS (0.5) -0.07914
+   w 4: uses the costs -0.07074, keeps every -0.07048, yield alone -0.31478, SAW (0.35) -0.16451, TOPSIS (0.4) -0.16439
+   w 6: uses the costs -0.13472, keeps every -0.12721, yield alone -0.61099, SAW (0.25) -0.32007, TOPSIS (0.3) -0.31934
+   at the mean rating of the system, SAW: system rating 0.7365, gain 0.04297 | SAW gain 0.13008, difference +0.08711 t/ha | weights 0.25 (rating 0.7427, gain 0.11821) and 0.3 (rating 0.7315, gain 0.13975)
+   at the mean rating of the system, TOPSIS: system rating 0.7365, gain 0.04297 | TOPSIS gain 0.12465, difference +0.08168 t/ha | weights 0.25 (rating 0.7423, gain 0.11307) and 0.3 (rating 0.7339, gain 0.13000)
+== pairs with a ratio, 1 requirement(s), 52 pairs
+   w 0.5: uses the costs +0.25502, keeps every +0.17455, yield alone +0.25224, SAW (0.9) +0.25941, TOPSIS (0.95) +0.25720
+   w 1: uses the costs +0.22728, keeps every +0.17278, yield alone +0.22584, SAW (0.85) +0.23893, TOPSIS (0.95) +0.23551
+   w 2: uses the costs +0.19121, keeps every +0.16926, yield alone +0.17302, SAW (0.85) +0.19804, TOPSIS (0.9) +0.19638
+   w 3: uses the costs +0.17324, keeps every +0.16573, yield alone +0.12020, SAW (0.7) +0.16274, TOPSIS (0.8) +0.16111
+   w 4: uses the costs +0.16343, keeps every +0.16221, yield alone +0.06738, SAW (0.7) +0.13384, TOPSIS (0.75) +0.13431
+   w 6: uses the costs +0.15165, keeps every +0.15516, yield alone -0.03825, SAW (0.55) +0.08847, TOPSIS (0.6) +0.09362
+   at the mean rating of the system, SAW: system rating 0.7757, gain 0.17631 | SAW gain 0.22359, difference +0.04728 t/ha | weights 0.6 (rating 0.7928, gain 0.21389) and 0.65 (rating 0.7624, gain 0.23113)
+   at the mean rating of the system, TOPSIS: system rating 0.7757, gain 0.17631 | TOPSIS gain 0.22137, difference +0.04506 t/ha | weights 0.65 (rating 0.7894, gain 0.21455) and 0.7 (rating 0.7722, gain 0.22311)
+== pairs with a ratio, 2 requirement(s), 52 pairs
+   w 0.5: uses the costs +0.22946, keeps every +0.08355, yield alone +0.22567, SAW (0.85) +0.23721, TOPSIS (0.95) +0.23848
+   w 1: uses the costs +0.17657, keeps every +0.07718, yield alone +0.17342, SAW (0.8) +0.19133, TOPSIS (0.95) +0.19098
+   w 2: uses the costs +0.10419, keeps every +0.06445, yield alone +0.06892, SAW (0.75) +0.10596, TOPSIS (0.8) +0.10551
+   w 3: uses the costs +0.06949, keeps every +0.05172, yield alone -0.03557, SAW (0.55) +0.03604, TOPSIS (0.6) +0.03808
+   w 4: uses the costs +0.04373, keeps every +0.03899, yield alone -0.14007, SAW (0.5) -0.02151, TOPSIS (0.5) -0.01793
+   w 6: uses the costs +0.00840, keeps every +0.01352, yield alone -0.34906, SAW (0.3) -0.11719, TOPSIS (0.3) -0.11385
+   at the mean rating of the system, SAW: system rating 0.7573, gain 0.08991 | SAW gain 0.17096, difference +0.08105 t/ha | weights 0.4 (rating 0.7634, gain 0.16419) and 0.45 (rating 0.7458, gain 0.18391)
+   at the mean rating of the system, TOPSIS: system rating 0.7573, gain 0.08991 | TOPSIS gain 0.16854, difference +0.07863 t/ha | weights 0.4 (rating 0.7673, gain 0.15544) and 0.45 (rating 0.7558, gain 0.17058)
+== pairs with a ratio, 3 requirement(s), 52 pairs
+   w 0.5: uses the costs +0.19971, keeps every +0.02669, yield alone +0.19786, SAW (0.8) +0.21352, TOPSIS (0.9) +0.21294
+   w 1: uses the costs +0.12736, keeps every +0.01172, yield alone +0.12181, SAW (0.75) +0.14422, TOPSIS (0.85) +0.14371
+   w 2: uses the costs +0.02843, keeps every -0.01821, yield alone -0.03029, SAW (0.55) +0.01801, TOPSIS (0.7) +0.01564
+   w 3: uses the costs -0.02880, keeps every -0.04814, yield alone -0.18240, SAW (0.45) -0.08348, TOPSIS (0.45) -0.08526
+   w 4: uses the costs -0.07156, keeps every -0.07807, yield alone -0.33450, SAW (0.35) -0.17362, TOPSIS (0.4) -0.17297
+   w 6: uses the costs -0.14116, keeps every -0.13794, yield alone -0.63870, SAW (0.3) -0.33466, TOPSIS (0.3) -0.33314
+   at the mean rating of the system, SAW: system rating 0.7363, gain 0.04165 | SAW gain 0.13582, difference +0.09417 t/ha | weights 0.25 (rating 0.7463, gain 0.11601) and 0.3 (rating 0.7348, gain 0.13891)
+   at the mean rating of the system, TOPSIS: system rating 0.7363, gain 0.04165 | TOPSIS gain 0.13105, difference +0.08939 t/ha | weights 0.3 (rating 0.7366, gain 0.13059) and 0.35 (rating 0.7267, gain 0.14791)
+== pairs without a ratio, 1 requirement(s), 15 pairs
+   w 0.5: uses the costs +0.26776, keeps every +0.15569, yield alone +0.27223, SAW (1.0) +0.27243, TOPSIS (1.0) +0.27243
+   w 1: uses the costs +0.24097, keeps every +0.15569, yield alone +0.24922, SAW (1.0) +0.24894, TOPSIS (1.0) +0.24894
+   w 2: uses the costs +0.19747, keeps every +0.15569, yield alone +0.20320, SAW (1.0) +0.20196, TOPSIS (1.0) +0.20196
+   w 3: uses the costs +0.17512, keeps every +0.15569, yield alone +0.15718, SAW (0.8) +0.16280, TOPSIS (0.85) +0.16083
+   w 4: uses the costs +0.16091, keeps every +0.15569, yield alone +0.11116, SAW (0.6) +0.13932, TOPSIS (0.6) +0.14074
+   w 6: uses the costs +0.15170, keeps every +0.15569, yield alone +0.01912, SAW (0.5) +0.11042, TOPSIS (0.55) +0.11745
+   at the mean rating of the system, SAW: system rating 0.8047, gain 0.15569 | SAW gain 0.19977, difference +0.04408 t/ha | weights 0.55 (rating 0.8275, gain 0.18789) and 0.6 (rating 0.7968, gain 0.20387)
+   at the mean rating of the system, TOPSIS: system rating 0.8047, gain 0.15569 | TOPSIS gain 0.19652, difference +0.04084 t/ha | weights 0.6 (rating 0.8126, gain 0.19429) and 0.65 (rating 0.7879, gain 0.20129)
+== pairs without a ratio, 2 requirement(s), 15 pairs
+   w 0.5: uses the costs +0.23866, keeps every +0.08363, yield alone +0.24815, SAW (1.0) +0.24894, TOPSIS (1.0) +0.24894
+   w 1: uses the costs +0.18897, keeps every +0.08022, yield alone +0.20257, SAW (1.0) +0.20196, TOPSIS (1.0) +0.20196
+   w 2: uses the costs +0.10752, keeps every +0.07341, yield alone +0.11142, SAW (0.7) +0.11438, TOPSIS (0.75) +0.11101
+   w 3: uses the costs +0.06782, keeps every +0.06659, yield alone +0.02026, SAW (0.6) +0.05817, TOPSIS (0.6) +0.05368
+   w 4: uses the costs +0.04442, keeps every +0.05978, yield alone -0.07089, SAW (0.45) +0.00501, TOPSIS (0.45) +0.00961
+   w 6: uses the costs +0.03009, keeps every +0.04615, yield alone -0.25320, SAW (0.25) -0.06612, TOPSIS (0.35) -0.06469
+   at the mean rating of the system, SAW: system rating 0.7691, gain 0.08704 | SAW gain 0.14315, difference +0.05611 t/ha | weights 0.35 (rating 0.7717, gain 0.14028) and 0.4 (rating 0.7568, gain 0.15684)
+   at the mean rating of the system, TOPSIS: system rating 0.7691, gain 0.08704 | TOPSIS gain 0.14077, difference +0.05373 t/ha | weights 0.35 (rating 0.7732, gain 0.13564) and 0.4 (rating 0.7638, gain 0.14747)
+== pairs without a ratio, 3 requirement(s), 15 pairs
+   w 0.5: uses the costs +0.20806, keeps every +0.03608, yield alone +0.22348, SAW (1.0) +0.22545, TOPSIS (1.0) +0.22545
+   w 1: uses the costs +0.13804, keeps every +0.02462, yield alone +0.15635, SAW (1.0) +0.15497, TOPSIS (1.0) +0.15497
+   w 2: uses the costs +0.02510, keeps every +0.00169, yield alone +0.02210, SAW (0.6) +0.03728, TOPSIS (0.65) +0.03307
+   w 3: uses the costs -0.03072, keeps every -0.02124, yield alone -0.11215, SAW (0.5) -0.05386, TOPSIS (0.5) -0.05650
+   w 4: uses the costs -0.06790, keeps every -0.04417, yield alone -0.24640, SAW (0.3) -0.13222, TOPSIS (0.45) -0.13387
+   w 6: uses the costs -0.11238, keeps every -0.09002, yield alone -0.51490, SAW (0.15) -0.26661, TOPSIS (0.2) -0.26431
+   at the mean rating of the system, SAW: system rating 0.7373, gain 0.04755 | SAW gain 0.11152, difference +0.06397 t/ha | weights 0.2 (rating 0.7404, gain 0.10525) and 0.25 (rating 0.7301, gain 0.12583)
+   at the mean rating of the system, TOPSIS: system rating 0.7373, gain 0.04755 | TOPSIS gain 0.10365, difference +0.05610 t/ha | weights 0.2 (rating 0.7402, gain 0.09670) and 0.25 (rating 0.7331, gain 0.11346)
+== search through all sets, pairs with a ratio, 2 requirements, w 0.5: 52 pairs, another set better by the known costs in 293 of 1332 (22%) | one at a time +0.22946, all sets +0.23202
+== search through all sets, pairs with a ratio, 2 requirements, w 1: 52 pairs, another set better by the known costs in 442 of 1332 (33%) | one at a time +0.17657, all sets +0.18686
+== search through all sets, pairs with a ratio, 2 requirements, w 2: 52 pairs, another set better by the known costs in 371 of 1332 (28%) | one at a time +0.10419, all sets +0.11965
+== search through all sets, pairs with a ratio, 2 requirements, w 3: 52 pairs, another set better by the known costs in 205 of 1332 (15%) | one at a time +0.06949, all sets +0.07472
+== search through all sets, pairs with a ratio, 2 requirements, w 4: 52 pairs, another set better by the known costs in 106 of 1332 (8%) | one at a time +0.04373, all sets +0.04662
+== search through all sets, pairs with a ratio, 2 requirements, w 6: 52 pairs, another set better by the known costs in 39 of 1332 (3%) | one at a time +0.00840, all sets +0.00967
+== search through all sets, pairs with a ratio, 3 requirements, w 0.5: 52 pairs, another set better by the known costs in 1005 of 2860 (35%) | one at a time +0.19971, all sets +0.21005
+== search through all sets, pairs with a ratio, 3 requirements, w 1: 52 pairs, another set better by the known costs in 1377 of 2860 (48%) | one at a time +0.12736, all sets +0.14460
+== search through all sets, pairs with a ratio, 3 requirements, w 2: 52 pairs, another set better by the known costs in 1222 of 2860 (43%) | one at a time +0.02843, all sets +0.05319
+== search through all sets, pairs with a ratio, 3 requirements, w 3: 52 pairs, another set better by the known costs in 858 of 2860 (30%) | one at a time -0.02880, all sets -0.01373
+== search through all sets, pairs with a ratio, 3 requirements, w 4: 52 pairs, another set better by the known costs in 609 of 2860 (21%) | one at a time -0.07156, all sets -0.06092
+== search through all sets, pairs with a ratio, 3 requirements, w 6: 52 pairs, another set better by the known costs in 258 of 2860 (9%) | one at a time -0.14116, all sets -0.13402

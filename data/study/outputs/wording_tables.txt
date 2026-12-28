@@ -1,0 +1,12 @@
+== a false or misleading sentence
+  model     author 1, farmer 3, both 1, neither 21 of 24
+  template  author 1, farmer 3, both 1, neither 21 of 24
+  the two people agree on 44 of 48, kappa 0.47
+  author: yes only for the model 0, only for the template 0 
+  farmer: yes only for the model 0, only for the template 0 
+== clear to a farmer
+  model     author 24, farmer 20, both 20, neither 0 of 24
+  template  author 11, farmer 13, both 8, neither 8 of 24
+  the two people agree on 36 of 48, kappa 0.40
+  author: yes only for the model 13, only for the template 0 | McNemar p 0.0002
+  farmer: yes only for the model 7, only for the template 0 | McNemar p 0.0156

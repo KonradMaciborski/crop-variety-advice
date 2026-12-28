@@ -1,0 +1,71 @@
+== winter_wheat: 22 harvests 2005-2026
+   1 behind: 21 harvests | in force 0.30787, old 0.22929, loss 0.07858 t/ha (26%), standard error 0.02169 | old worse in 15, same 3 | one harvest left out: 0.06852 to 0.08599 t/ha, 23% to 28% | named varieties without a trial: in force 8, old 12 of 63; on the list 34.7%
+   2 behind: 20 harvests | in force 0.29939, old 0.13787, loss 0.16152 t/ha (54%), standard error 0.03252 | old worse in 18, same 0 | one harvest left out: 0.14999 to 0.18194 t/ha, 51% to 59% | named varieties without a trial: in force 8, old 21 of 60; on the list 34.7%
+   3 behind: 19 harvests | in force 0.31382, old 0.02527, loss 0.28855 t/ha (92%), standard error 0.03317 | old worse in 18, same 0 | one harvest left out: 0.27083 to 0.30598 t/ha, 88% to 95% | named varieties without a trial: in force 8, old 32 of 57; on the list 35.1%
+   4 behind: 18 harvests | in force 0.30845, old -0.00796, loss 0.31640 t/ha (103%), standard error 0.03547 | old worse in 18, same 0 | one harvest left out: 0.29928 to 0.33326 t/ha, 99% to 105% | named varieties without a trial: in force 8, old 40 of 54; on the list 35.3%
+   5 behind: 17 harvests | in force 0.30306, old 0.00233, loss 0.30073 t/ha (99%), standard error 0.03486 | old worse in 17, same 0 | one harvest left out: 0.28156 to 0.31444 t/ha, 95% to 102% | named varieties without a trial: in force 8, old 43 of 51; on the list 35.3%
+   the same 17 harvests (2010-2026), 0-5 behind: 0.30306 0.22406 0.14058 0.02208 -0.00508 0.00233
+== winter_barley: 22 harvests 2005-2026
+   1 behind: 21 harvests | in force 0.35688, old 0.26437, loss 0.09252 t/ha (26%), standard error 0.02701 | old worse in 16, same 4 | one harvest left out: 0.07305 to 0.10500 t/ha, 21% to 29% | named varieties without a trial: in force 13, old 22 of 63; on the list 31.7%
+   2 behind: 20 harvests | in force 0.36733, old 0.20200, loss 0.16533 t/ha (45%), standard error 0.03641 | old worse in 19, same 0 | one harvest left out: 0.14286 to 0.17441 t/ha, 40% to 48% | named varieties without a trial: in force 12, old 26 of 60; on the list 31.1%
+   3 behind: 19 harvests | in force 0.37735, old 0.11686, loss 0.26048 t/ha (69%), standard error 0.03475 | old worse in 18, same 0 | one harvest left out: 0.24205 to 0.27535 t/ha, 66% to 73% | named varieties without a trial: in force 12, old 32 of 57; on the list 31.1%
+   4 behind: 18 harvests | in force 0.37950, old 0.09408, loss 0.28542 t/ha (75%), standard error 0.04145 | old worse in 17, same 1 | one harvest left out: 0.26450 to 0.30221 t/ha, 72% to 79% | named varieties without a trial: in force 12, old 34 of 54; on the list 31.1%
+   5 behind: 17 harvests | in force 0.38080, old 0.05832, loss 0.32248 t/ha (85%), standard error 0.04590 | old worse in 16, same 1 | one harvest left out: 0.29792 to 0.34263 t/ha, 81% to 88% | named varieties without a trial: in force 11, old 36 of 51; on the list 31.3%
+   the same 17 harvests (2010-2026), 0-5 behind: 0.38080 0.27822 0.22165 0.12747 0.09713 0.05832
+== spring_barley: 23 harvests 2004-2026
+   1 behind: 22 harvests | in force 0.17550, old 0.12095, loss 0.05455 t/ha (31%), standard error 0.02067 | old worse in 16, same 2 | one harvest left out: 0.04340 to 0.06188 t/ha, 27% to 34% | named varieties without a trial: in force 11, old 19 of 66; on the list 23.5%
+   2 behind: 21 harvests | in force 0.16946, old 0.06679, loss 0.10267 t/ha (61%), standard error 0.02766 | old worse in 19, same 0 | one harvest left out: 0.08139 to 0.11121 t/ha, 54% to 66% | named varieties without a trial: in force 11, old 28 of 63; on the list 24.3%
+   3 behind: 20 harvests | in force 0.16964, old 0.03061, loss 0.13903 t/ha (82%), standard error 0.02960 | old worse in 17, same 0 | one harvest left out: 0.11854 to 0.14933 t/ha, 78% to 86% | named varieties without a trial: in force 10, old 31 of 60; on the list 24.8%
+   4 behind: 19 harvests | in force 0.16208, old -0.00867, loss 0.17075 t/ha (105%), standard error 0.02679 | old worse in 18, same 0 | one harvest left out: 0.15092 to 0.18228 t/ha, 101% to 109% | named varieties without a trial: in force 10, old 30 of 57; on the list 25.1%
+   5 behind: 18 harvests | in force 0.15913, old -0.02416, loss 0.18330 t/ha (115%), standard error 0.03316 | old worse in 18, same 0 | one harvest left out: 0.15535 to 0.19298 t/ha, 111% to 119% | named varieties without a trial: in force 10, old 33 of 54; on the list 25.1%
+   the same 18 harvests (2009-2026), 0-5 behind: 0.15913 0.11770 0.06302 0.02463 -0.00936 -0.02416
+== oilseed_rape: 20 harvests 2006-2026
+   1 behind: 18 harvests | in force 0.10860, old 0.04594, loss 0.06266 t/ha (58%), standard error 0.02389 | old worse in 13, same 1 | one harvest left out: 0.04850 to 0.07428 t/ha, 48% to 64% | named varieties without a trial: in force 6, old 16 of 54; on the list 49.9%
+   2 behind: 17 harvests | in force 0.11702, old 0.00319, loss 0.11383 t/ha (97%), standard error 0.03182 | old worse in 12, same 0 | one harvest left out: 0.09146 to 0.12250 t/ha, 85% to 102% | named varieties without a trial: in force 4, old 29 of 51; on the list 50.2%
+   3 behind: 16 harvests | in force 0.11776, old -0.00945, loss 0.12721 t/ha (108%), standard error 0.02251 | old worse in 14, same 0 | one harvest left out: 0.11777 to 0.13703 t/ha, 103% to 116% | named varieties without a trial: in force 5, old 33 of 48; on the list 50.4%
+   4 behind: 15 harvests | in force 0.11208, old -0.02122, loss 0.13330 t/ha (119%), standard error 0.03193 | old worse in 12, same 0 | one harvest left out: 0.11397 to 0.14425 t/ha, 110% to 122% | named varieties without a trial: in force 5, old 39 of 45; on the list 52.2%
+   5 behind: 14 harvests | in force 0.09962, old -0.01944, loss 0.11906 t/ha (120%), standard error 0.03800 | old worse in 11, same 0 | one harvest left out: 0.08725 to 0.12976 t/ha, 100% to 123% | named varieties without a trial: in force 5, old 41 of 42; on the list 54.9%
+   the same 10 harvests (2011-2026), 0-5 behind: 0.12244 0.06338 -0.00628 -0.00633 -0.01436 -0.02721
+== a named variety without a trial yields as the lower quarter, the mean, the upper quarter of the list; as when it was last in the trials; only harvests in which every named variety was in the trials: loss in t/ha (share), harvests
+   winter_wheat  1: 0.08549 (30%) | 0.07858 (26%) | 0.06530 (20%) | 0.07901 (24%) | 0.03682 (11%), 10
+   winter_wheat  2: 0.20726 (76%) | 0.16152 (54%) | 0.11136 (34%) | 0.15505 (48%) | 0.05982 (24%), 3
+   winter_wheat  3: 0.38737 (135%) | 0.28855 (92%) | 0.18472 (54%) | 0.29175 (87%) | 1 harvests
+   winter_wheat  4: 0.45630 (163%) | 0.31640 (103%) | 0.17494 (52%) | 0.36816 (111%) | 0 harvests
+   winter_wheat  5: 0.45790 (168%) | 0.30073 (99%) | 0.13863 (41%) | 0.41370 (126%) | 0 harvests
+   winter_barley 1: 0.11469 (37%) | 0.09252 (26%) | 0.04938 (12%) | 0.04317 (10%) | 2 harvests
+   winter_barley 2: 0.21028 (66%) | 0.16533 (45%) | 0.10838 (25%) | 0.09481 (21%) | 1 harvests
+   winter_barley 3: 0.33695 (103%) | 0.26048 (69%) | 0.16148 (37%) | 0.18339 (39%) | 1 harvests
+   winter_barley 4: 0.36922 (113%) | 0.28542 (75%) | 0.17878 (40%) | 0.22065 (47%) | 0 harvests
+   winter_barley 5: 0.42314 (128%) | 0.32248 (85%) | 0.18879 (42%) | 0.27677 (59%) | 0 harvests
+   spring_barley 1: 0.06899 (44%) | 0.05455 (31%) | 0.03747 (18%) | 0.05348 (23%) | 0.10223 (44%), 6
+   spring_barley 2: 0.12827 (86%) | 0.10267 (61%) | 0.06072 (30%) | 0.10466 (46%) | -0.00509 (-3%), 3
+   spring_barley 3: 0.17283 (115%) | 0.13903 (82%) | 0.08742 (43%) | 0.16928 (76%) | 1 harvests
+   spring_barley 4: 0.19845 (139%) | 0.17075 (105%) | 0.12171 (61%) | 0.24474 (112%) | 1 harvests
+   spring_barley 5: 0.22274 (161%) | 0.18330 (115%) | 0.12038 (61%) | 0.30330 (139%) | 0 harvests
+   oilseed_rape  1: 0.08720 (89%) | 0.06266 (58%) | 0.03593 (31%) | 0.09259 (92%) | 0.07330 (54%), 6
+   oilseed_rape  2: 0.16585 (154%) | 0.11383 (97%) | 0.05358 (43%) | 0.18637 (172%) | 2 harvests
+   oilseed_rape  3: 0.19006 (176%) | 0.12721 (108%) | 0.04698 (37%) | 0.28159 (239%) | 1 harvests
+   oilseed_rape  4: 0.20839 (205%) | 0.13330 (119%) | 0.03538 (29%) | 0.31422 (280%) | 1 harvests
+   oilseed_rape  5: 0.20933 (237%) | 0.11906 (120%) | 0.02003 (18%) | 0.30019 (301%) | 0 harvests
+== share of the loss: new varieties unknown, yields out of date, varieties that have left; mean of the six orders (lowest to highest); first the order used before
+   winter_wheat  1: loss 0.07858 t/ha | n 110% (98% to 122%), in t/ha 0.08631 | y -11% (-23% to 1%), in t/ha -0.00843 | g 1% (0% to 2%), in t/ha 0.00070 | first taken away: 98% -23% 0% | last: 121% 0% 1%
+   winter_wheat  2: loss 0.16152 t/ha | n 82% (79% to 91%), in t/ha 0.13304 | y 10% (-0% to 17%), in t/ha 0.01613 | g 8% (2% to 19%), in t/ha 0.01234 | first taken away: 81% 15% 9% | last: 79% -0% 2%
+   winter_wheat  3: loss 0.28855 t/ha | n 75% (71% to 81%), in t/ha 0.21501 | y 15% (6% to 23%), in t/ha 0.04402 | g 10% (4% to 19%), in t/ha 0.02952 | first taken away: 75% 23% 14% | last: 72% 6% 5%
+   winter_wheat  5: loss 0.30073 t/ha | n 82% (65% to 104%), in t/ha 0.24539 | y 10% (0% to 20%), in t/ha 0.03080 | g 8% (-11% to 27%), in t/ha 0.02454 | first taken away: 104% 20% 27% | last: 65% 6% -4%
+   winter_barley 1: loss 0.09252 t/ha | n 71% (66% to 80%), in t/ha 0.06612 | y 10% (4% to 17%), in t/ha 0.00920 | g 19% (12% to 26%), in t/ha 0.01719 | first taken away: 80% 17% 26% | last: 68% 8% 16%
+   winter_barley 2: loss 0.16533 t/ha | n 78% (62% to 91%), in t/ha 0.12846 | y 9% (-6% to 24%), in t/ha 0.01570 | g 13% (6% to 18%), in t/ha 0.02117 | first taken away: 89% 21% 15% | last: 62% -6% 6%
+   winter_barley 3: loss 0.26048 t/ha | n 73% (60% to 90%), in t/ha 0.19078 | y 14% (-1% to 28%), in t/ha 0.03724 | g 12% (6% to 18%), in t/ha 0.03246 | first taken away: 90% 28% 18% | last: 60% 4% 10%
+   winter_barley 5: loss 0.32248 t/ha | n 87% (53% to 123%), in t/ha 0.28090 | y 9% (-1% to 21%), in t/ha 0.02959 | g 4% (-23% to 33%), in t/ha 0.01199 | first taken away: 123% 21% 33% | last: 53% -1% -23%
+   spring_barley 1: loss 0.05259 t/ha | n 86% (54% to 114%), in t/ha 0.04538 | y -20% (-51% to 20%), in t/ha -0.01063 | g 34% (11% to 66%), in t/ha 0.01783 | first taken away: 54% -24% 38% | last: 114% -20% 26%
+   spring_barley 2: loss 0.10267 t/ha | n 82% (67% to 95%), in t/ha 0.08419 | y 1% (-21% to 6%), in t/ha 0.00052 | g 17% (1% to 27%), in t/ha 0.01796 | first taken away: 79% 5% 27% | last: 95% 6% 18%
+   spring_barley 3: loss 0.13903 t/ha | n 81% (62% to 101%), in t/ha 0.11277 | y 8% (1% to 15%), in t/ha 0.01121 | g 11% (-3% to 25%), in t/ha 0.01504 | first taken away: 101% 15% 25% | last: 62% 1% -3%
+   spring_barley 5: loss 0.18330 t/ha | n 105% (58% to 149%), in t/ha 0.19209 | y 14% (9% to 17%), in t/ha 0.02632 | g -19% (-65% to 25%), in t/ha -0.03512 | first taken away: 149% 16% 25% | last: 65% 17% -59%
+   oilseed_rape  1: loss 0.06266 t/ha | n 96% (80% to 111%), in t/ha 0.05997 | y 4% (-11% to 20%), in t/ha 0.00268 | g 0% (0% to 0%), in t/ha 0.00000 | first taken away: 111% 20% 0% | last: 80% -11% 0%
+   oilseed_rape  2: loss 0.11383 t/ha | n 89% (80% to 102%), in t/ha 0.10082 | y 10% (-2% to 20%), in t/ha 0.01158 | g 1% (0% to 7%), in t/ha 0.00143 | first taken away: 95% 20% 0% | last: 80% -2% 0%
+   oilseed_rape  3: loss 0.12721 t/ha | n 91% (79% to 102%), in t/ha 0.11628 | y 7% (-7% to 16%), in t/ha 0.00859 | g 2% (-3% to 5%), in t/ha 0.00234 | first taken away: 102% 16% 2% | last: 84% 1% 5%
+   oilseed_rape  5: loss 0.11906 t/ha | n 91% (79% to 103%), in t/ha 0.10787 | y 10% (0% to 16%), in t/ha 0.01239 | g -1% (-20% to 11%), in t/ha -0.00120 | first taken away: 103% 8% 5% | last: 81% 16% -3%
+== the three best by the yield figure printed in the list itself, by the mean of the last three harvests (the program) and by the last harvest; the same candidates; t/ha over the mean of the list
+   winter_wheat  22 harvests (2005-2026), figure printed for 100% of the list: program 0.31151, printed figure 0.31368, last harvest only 0.26802 | program better in 3, worse in 4 | names in common 2.6 of 3 | above the mean of the list: program 22, printed figure 22
+   winter_barley 22 harvests (2005-2026), figure printed for 100% of the list: program 0.36275, printed figure 0.37229, last harvest only 0.33638 | program better in 1, worse in 5 | names in common 2.6 of 3 | above the mean of the list: program 22, printed figure 22
+   spring_barley 23 harvests (2004-2026), figure printed for 100% of the list: program 0.17804, printed figure 0.19201, last harvest only 0.17561 | program better in 2, worse in 6 | names in common 2.7 of 3 | above the mean of the list: program 23, printed figure 23
+   oilseed_rape  19 harvests (2006-2026), figure printed for 100% of the list: program 0.11066, printed figure 0.10522, last harvest only 0.09524 | program better in 6, worse in 5 | names in common 2.2 of 3 | above the mean of the list: program 14, printed figure 16

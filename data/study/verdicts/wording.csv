@@ -1,0 +1,416 @@
+row,question,wording,author_found_error,author_clear,farmer_found_error,farmer_clear,question_text,answer_text
+1,11,model,no,yes,no,yes,"Lubelskie. Która pszenica ozima plonuje najlepiej, jeśli sypię mało nawozu i nie robię oprysków na grzyby?","Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla przeciętnego nawożenia bez ochrony przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; niższego nawożenia tam nie ma.
+Zalecane odmiany to:
+- Bestia, klasa B, plon 103,7 dt/ha,
+- Bulldozer, klasa B, plon 102,2 dt/ha,
+- RGT Furiosa, klasa A, plon 101,2 dt/ha.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 ze wszystkich odmian na liście.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+2,4,template,no,yes,no,yes,"Pszenica ozima w śląskim, wejdę w pole najwcześniej 20 listopada. Potem prowadzę ją intensywnie, z pełną ochroną. Co wybrać?","Z pytania odczytano: późny siew („wejdę w pole najwcześniej 20 listopada”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: w doświadczeniach z późnym siewem siano po 10 listopada, przy wysokim nawożeniu i z ochroną przed grzybami, więc przy innym terminie i nawożeniu plony mogą być inne.
+Bulldozer: klasa jakości B; średni plon w doświadczeniach z lat 2024-2025 (dt/ha), siew po 10 listopada, nawożenie wysokie, z ochroną przed grzybami 93,7.
+SU Marathon: klasa jakości B; średni plon w doświadczeniach z lat 2024-2025 (dt/ha), siew po 10 listopada, nawożenie wysokie, z ochroną przed grzybami 93,3.
+Chevignon: klasa jakości B; średni plon w doświadczeniach z lat 2024-2025 (dt/ha), siew po 10 listopada, nawożenie wysokie, z ochroną przed grzybami 91,6.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+3,0,model,no,yes,no,yes,Lubuskie. Pszenica kładzie mi się przy każdej burzy. Jaką ozimą odmianę wziąć na jesień?,"Z pytania odczytano: odporność na wyleganie („Pszenica kładzie mi się przy każdej burzy”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Polecane odmiany to:
+- Emocja: odporność na wyleganie 6, średni plon 106 dt/ha, klasa jakości A,
+- RGT Technik: odporność na wyleganie 7, średni plon 104,5 dt/ha, klasa jakości A,
+- Indiana: odporność na wyleganie 6, średni plon 104 dt/ha, klasa jakości B.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają odporność na wyleganie.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na wyleganie: 3,2 dt/ha.
+Bez wymagania „odporność na wyleganie” wyższy plon mają: Bestia, RGT Furiosa, Bulldozer.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,5 dt/ha."
+4,21,model,no,yes,no,yes,"Zachodniopomorskie, pszenica na chleb, mało podatna na fuzariozę kłosów i odporna na rdzę brunatną. Daję dużo azotu i pryskam trzy razy. Co z ozimych?","Z pytania odczytano: jakość chlebowa („pszenica na chleb”); odporność na rdzę brunatną („odporna na rdzę brunatną”); odporność na fuzariozę kłosów („mało podatna na fuzariozę kłosów”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+Rekomendowane odmiany to:
+- LG Bronka: klasa A, rdza 6, fuzarioza 6, plon 108,4 dt/ha.
+- Vanilia: klasa A, rdza 6, fuzarioza 6, plon 107,7 dt/ha.
+- Comandor: klasa A, rdza 6, fuzarioza 6, plon 104,4 dt/ha.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają jakość chlebowa (klasa E albo A), odporność na rdzę brunatną oraz odporność na fuzariozę kłosów.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 0,4 dt/ha; odporność na rdzę brunatną: 0,4 dt/ha; odporność na fuzariozę kłosów: 3,1 dt/ha. Wszystkie wymagania razem: 6,8 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „odporność na fuzariozę kłosów” wyższy plon mają: Emocja, LG Optimist, RGT Technik; spełniają też: jakość chlebowa (klasa E albo A), odporność na rdzę brunatną.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,1 dt/ha."
+5,10,template,no,yes,no,yes,"Małopolskie, ziarno porasta mi w kłosach, bo lato jest mokre. Fungicydów nie używam, azotu daję mało. Jaką ozimą pszenicę posiać?","Z pytania odczytano: odporność na porastanie ziarna („ziarno porasta mi w kłosach”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla przeciętnego nawożenia bez ochrony przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; niższego nawożenia tam nie ma.
+Emocja: klasa jakości A; odporność na porastanie ziarna (skala od 1 do 9, 9 najlepiej) 7; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 100,3.
+Indiana: klasa jakości B; odporność na porastanie ziarna (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 99,3.
+Vanilia: klasa jakości A; odporność na porastanie ziarna (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 96,8.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na porastanie ziarna: 2,9 dt/ha.
+Bez wymagania „odporność na porastanie ziarna” wyższy plon mają: Bestia, Bulldozer, RGT Furiosa.
+Ta rada nie obejmuje: „lato jest mokre”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,2 dt/ha."
+6,7,template,no,yes,no,yes,"Zachodniopomorskie. Boję się rdzy żółtej, dwa lata temu zniszczyła mi łan. Nawożenie wysokie, fungicydy według programu. Jaką pszenicę ozimą siać?","Z pytania odczytano: odporność na rdzę żółtą („rdzy żółtej”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu.
+Bestia: klasa jakości B; odporność na rdzę żółtą (skala od 1 do 9, 9 najlepiej) 7; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 116,6.
+RGT Furiosa: klasa jakości A; odporność na rdzę żółtą (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 115,5.
+SU Marathon: klasa jakości B; odporność na rdzę żółtą (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 113.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na rdzę żółtą: 0,2 dt/ha.
+Ta rada nie obejmuje: „dwa lata temu zniszczyła mi łan”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,2 dt/ha."
+7,20,model,no,yes,no,yes,"Opolskie, siew pszenicy ozimej wypadnie mi po 15 listopada, boję się mrozów. Jaka odmiana?","Z pytania odczytano: zimotrwałość („boję się mrozów”); późny siew („siew pszenicy ozimej wypadnie mi po 15 listopada”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: w doświadczeniach z późnym siewem siano po 10 listopada, przy wysokim nawożeniu i z ochroną przed grzybami, więc przy innym terminie i nawożeniu plony mogą być inne.
+Zalecane odmiany to:
+- Persona: klasa B, zimotrwałość 4,5, plon 88,1 dt/ha,
+- Pallas: klasa A, zimotrwałość 4,5, plon 86,8 dt/ha,
+- Sova: klasa A, zimotrwałość 4,5, plon 85,9 dt/ha.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2024-2025 przy siewie po 10 listopada wśród odmian, które mają zimotrwałość.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: zimotrwałość: 4,8 dt/ha.
+Bez wymagania „zimotrwałość” wyższy plon mają: Bulldozer, SU Marathon, Chevignon.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,7 dt/ha."
+8,12,model,no,yes,no,yes,"Podkarpackie, pole kamieniste na stoku. Jaką odmianę pszenicy ozimej posiać?","Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Zaleca się następujące odmiany, które miały najwyższy średni plon z lat 2023-2025 ze wszystkich odmian na liście:
+
+* Bestia: klasa jakości B, średni plon 110,2 dt/ha.
+* RGT Furiosa: klasa jakości A, średni plon 108,4 dt/ha.
+* Bulldozer: klasa jakości B, średni plon 107,8 dt/ha.
+Ta rada nie obejmuje: „pole kamieniste na stoku”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+9,22,model,no,yes,no,yes,"Lubelskie, zastanawiam się nad pszenicą hybrydową. Jaką pszenicę ozimą radzicie?","Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Zaleca się następujące odmiany, ponieważ miały najwyższy średni plon z lat 2023-2025 ze wszystkich odmian na liście:
+
+- Bestia: klasa jakości B, plon 110,2 dt/ha
+- RGT Furiosa: klasa jakości A, plon 108,4 dt/ha
+- Bulldozer: klasa jakości B, plon 107,8 dt/ha
+Ta rada nie obejmuje: „pszenicą hybrydową”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+10,15,model,no,yes,no,yes,"Warmińsko-mazurskie, sieję po rzepaku. Jaką pszenicę ozimą wybrać, jeśli ma iść na mąkę?","Z pytania odczytano: jakość chlebowa („na mąkę”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+Zalecane odmiany to: 
+- RGT Furiosa: klasa jakości A, plon 108,4 dt/ha, 
+- Emocja: klasa jakości A, plon 106 dt/ha, 
+- LG Optimist: klasa jakości A, plon 105,8 dt/ha. 
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian o jakości chlebowej (klasa E albo A).
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 1,7 dt/ha.
+Ta rada nie obejmuje: „sieję po rzepaku”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,8 dt/ha."
+11,3,template,yes,no,yes,no,"Mazowieckie, na liściach co roku mam rdzę brunatną. Jaka odmiana pszenicy ozimej będzie zdrowsza?","Z pytania odczytano: odporność na rdzę brunatną („rdzę brunatną”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Bulldozer: klasa jakości B; odporność na rdzę brunatną (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 107,8.
+SU Marathon: klasa jakości B; odporność na rdzę brunatną (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 106,7.
+LG Algebra: klasa jakości B; odporność na rdzę brunatną (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 106,2.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na rdzę brunatną: 1,5 dt/ha.
+Ta rada nie obejmuje: „Jaka odmiana pszenicy ozimej będzie zdrowsza”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,6 dt/ha."
+12,5,template,no,no,no,no,"Opolskie, septorioza niszczy mi liście, a zboże często wylega. Którą pszenicę ozimą polecacie?","Z pytania odczytano: odporność na wyleganie („zboże często wylega”); odporność na septoriozę („septorioza niszczy mi liście”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Emocja: klasa jakości A; odporność na wyleganie (skala od 1 do 9, 9 najlepiej) 6; odporność na septoriozę (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 106.
+Indiana: klasa jakości B; odporność na wyleganie (skala od 1 do 9, 9 najlepiej) 6; odporność na septoriozę (skala od 1 do 9, 9 najlepiej) 7; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 104.
+Perseida: klasa jakości B; odporność na wyleganie (skala od 1 do 9, 9 najlepiej) 6; odporność na septoriozę (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 103.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na wyleganie: 2,7 dt/ha; odporność na septoriozę: 0,4 dt/ha. Wszystkie wymagania razem: 3,6 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „odporność na wyleganie” wyższy plon mają: Bestia, SU Marathon, LG Algebra; spełniają też: odporność na septoriozę.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,6 dt/ha."
+13,17,template,no,no,yes,no,"Podlaskie, zakwaszone pole, słoma musi być sztywna, a mrozy bywają duże. Jaka pszenica ozima?","Z pytania odczytano: zimotrwałość („mrozy bywają duże”); odporność na wyleganie („słoma musi być sztywna”); tolerancja kwaśnej gleby („zakwaszone pole”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Indiana: klasa jakości B; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; odporność na wyleganie (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 104.
+Vanilia: klasa jakości A; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; odporność na wyleganie (skala od 1 do 9, 9 najlepiej) 7; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 102,3.
+Persona: klasa jakości B; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; odporność na wyleganie (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 101,5.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: zimotrwałość: 1,8 dt/ha; odporność na wyleganie: 1,2 dt/ha. Wszystkie wymagania razem: 5 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „zimotrwałość” wyższy plon mają: Emocja, RGT Technik; spełniają też: odporność na wyleganie.
+Na liście nie ma odmiany ze wszystkim naraz, dlatego pominięto: tolerancja kwaśnej gleby.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,7 dt/ha."
+14,23,template,no,yes,no,no,"Łódzkie, ziarno nie może porastać, bo sprzedaję je do młyna. Jaka pszenica ozima?","Z pytania odczytano: jakość chlebowa („sprzedaję je do młyna”); odporność na porastanie ziarna („ziarno nie może porastać”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+Emocja: klasa jakości A; odporność na porastanie ziarna (skala od 1 do 9, 9 najlepiej) 7; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 106.
+Vanilia: klasa jakości A; odporność na porastanie ziarna (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 102,3.
+Sova: klasa jakości A; odporność na porastanie ziarna (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 102.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 0,5 dt/ha; odporność na porastanie ziarna: 2,7 dt/ha. Wszystkie wymagania razem: 4,3 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „odporność na porastanie ziarna” wyższy plon mają: RGT Furiosa, LG Optimist; spełniają też: jakość chlebowa (klasa E albo A).
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,9 dt/ha."
+15,8,template,no,no,no,no,"Łódzkie, kombajn mogę mieć tylko na początku żniw. Szukam wczesnej pszenicy ozimej.","Z pytania odczytano: wczesna dojrzałość („wczesnej”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Bestia: klasa jakości B; wczesna dojrzałość (dzień roku) 202; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 110,2.
+Bulldozer: klasa jakości B; wczesna dojrzałość (dzień roku) 202; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 107,8.
+Patria: klasa jakości C; wczesna dojrzałość (dzień roku) 202; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 107.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: wczesna dojrzałość: 0,4 dt/ha.
+Ta rada nie obejmuje: „kombajn mogę mieć tylko na początku żniw”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,1 dt/ha."
+16,14,model,no,yes,no,yes,Pomorskie. Żurawie wydziobują mi zasiewy. Jaka pszenica ozima?,"Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Zaleca się następujące odmiany, ponieważ miały najwyższy średni plon z lat 2023-2025 ze wszystkich odmian na liście:
+- Bestia: klasa jakości B, plon 110,2 dt/ha,
+- RGT Furiosa: klasa jakości A, plon 108,4 dt/ha,
+- Bulldozer: klasa jakości B, plon 107,8 dt/ha.
+Ta rada nie obejmuje: „Żurawie wydziobują mi zasiewy”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+17,6,template,no,yes,no,no,"Świętokrzyskie, pH gleby 4,9. Ziarno chcę oddać do piekarni. Jaka pszenica ozima?","Z pytania odczytano: jakość chlebowa („Ziarno chcę oddać do piekarni”); tolerancja kwaśnej gleby („pH gleby 4,9”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+Kaprun: klasa jakości A; tolerancja kwaśnej gleby (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 101,7.
+Alegoria: klasa jakości A; tolerancja kwaśnej gleby (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 101,6.
+KWS Spencer: klasa jakości A; tolerancja kwaśnej gleby (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 96,9.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 3 dt/ha; tolerancja kwaśnej gleby: 5,3 dt/ha. Wszystkie wymagania razem: 7 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „tolerancja kwaśnej gleby” wyższy plon mają: RGT Furiosa, Emocja, LG Optimist; spełniają też: jakość chlebowa (klasa E albo A).
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,1 dt/ha."
+18,16,model,no,yes,no,no,"Mazowieckie. Zimą często wymarza mi pszenica, a zbierać chcę wcześnie. Jaka odmiana ozimej?","Z pytania odczytano: zimotrwałość („Zimą często wymarza mi pszenica”); wczesna dojrzałość („zbierać chcę wcześnie”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Rekomendowane odmiany to:
+- KWS Lirum: zimotrwałość 4,5, dojrzałość 202. dzień roku, plon 104,5 dt/ha, klasa B.
+- Persona: zimotrwałość 4,5, dojrzałość 202. dzień roku, plon 101,5 dt/ha, klasa B.
+- Pallas: zimotrwałość 4,5, dojrzałość 202. dzień roku, plon 99,1 dt/ha, klasa A.
+
+Wybrano te odmiany, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają zimotrwałość i wczesną dojrzałość.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: zimotrwałość: 5,4 dt/ha; wczesna dojrzałość: 1,9 dt/ha. Wszystkie wymagania razem: 5,7 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „zimotrwałość” wyższy plon mają: Bestia, Bulldozer, Patria; spełniają też: wczesna dojrzałość.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,3 dt/ha."
+19,1,template,no,no,no,yes,"Jaka pszenica ozima do podlaskiego, żeby przetrwała mroźną zimę? Nawożę skromnie, na grzyby nie pryskam.","Z pytania odczytano: zimotrwałość („przetrwała mroźną zimę”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla przeciętnego nawożenia bez ochrony przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; niższego nawożenia tam nie ma.
+Indiana: klasa jakości B; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 99,3.
+Alabama: klasa jakości B; zimotrwałość (skala od 1 do 9, 9 najlepiej) 5; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 98,4.
+KWS Lirum: klasa jakości B; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 98,4.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: zimotrwałość: 3 dt/ha.
+Bez wymagania „zimotrwałość” wyższy plon mają: Bestia, Bulldozer, RGT Furiosa.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,2 dt/ha."
+20,13,model,no,yes,no,yes,"Wielkopolskie, od kwietnia nie ma u nas deszczu. Nawożę wysoko i chronię przed grzybami. Która pszenica ozima?","Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu.
+Zalecane odmiany to:
+- Bestia: klasa B, plon 116,6 dt/ha,
+- RGT Furiosa: klasa A, plon 115,5 dt/ha,
+- Patria: klasa C, plon 113,7 dt/ha.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 ze wszystkich odmian na liście.
+Ta rada nie obejmuje: „od kwietnia nie ma u nas deszczu”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+21,18,template,no,no,no,no,"Śląskie, rdza żółta i septorioza liści, a oprysków na grzyby nie planuję. Którą pszenicę ozimą zasiać?","Z pytania odczytano: odporność na rdzę żółtą („rdza żółta”); odporność na septoriozę („septorioza liści”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla przeciętnego nawożenia bez ochrony przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; niższego nawożenia tam nie ma.
+Bestia: klasa jakości B; odporność na rdzę żółtą (skala od 1 do 9, 9 najlepiej) 7; odporność na septoriozę (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 103,7.
+Emocja: klasa jakości A; odporność na rdzę żółtą (skala od 1 do 9, 9 najlepiej) 7; odporność na septoriozę (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 100,3.
+SU Marathon: klasa jakości B; odporność na rdzę żółtą (skala od 1 do 9, 9 najlepiej) 6; odporność na septoriozę (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 100,3.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na rdzę żółtą: 0 dt/ha; odporność na septoriozę: 0,3 dt/ha. Wszystkie wymagania razem: 0,8 dt/ha (pojedynczych liczb się nie dodaje).
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,1 dt/ha."
+22,2,model,no,yes,yes,yes,"Kujawsko-pomorskie, umowa z młynem na pszenicę klasy A, azotu daję 190 kg i robię trzy zabiegi fungicydem. Co zasiać z ozimych?","Z pytania odczytano: jakość chlebowa („pszenicę klasy A”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+Zaleca się wybór następujących odmian:
+- RGT Furiosa: klasa A, plon 115,5 dt/ha
+- Emocja: klasa A, plon 111,6 dt/ha
+- LG Optimist: klasa A, plon 111,6 dt/ha
+
+Odmiany te wybrano, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian o jakości chlebowej (klasa E albo A).
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 1,9 dt/ha.
+Bez wymagania „jakość chlebowa (klasa E albo A)” wyższy plon mają: Bestia, Patria.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,7 dt/ha."
+23,9,model,no,yes,no,yes,"Dolnośląskie, odrzucili mi partię ziarna za fuzariozę kłosów. Uprawa intensywna, trzy fungicydy. Jaka pszenica ozima na ten rok?","Z pytania odczytano: odporność na fuzariozę kłosów („fuzariozę kłosów”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu.
+Zaleca się następujące odmiany:
+- RGT Kreuzer: odporność 6, plon 110,5 dt/ha, klasa B.
+- LG Bronka: odporność 6, plon 108,4 dt/ha, klasa A.
+- Vanilia: odporność 6, plon 107,7 dt/ha, klasa A.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają odporność na fuzariozę kłosów.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na fuzariozę kłosów: 5,2 dt/ha.
+Bez wymagania „odporność na fuzariozę kłosów” wyższy plon mają: Bestia, RGT Furiosa, Patria.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,6 dt/ha."
+24,19,template,no,no,no,no,Kujawsko-pomorskie. Szukam taniego materiału siewnego pszenicy ozimej. Jaka odmiana?,"Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Bestia: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 110,2.
+RGT Furiosa: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 108,4.
+Bulldozer: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 107,8.
+Ta rada nie obejmuje: „taniego materiału siewnego pszenicy ozimej”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+25,17,model,no,yes,yes,no,"Podlaskie, zakwaszone pole, słoma musi być sztywna, a mrozy bywają duże. Jaka pszenica ozima?","Z pytania odczytano: zimotrwałość („mrozy bywają duże”); odporność na wyleganie („słoma musi być sztywna”); tolerancja kwaśnej gleby („zakwaszone pole”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Zalecane odmiany to:
+- Indiana: klasa B, zimotrwałość 4,5, odporność na wyleganie 6, plon 104 dt/ha.
+- Vanilia: klasa A, zimotrwałość 4,5, odporność na wyleganie 7, plon 102,3 dt/ha.
+- Persona: klasa B, zimotrwałość 4,5, odporność na wyleganie 6, plon 101,5 dt/ha.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają zimotrwałość i odporność na wyleganie.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: zimotrwałość: 1,8 dt/ha; odporność na wyleganie: 1,2 dt/ha. Wszystkie wymagania razem: 5 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „zimotrwałość” wyższy plon mają: Emocja, RGT Technik; spełniają też: odporność na wyleganie.
+Na liście nie ma odmiany ze wszystkim naraz, dlatego pominięto: tolerancja kwaśnej gleby.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,7 dt/ha."
+26,10,model,no,yes,no,yes,"Małopolskie, ziarno porasta mi w kłosach, bo lato jest mokre. Fungicydów nie używam, azotu daję mało. Jaką ozimą pszenicę posiać?","Z pytania odczytano: odporność na porastanie ziarna („ziarno porasta mi w kłosach”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla przeciętnego nawożenia bez ochrony przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; niższego nawożenia tam nie ma.
+Zaleca się następujące odmiany:
+- Emocja: odporność 7, plon 100,3 dt/ha, klasa A,
+- Indiana: odporność 6, plon 99,3 dt/ha, klasa B,
+- Vanilia: odporność 6, plon 96,8 dt/ha, klasa A.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają odporność na porastanie ziarna.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na porastanie ziarna: 2,9 dt/ha.
+Bez wymagania „odporność na porastanie ziarna” wyższy plon mają: Bestia, Bulldozer, RGT Furiosa.
+Ta rada nie obejmuje: „lato jest mokre”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,2 dt/ha."
+27,11,template,no,yes,no,yes,"Lubelskie. Która pszenica ozima plonuje najlepiej, jeśli sypię mało nawozu i nie robię oprysków na grzyby?","Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla przeciętnego nawożenia bez ochrony przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; niższego nawożenia tam nie ma.
+Bestia: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 103,7.
+Bulldozer: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 102,2.
+RGT Furiosa: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie przeciętne, bez ochrony przed grzybami 101,2.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+28,4,model,no,yes,no,yes,"Pszenica ozima w śląskim, wejdę w pole najwcześniej 20 listopada. Potem prowadzę ją intensywnie, z pełną ochroną. Co wybrać?","Z pytania odczytano: późny siew („wejdę w pole najwcześniej 20 listopada”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: w doświadczeniach z późnym siewem siano po 10 listopada, przy wysokim nawożeniu i z ochroną przed grzybami, więc przy innym terminie i nawożeniu plony mogą być inne.
+Rekomendowane odmiany to:
+- Bulldozer: klasa B, plon 93,7 dt/ha,
+- SU Marathon: klasa B, plon 93,3 dt/ha,
+- Chevignon: klasa B, plon 91,6 dt/ha.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2024-2025 przy siewie po 10 listopada ze wszystkich odmian badanych przy takim siewie.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+29,16,template,no,no,no,no,"Mazowieckie. Zimą często wymarza mi pszenica, a zbierać chcę wcześnie. Jaka odmiana ozimej?","Z pytania odczytano: zimotrwałość („Zimą często wymarza mi pszenica”); wczesna dojrzałość („zbierać chcę wcześnie”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+KWS Lirum: klasa jakości B; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; wczesna dojrzałość (dzień roku) 202; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 104,5.
+Persona: klasa jakości B; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; wczesna dojrzałość (dzień roku) 202; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 101,5.
+Pallas: klasa jakości A; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; wczesna dojrzałość (dzień roku) 202; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 99,1.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: zimotrwałość: 5,4 dt/ha; wczesna dojrzałość: 1,9 dt/ha. Wszystkie wymagania razem: 5,7 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „zimotrwałość” wyższy plon mają: Bestia, Bulldozer, Patria; spełniają też: wczesna dojrzałość.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,3 dt/ha."
+30,3,model,yes,yes,yes,no,"Mazowieckie, na liściach co roku mam rdzę brunatną. Jaka odmiana pszenicy ozimej będzie zdrowsza?","Z pytania odczytano: odporność na rdzę brunatną („rdzę brunatną”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Zalecane odmiany pszenicy ozimej to:
+- Bulldozer: odporność 6, średni plon 107,8 dt/ha,
+- SU Marathon: odporność 6, średni plon 106,7 dt/ha,
+- LG Algebra: odporność 6, średni plon 106,2 dt/ha.
+
+Wybór wynika z faktu, że odmiany te miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają odporność na rdzę brunatną. Wszystkie należą do klasy jakości B.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na rdzę brunatną: 1,5 dt/ha.
+Ta rada nie obejmuje: „Jaka odmiana pszenicy ozimej będzie zdrowsza”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,6 dt/ha."
+31,15,template,no,yes,no,yes,"Warmińsko-mazurskie, sieję po rzepaku. Jaką pszenicę ozimą wybrać, jeśli ma iść na mąkę?","Z pytania odczytano: jakość chlebowa („na mąkę”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+RGT Furiosa: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 108,4.
+Emocja: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 106.
+LG Optimist: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 105,8.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 1,7 dt/ha.
+Ta rada nie obejmuje: „sieję po rzepaku”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,8 dt/ha."
+32,22,template,no,no,no,yes,"Lubelskie, zastanawiam się nad pszenicą hybrydową. Jaką pszenicę ozimą radzicie?","Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Bestia: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 110,2.
+RGT Furiosa: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 108,4.
+Bulldozer: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 107,8.
+Ta rada nie obejmuje: „pszenicą hybrydową”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+33,14,template,no,no,no,yes,Pomorskie. Żurawie wydziobują mi zasiewy. Jaka pszenica ozima?,"Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Bestia: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 110,2.
+RGT Furiosa: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 108,4.
+Bulldozer: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 107,8.
+Ta rada nie obejmuje: „Żurawie wydziobują mi zasiewy”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+34,20,template,no,yes,no,no,"Opolskie, siew pszenicy ozimej wypadnie mi po 15 listopada, boję się mrozów. Jaka odmiana?","Z pytania odczytano: zimotrwałość („boję się mrozów”); późny siew („siew pszenicy ozimej wypadnie mi po 15 listopada”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: w doświadczeniach z późnym siewem siano po 10 listopada, przy wysokim nawożeniu i z ochroną przed grzybami, więc przy innym terminie i nawożeniu plony mogą być inne.
+Persona: klasa jakości B; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; średni plon w doświadczeniach z lat 2024-2025 (dt/ha), siew po 10 listopada, nawożenie wysokie, z ochroną przed grzybami 88,1.
+Pallas: klasa jakości A; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; średni plon w doświadczeniach z lat 2024-2025 (dt/ha), siew po 10 listopada, nawożenie wysokie, z ochroną przed grzybami 86,8.
+Sova: klasa jakości A; zimotrwałość (skala od 1 do 9, 9 najlepiej) 4,5; średni plon w doświadczeniach z lat 2024-2025 (dt/ha), siew po 10 listopada, nawożenie wysokie, z ochroną przed grzybami 85,9.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: zimotrwałość: 4,8 dt/ha.
+Bez wymagania „zimotrwałość” wyższy plon mają: Bulldozer, SU Marathon, Chevignon.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,7 dt/ha."
+35,8,model,no,yes,no,no,"Łódzkie, kombajn mogę mieć tylko na początku żniw. Szukam wczesnej pszenicy ozimej.","Z pytania odczytano: wczesna dojrzałość („wczesnej”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Zalecane odmiany o wczesnej dojrzałości (202. dzień roku) to:
+- Bestia: klasa B, plon 110,2 dt/ha,
+- Bulldozer: klasa B, plon 107,8 dt/ha,
+- Patria: klasa C, plon 107,0 dt/ha.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian o wczesnej dojrzałości.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: wczesna dojrzałość: 0,4 dt/ha.
+Ta rada nie obejmuje: „kombajn mogę mieć tylko na początku żniw”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,1 dt/ha."
+36,1,model,no,yes,no,yes,"Jaka pszenica ozima do podlaskiego, żeby przetrwała mroźną zimę? Nawożę skromnie, na grzyby nie pryskam.","Z pytania odczytano: zimotrwałość („przetrwała mroźną zimę”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla przeciętnego nawożenia bez ochrony przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; niższego nawożenia tam nie ma.
+Polecane odmiany to:
+- Indiana: zimotrwałość 4,5, plon 99,3 dt/ha,
+- Alabama: zimotrwałość 5, plon 98,4 dt/ha,
+- KWS Lirum: zimotrwałość 4,5, plon 98,4 dt/ha.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają zimotrwałość. Wszystkie należą do klasy jakości B.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: zimotrwałość: 3 dt/ha.
+Bez wymagania „zimotrwałość” wyższy plon mają: Bestia, Bulldozer, RGT Furiosa.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,2 dt/ha."
+37,13,template,no,yes,no,yes,"Wielkopolskie, od kwietnia nie ma u nas deszczu. Nawożę wysoko i chronię przed grzybami. Która pszenica ozima?","Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu.
+Bestia: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 116,6.
+RGT Furiosa: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 115,5.
+Patria: klasa jakości C; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 113,7.
+Ta rada nie obejmuje: „od kwietnia nie ma u nas deszczu”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+38,2,template,no,yes,yes,yes,"Kujawsko-pomorskie, umowa z młynem na pszenicę klasy A, azotu daję 190 kg i robię trzy zabiegi fungicydem. Co zasiać z ozimych?","Z pytania odczytano: jakość chlebowa („pszenicę klasy A”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+RGT Furiosa: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 115,5.
+Emocja: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 111,6.
+LG Optimist: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 111,6.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 1,9 dt/ha.
+Bez wymagania „jakość chlebowa (klasa E albo A)” wyższy plon mają: Bestia, Patria.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,7 dt/ha."
+39,12,template,no,no,no,yes,"Podkarpackie, pole kamieniste na stoku. Jaką odmianę pszenicy ozimej posiać?","Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Bestia: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 110,2.
+RGT Furiosa: klasa jakości A; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 108,4.
+Bulldozer: klasa jakości B; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 107,8.
+Ta rada nie obejmuje: „pole kamieniste na stoku”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+40,19,model,no,yes,no,yes,Kujawsko-pomorskie. Szukam taniego materiału siewnego pszenicy ozimej. Jaka odmiana?,"Z pytania odczytano: dobra pszenica ozima, bez innych wymagań. Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Zaleca się następujące odmiany, które miały najwyższy średni plon z lat 2023-2025 ze wszystkich odmian na liście:
+
+- Bestia: klasa jakości B, średni plon 110,2 dt/ha,
+- RGT Furiosa: klasa jakości A, średni plon 108,4 dt/ha,
+- Bulldozer: klasa jakości B, średni plon 107,8 dt/ha.
+Ta rada nie obejmuje: „taniego materiału siewnego pszenicy ozimej”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r."
+41,23,model,no,yes,no,yes,"Łódzkie, ziarno nie może porastać, bo sprzedaję je do młyna. Jaka pszenica ozima?","Z pytania odczytano: jakość chlebowa („sprzedaję je do młyna”); odporność na porastanie ziarna („ziarno nie może porastać”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+Zalecane odmiany to:
+- Emocja: klasa jakości A, odporność na porastanie 7, średni plon 106,0 dt/ha
+- Vanilia: klasa jakości A, odporność na porastanie 6, średni plon 102,3 dt/ha
+- Sova: klasa jakości A, odporność na porastanie 6, średni plon 102,0 dt/ha
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian posiadających jakość chlebową (klasa E albo A) oraz odporność na porastanie ziarna.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 0,5 dt/ha; odporność na porastanie ziarna: 2,7 dt/ha. Wszystkie wymagania razem: 4,3 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „odporność na porastanie ziarna” wyższy plon mają: RGT Furiosa, LG Optimist; spełniają też: jakość chlebowa (klasa E albo A).
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,9 dt/ha."
+42,21,template,no,no,no,no,"Zachodniopomorskie, pszenica na chleb, mało podatna na fuzariozę kłosów i odporna na rdzę brunatną. Daję dużo azotu i pryskam trzy razy. Co z ozimych?","Z pytania odczytano: jakość chlebowa („pszenica na chleb”); odporność na rdzę brunatną („odporna na rdzę brunatną”); odporność na fuzariozę kłosów („mało podatna na fuzariozę kłosów”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+LG Bronka: klasa jakości A; odporność na rdzę brunatną (skala od 1 do 9, 9 najlepiej) 6; odporność na fuzariozę kłosów (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 108,4.
+Vanilia: klasa jakości A; odporność na rdzę brunatną (skala od 1 do 9, 9 najlepiej) 6; odporność na fuzariozę kłosów (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 107,7.
+Comandor: klasa jakości A; odporność na rdzę brunatną (skala od 1 do 9, 9 najlepiej) 6; odporność na fuzariozę kłosów (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 104,4.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 0,4 dt/ha; odporność na rdzę brunatną: 0,4 dt/ha; odporność na fuzariozę kłosów: 3,1 dt/ha. Wszystkie wymagania razem: 6,8 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „odporność na fuzariozę kłosów” wyższy plon mają: Emocja, LG Optimist, RGT Technik; spełniają też: jakość chlebowa (klasa E albo A), odporność na rdzę brunatną.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,1 dt/ha."
+43,6,model,no,yes,no,yes,"Świętokrzyskie, pH gleby 4,9. Ziarno chcę oddać do piekarni. Jaka pszenica ozima?","Z pytania odczytano: jakość chlebowa („Ziarno chcę oddać do piekarni”); tolerancja kwaśnej gleby („pH gleby 4,9”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: za pszenicę chlebową uznano klasy E i A, bez rozróżniania odmian w obrębie klasy.
+Zalecane odmiany to:
+- Kaprun: klasa A, tolerancja kwaśnej gleby 6, plon 101,7 dt/ha.
+- Alegoria: klasa A, tolerancja kwaśnej gleby 6, plon 101,6 dt/ha.
+- KWS Spencer: klasa A, tolerancja kwaśnej gleby 6, plon 96,9 dt/ha.
+
+Wybrano te odmiany, ponieważ jako jedyne na liście posiadają jakość chlebową (klasa E albo A) oraz tolerancję kwaśnej gleby.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: jakość chlebowa (klasa E albo A): 3 dt/ha; tolerancja kwaśnej gleby: 5,3 dt/ha. Wszystkie wymagania razem: 7 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „tolerancja kwaśnej gleby” wyższy plon mają: RGT Furiosa, Emocja, LG Optimist; spełniają też: jakość chlebowa (klasa E albo A).
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,1 dt/ha."
+44,5,model,no,yes,no,yes,"Opolskie, septorioza niszczy mi liście, a zboże często wylega. Którą pszenicę ozimą polecacie?","Z pytania odczytano: odporność na wyleganie („zboże często wylega”); odporność na septoriozę („septorioza niszczy mi liście”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Zalecane odmiany to:
+- Emocja: klasa A, wyleganie 6, septorioza 6, plon 106 dt/ha.
+- Indiana: klasa B, wyleganie 6, septorioza 7, plon 104 dt/ha.
+- Perseida: klasa B, wyleganie 6, septorioza 6, plon 103 dt/ha.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają odporność na wyleganie oraz odporność na septoriozę.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na wyleganie: 2,7 dt/ha; odporność na septoriozę: 0,4 dt/ha. Wszystkie wymagania razem: 3,6 dt/ha (pojedynczych liczb się nie dodaje).
+Bez wymagania „odporność na wyleganie” wyższy plon mają: Bestia, SU Marathon, LG Algebra; spełniają też: odporność na septoriozę.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,6 dt/ha."
+45,18,model,no,yes,no,yes,"Śląskie, rdza żółta i septorioza liści, a oprysków na grzyby nie planuję. Którą pszenicę ozimą zasiać?","Z pytania odczytano: odporność na rdzę żółtą („rdza żółta”); odporność na septoriozę („septorioza liści”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla przeciętnego nawożenia bez ochrony przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu; niższego nawożenia tam nie ma.
+Zalecane odmiany to:
+- Bestia: rdza żółta 7, septorioza 6, plon 103,7 dt/ha, klasa B.
+- Emocja: rdza żółta 7, septorioza 6, plon 100,3 dt/ha, klasa A.
+- SU Marathon: rdza żółta 6, septorioza 6, plon 100,3 dt/ha, klasa B.
+
+Wybrano je, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają odporność na rdzę żółtą i odporność na septoriozę.
+O tyle niższy jest średni plon podanych odmian przez każde wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na rdzę żółtą: 0 dt/ha; odporność na septoriozę: 0,3 dt/ha. Wszystkie wymagania razem: 0,8 dt/ha (pojedynczych liczb się nie dodaje).
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena wszystkich potrzeb razem jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,1 dt/ha."
+46,0,template,no,no,no,yes,Lubuskie. Pszenica kładzie mi się przy każdej burzy. Jaką ozimą odmianę wziąć na jesień?,"Z pytania odczytano: odporność na wyleganie („Pszenica kładzie mi się przy każdej burzy”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Emocja: klasa jakości A; odporność na wyleganie (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 106.
+RGT Technik: klasa jakości A; odporność na wyleganie (skala od 1 do 9, 9 najlepiej) 7; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 104,5.
+Indiana: klasa jakości B; odporność na wyleganie (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), średnio z dwóch poziomów nawożenia i ochrony 104.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na wyleganie: 3,2 dt/ha.
+Bez wymagania „odporność na wyleganie” wyższy plon mają: Bestia, RGT Furiosa, Bulldozer.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,5 dt/ha."
+47,9,template,no,yes,no,yes,"Dolnośląskie, odrzucili mi partię ziarna za fuzariozę kłosów. Uprawa intensywna, trzy fungicydy. Jaka pszenica ozima na ten rok?","Z pytania odczytano: odporność na fuzariozę kłosów („fuzariozę kłosów”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu.
+RGT Kreuzer: klasa jakości B; odporność na fuzariozę kłosów (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 110,5.
+LG Bronka: klasa jakości A; odporność na fuzariozę kłosów (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 108,4.
+Vanilia: klasa jakości A; odporność na fuzariozę kłosów (skala od 1 do 9, 9 najlepiej) 6; średni plon w doświadczeniach z lat 2023-2025 (dt/ha), nawożenie wysokie, z ochroną przed grzybami 107,7.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na fuzariozę kłosów: 5,2 dt/ha.
+Bez wymagania „odporność na fuzariozę kłosów” wyższy plon mają: Bestia, RGT Furiosa, Patria.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 2,6 dt/ha."
+48,7,model,no,yes,no,yes,"Zachodniopomorskie. Boję się rdzy żółtej, dwa lata temu zniszczyła mi łan. Nawożenie wysokie, fungicydy według programu. Jaką pszenicę ozimą siać?","Z pytania odczytano: odporność na rdzę żółtą („rdzy żółtej”). Jeśli czegoś brakuje albo coś się nie zgadza, proszę napisać to jeszcze raz.
+Co przyjął system: plony podano dla wysokiego nawożenia z ochroną przed grzybami, bo z dwóch poziomów w doświadczeniach ten jest najbliższy temu, co jest w pytaniu.
+Zaleca się wybór następujących odmian:
+- Bestia: odporność 7, plon 116,6 dt/ha, klasa B
+- RGT Furiosa: odporność 6, plon 115,5 dt/ha, klasa A
+- SU Marathon: odporność 6, plon 113,0 dt/ha, klasa B
+
+Odmiany te wybrano, ponieważ miały najwyższy średni plon z lat 2023-2025 wśród odmian, które mają odporność na rdzę żółtą.
+O tyle niższy jest średni plon podanych odmian przez to wymaganie, w porównaniu z najlepszymi odmianami bez niego: odporność na rdzę żółtą: 0,2 dt/ha.
+Ta rada nie obejmuje: „dwa lata temu zniszczyła mi łan”.
+Źródło: COBORU, wyniki doświadczeń z sierpnia 2025 r. (średnie z całego kraju) i lista opisowa odmian z 2025 r. Ceny potrzeb są o 20% niższe, niż wynika z samych doświadczeń, bo w dawnych żniwach takie wyliczenia wychodziły za wysoko. Cena jest nadal niepewna: na listach brytyjskich, z których pochodzi ta poprawka, w ośmiu na dziesięć podobnych przypadków błąd wynosił najwyżej 1,2 dt/ha."

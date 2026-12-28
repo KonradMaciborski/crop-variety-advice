@@ -1,0 +1,5106 @@
+[
+{
+"name": "H512",
+"official": "H512",
+"year": "1970",
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "1200-1600",
+"months": "4-5",
+"yield_": "5-7",
+"special": "Large kernels"
+},
+{
+"name": "CCM",
+"official": "CCM",
+"year": "1974",
+"altitude": [
+1,
+1200
+],
+"altitude_text": "1-1200",
+"months": "4-5",
+"yield_": "5-7",
+"special": "Heat tolerant"
+},
+{
+"name": "H625",
+"official": "H625",
+"year": "1981",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-8",
+"yield_": "8-10",
+"special": "Prolific Good husk cover"
+},
+{
+"name": "H614D",
+"official": "H614 D",
+"year": "1986",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-9",
+"yield_": "8-10",
+"special": "Stable over locations and seasons Semi flint"
+},
+{
+"name": "H611D",
+"official": "H611 D",
+"year": "1986",
+"altitude": [
+1700,
+2400
+],
+"altitude_text": "1700-2400",
+"months": "6-9",
+"yield_": "7.8",
+"special": "Frost tolerant"
+},
+{
+"name": "H612D",
+"official": "H612 D",
+"year": "1986",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-8",
+"yield_": "7.8",
+"special": "Semi flint"
+},
+{
+"name": "H613D",
+"official": "H613 D",
+"year": "1986",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-8",
+"yield_": "8-10",
+"special": "Semi flint"
+},
+{
+"name": "H632",
+"official": "H632",
+"year": "1964",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "1200-1700",
+"months": "5-7",
+"yield_": "6-8",
+"special": "Large kernels Dent"
+},
+{
+"name": "H622",
+"official": "H622",
+"year": "1965",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "1200 - 1700",
+"months": "5-7",
+"yield_": "6-8",
+"special": "Large kernels Dent"
+},
+{
+"name": "H511",
+"official": "H511",
+"year": "1967",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "1000 - 1500",
+"months": "4-5",
+"yield_": "6-4",
+"special": "Medium maturity"
+},
+{
+"name": "KAT CB",
+"official": "KAT CB",
+"year": "1967",
+"altitude": [
+900,
+1350
+],
+"altitude_text": "900-1350",
+"months": "3-4",
+"yield_": "5-3",
+"special": "Early maturing"
+},
+{
+"name": "H6211",
+"official": "H621 1",
+"year": "2001",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-8",
+"yield_": "14-9",
+"special": "Early  Short  Semi flint"
+},
+{
+"name": "H6212",
+"official": "H621 2",
+"year": "2001",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-8 8-7-2024",
+"yield_": "15-10 ",
+"special": "Short, semi flint  Resistant to ear rot"
+},
+{
+"name": "FS650",
+"official": "FS65 0",
+"year": "2001",
+"altitude": [
+1500,
+2200
+],
+"altitude_text": "1500-2200",
+"months": "5-7",
+"yield_": "9-8",
+"special": "Tolerant to maize streak virus  Good yielder  Flint kernels"
+},
+{
+"name": "KH634 A",
+"official": "KH63 4A",
+"year": "2001",
+"altitude": [
+1400,
+1800
+],
+"altitude_text": "1400-1800",
+"months": "3-5",
+"yield_": "5-6",
+"special": "Resistant to blight, Grey leaf spot"
+},
+{
+"name": "KH600 -15A",
+"official": "KH60 0- 15A",
+"year": "2001",
+"altitude": [
+1800,
+2500
+],
+"altitude_text": "1800-2500",
+"months": "6-8",
+"yield_": "7-8",
+"special": "Good stand ability"
+},
+{
+"name": "KH600 -16A",
+"official": "KH60 0- 16A",
+"year": "2001",
+"altitude": [
+1800,
+2500
+],
+"altitude_text": "1800-2500",
+"months": "6-8",
+"yield_": "7-8",
+"special": "Stable  Good standability"
+},
+{
+"name": "PAN 99",
+"official": "PAN 99",
+"year": "2001",
+"altitude": [
+1000,
+2000
+],
+"altitude_text": "1000-2000",
+"months": "5-6",
+"yield_": "7-8",
+"special": "Grey leaf spot tolerant  Drought tolerant"
+},
+{
+"name": "PAN 5243",
+"official": "PAN 5243",
+"year": "2001",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "800-1800",
+"months": "4-5",
+"yield_": "7-8",
+"special": "Tolerant to grey leaf spot and northern leaf blight Prolific"
+},
+{
+"name": "PAN 67",
+"official": "PAN 67",
+"year": "2001",
+"altitude": [
+800,
+1600
+],
+"altitude_text": "800 - 1600",
+"months": "4-5",
+"yield_": "5-6",
+"special": "Resistant to maize streak virus  Tolerant to low soil nitrogen"
+},
+{
+"name": "H516",
+"official": "H516",
+"year": "2001",
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "1200-1500",
+"months": "4-5",
+"yield_": "7-9",
+"special": "Resistant to blight, rust and lodging"
+},
+{
+"name": "DH04",
+"official": "DH04",
+"year": "2001",
+"altitude": [
+900,
+1500
+],
+"altitude_text": "900 - 1500",
+"months": "3-4",
+"yield_": "5-6",
+"special": "Short stature"
+},
+{
+"name": "DH05",
+"official": "DH05",
+"year": "2001",
+"altitude": [
+900,
+1500
+],
+"altitude_text": "900 - 1500",
+"months": "3-4",
+"yield_": "7-5",
+"special": "High yielding and early maturing"
+},
+{
+"name": "PAN 691",
+"official": "PAN 691",
+"year": "2001",
+"altitude": [
+1700,
+2400
+],
+"altitude_text": "1700-2400",
+"months": "6-9",
+"yield_": "7-8",
+"special": "Grey leaf spot tolerant  Good standability  Low ear placement"
+},
+{
+"name": "Masen o Doubl e Cobbe r",
+"official": "Mase no Doub le Cobb er",
+"year": "2002",
+"altitude": [
+1000,
+1600
+],
+"altitude_text": "1000-1600",
+"months": "3-4",
+"yield_": "4-6.8",
+"special": "Prolific-frequency of 30-80%)  Flint kernels"
+},
+{
+"name": "PHB30 H83",
+"official": "PHB3 0H83",
+"year": "2002",
+"altitude": [
+1000,
+2000
+],
+"altitude_text": "1000-2000",
+"months": "5-6 8-7-2024",
+"yield_": "8-11 ",
+"special": "Grey leaf spot tolerant  Ear rot resistance"
+},
+{
+"name": "H6213",
+"official": "H621 3",
+"year": "2002",
+"altitude": [
+1600,
+2200
+],
+"altitude_text": "1600-2200",
+"months": "6-8",
+"yield_": "10-15",
+"special": "High yield  Drought tolerant"
+},
+{
+"name": "H626",
+"official": "H626",
+"year": "1989",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-8",
+"yield_": "8-10",
+"special": "Flint"
+},
+{
+"name": "PH1(P wani Hybrid )",
+"official": "PH1 (Pwa ni Hybri d)",
+"year": "1989",
+"altitude": [
+1,
+1200
+],
+"altitude_text": "1-12000",
+"months": "3-4",
+"yield_": "5-7",
+"special": "Tolerant to lodging/strong stalks  Drought tolerant"
+},
+{
+"name": "DLC1",
+"official": "DLC1",
+"year": "1989",
+"altitude": [
+800,
+1200
+],
+"altitude_text": "800-1200",
+"months": "2-3",
+"yield_": "2-4",
+"special": "Flint Very early"
+},
+{
+"name": "PAN 5195",
+"official": "PAN 5195",
+"year": "1995",
+"altitude": [
+1000,
+1800
+],
+"altitude_text": "1000-1800",
+"months": "4-5",
+"yield_": "5-6.3",
+"special": "Prolific  Tolerant to maize streak virus"
+},
+{
+"name": "H627",
+"official": "H627",
+"year": "1995",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-8",
+"yield_": "9-12",
+"special": "Semi-flint"
+},
+{
+"name": "PH 4",
+"official": "PH 4",
+"year": "1995",
+"altitude": [
+1,
+1200
+],
+"altitude_text": "1-1200",
+"months": "3-5",
+"yield_": "6-8",
+"special": "Heat tolerant  Good standability  Partial MSV resistance"
+},
+{
+"name": "DH01",
+"official": "DH01",
+"year": "1995",
+"altitude": [
+900,
+1400
+],
+"altitude_text": "900-1400",
+"months": "3-4",
+"yield_": "4-6",
+"special": "Early  Stays green"
+},
+{
+"name": "H513",
+"official": "H513",
+"year": "1995",
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "1200-1600",
+"months": "4-5",
+"yield_": "6-8",
+"special": "Good standability"
+},
+{
+"name": "DH02",
+"official": "DH02",
+"year": "1995",
+"altitude": [
+900,
+1400
+],
+"altitude_text": "900-1400",
+"months": "3-4",
+"yield_": "4-6",
+"special": "Early, stays green"
+},
+{
+"name": "PHB 3253",
+"official": "PHB 3253",
+"year": "1996",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "800-1800",
+"months": "4-5",
+"yield_": "7-9",
+"special": "Wide adaptation, Good standability"
+},
+{
+"name": "H623",
+"official": "H623",
+"year": "1999",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "1200-1700",
+"months": "5-7",
+"yield_": "7-9",
+"special": "Prolific  Large dent kernels"
+},
+{
+"name": "H628",
+"official": "H628",
+"year": "1999",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500 - 2100",
+"months": "6-8",
+"yield_": "9-12",
+"special": "Flint"
+},
+{
+"name": "KH600 -11D",
+"official": "KH60 0- 11D",
+"year": "2000",
+"altitude": [
+1500,
+1800
+],
+"altitude_text": "1500-1800",
+"months": "6-9",
+"yield_": "7-8",
+"special": "Good standability  Stable performance"
+},
+{
+"name": "KSTP 94",
+"official": "KSTP 94",
+"year": "2000",
+"altitude": [
+1350,
+1800
+],
+"altitude_text": "1350-1800",
+"months": "4-5 8-7-2024",
+"yield_": "4-6 ",
+"special": "Tolerant to Striga"
+},
+{
+"name": "CG414 1",
+"official": "CG41 41",
+"year": "2000",
+"altitude": [
+900,
+1700
+],
+"altitude_text": "900-1700",
+"months": "4-5",
+"yield_": "4-7",
+"special": "Earliness Fast dry down"
+},
+{
+"name": "H629",
+"official": "H629",
+"year": "2000",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-8",
+"yield_": "9-11",
+"special": "Semi dent"
+},
+{
+"name": "DH03",
+"official": "DH03",
+"year": "2000",
+"altitude": [
+900,
+1500
+],
+"altitude_text": "900-1500",
+"months": "3-4",
+"yield_": "5-6",
+"special": "Stays green  Good standability"
+},
+{
+"name": "C5051",
+"official": "C505 1",
+"year": "2000",
+"altitude": [
+1000,
+1800
+],
+"altitude_text": "1000-1800",
+"months": "4-5",
+"yield_": "5-8",
+"special": "Moderately tolerant to maize streak virus  Easy to shell"
+},
+{
+"name": "PAN 5355",
+"official": "PAN 5355",
+"year": "2000",
+"altitude": [
+1000,
+1800
+],
+"altitude_text": "1000-1800",
+"months": "4-5",
+"yield_": "5-5.9",
+"special": "Moderate MSV resistance"
+},
+{
+"name": "H515",
+"official": "H515",
+"year": "2000",
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "1200-1500",
+"months": "4-5",
+"yield_": "6-8",
+"special": "Lodge resistant"
+},
+{
+"name": "WH 699",
+"official": "WH 699",
+"year": "2002",
+"altitude": [
+1700,
+2200
+],
+"altitude_text": "1700-2200",
+"months": "6-8",
+"yield_": "7-9",
+"special": "Tolerant to smut"
+},
+{
+"name": "WH 904",
+"official": "WH 904",
+"year": "2002",
+"altitude": [
+1000,
+1700
+],
+"altitude_text": "1000-1700",
+"months": "5-6",
+"yield_": "6-9",
+"special": "Tolerant to streak virus"
+},
+{
+"name": "WS 909",
+"official": "WS 909",
+"year": "2002",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "0-1500",
+"months": "4-5",
+"yield_": "6-9",
+"special": "Tolerant to striga"
+},
+{
+"name": "H6213",
+"official": "H621 3",
+"year": "2002",
+"altitude": [
+1600,
+2200
+],
+"altitude_text": "1600-2200",
+"months": "6-8",
+"yield_": "9 -14.5",
+"special": "Semi flint"
+},
+{
+"name": "H518",
+"official": "H518",
+"year": "2002",
+"altitude": [
+1400,
+1700
+],
+"altitude_text": "1400-1700",
+"months": "4-5",
+"yield_": "7-9",
+"special": "Resistant to GLS, Rust, Blight"
+},
+{
+"name": "KH 600- 17A",
+"official": "KH 600- 17A",
+"year": "2002",
+"altitude": [
+1600,
+2300
+],
+"altitude_text": "1600-2300",
+"months": "5-6",
+"yield_": "7-11",
+"special": "Good standability"
+},
+{
+"name": "KH 600- 18A",
+"official": "KH 600- 18A",
+"year": "2002",
+"altitude": [
+1600,
+2300
+],
+"altitude_text": "1600-2300",
+"months": "5-6",
+"yield_": "8-11",
+"special": "Good disease tolerance"
+},
+{
+"name": "PAN 683",
+"official": "PAN 683",
+"year": "2003",
+"altitude": [],
+"altitude_text": "2000",
+"months": "6-7",
+"yield_": "6.9",
+"special": "Late maturity  Excellent standability  Excellent tip cover  Resistant to grey leaf spot"
+},
+{
+"name": "PAN 33",
+"official": "PAN 33",
+"year": "2003",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "800-1800",
+"months": "5-6 8-7-2024",
+"yield_": "5.3 ",
+"special": "High yielding"
+},
+{
+"name": "WH 502",
+"official": "WH 502",
+"year": "2003",
+"altitude": [
+1000,
+1700
+],
+"altitude_text": "1000-1700",
+"months": "4-5",
+"yield_": "6-9",
+"special": "Very tolerant to maize streak virus  Tolerant to grey leafspot, northern leafblight, Striga  Drought and low soil nitrogen tolerant."
+},
+{
+"name": "WH 504",
+"official": "WH 504",
+"year": "2003",
+"altitude": [
+1000,
+2000
+],
+"altitude_text": "1000-2000",
+"months": "4.5-5.5",
+"yield_": "6-9",
+"special": "Tolerant to maize streak virus, Grey leafspot and northern leaf blight  Green stems at harvest suitable for animal fodder  Tolerant to drought and low soil nitrogen"
+},
+{
+"name": "WH 505",
+"official": "WH 505",
+"year": "2003",
+"altitude": [
+500,
+2100
+],
+"altitude_text": "500-2100",
+"months": "4.5-5.5",
+"yield_": "6-9",
+"special": "Tolerant to maize streak virus, Grey leafspot and northern leaf blight  Green stems at harvest suitable for animal fodder  Tolerant low soil nitrogen"
+},
+{
+"name": "WH 509",
+"official": "WH 509",
+"year": "2003",
+"altitude": [
+1000,
+1700
+],
+"altitude_text": "1000-1700",
+"months": "5-6",
+"yield_": "6-9",
+"special": "Tolerant to maize streak virus, Grey leafspot and northern leaf blight  Tolerant to drought"
+},
+{
+"name": "WH 403",
+"official": "WH 403",
+"year": "2003",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "1000-1500",
+"months": "4.5",
+"yield_": "5-8",
+"special": "Tolerant to leaf diseases  Green stems at harvest suitable for animal fodder"
+},
+{
+"name": "WS 102",
+"official": "WS 102",
+"year": "2003",
+"altitude": [
+0,
+1200
+],
+"altitude_text": "0-1200",
+"months": "3-3.8",
+"yield_": "2-3",
+"special": "Tolerant to maize streak virus, drought and low soil nitrogen"
+},
+{
+"name": "WH50 1",
+"official": "WH5 01",
+"year": "2003",
+"altitude": [
+1300,
+1700
+],
+"altitude_text": "1300-1700",
+"months": "5-6 8-7-2024",
+"yield_": "7-9 ",
+"special": "Suitable for low input production  Tolerant to grey leafspot, maize streak"
+},
+{
+"name": "WH50 1",
+"official": "WH5 01",
+"year": "2003",
+"altitude": [
+1300,
+1700
+],
+"altitude_text": "1300-1700",
+"months": "5-6",
+"yield_": "7-9",
+"special": "Suitable for low input production  Tolerant to grey leafspot, maize streak virus and northern leafblight"
+},
+{
+"name": "WS 103",
+"official": "WS 103",
+"year": "2003",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "0-1500",
+"months": "3-4",
+"yield_": "3-4",
+"special": "Tolerant to maize streak virus, grey leafspot, northern blight, drought and low soil nitrogen"
+},
+{
+"name": "H519",
+"official": "H519",
+"year": "2003",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "1200-1700",
+"months": "4-5",
+"yield_": "6.5",
+"special": "Prolific Resistant to ear rots, rust, grey leaf spot, northern leaf blight, stem and root lodging  Semi dent"
+},
+{
+"name": "H520",
+"official": "H520",
+"year": "2003",
+"altitude": [
+1400,
+1700
+],
+"altitude_text": "1400-1700",
+"months": "4-5",
+"yield_": "4.5",
+"special": "Better resistance to northern blight, rust, ear rot, stem and root lodging  Semi flint  Good husk cover"
+},
+{
+"name": "H521",
+"official": "H521",
+"year": "2003",
+"altitude": [
+1000,
+1600
+],
+"altitude_text": "1000-1600",
+"months": "4-5.5",
+"yield_": "4.5",
+"special": "More tolerant to grey leafspot, leafblight, root and stalk lodging  Semi dent"
+},
+{
+"name": "H522",
+"official": "H522",
+"year": "2003",
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "1200-1600",
+"months": "4-5",
+"yield_": "6.3",
+"special": "Tolerant to grey leaf spot, Resistant to ear rot, root and stalk lodging  Semi dent"
+},
+{
+"name": "H523",
+"official": "H523",
+"year": "2003",
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "1200-1600",
+"months": "4-5",
+"yield_": "6.6",
+"special": "Tolerant to grey leafspot, Resistant to root and stalk lodging  Semi dent"
+},
+{
+"name": "DH 8",
+"official": "DH 8",
+"year": "2003",
+"altitude": [
+900,
+1500
+],
+"altitude_text": "900-1500",
+"months": "3-4 8-7-2024",
+"yield_": "4.9 ",
+"special": "Good performance in low yielding environments"
+},
+{
+"name": "PHB 30G97",
+"official": "PHB 30G9 7",
+"year": "2003",
+"altitude": [
+1200,
+2000
+],
+"altitude_text": "1200-2000",
+"months": "4-5",
+"yield_": "6-9",
+"special": "Resistant to grey leafspot  Resistant to ear rots  Tolerant to maize streak virus  Good grain quality"
+},
+{
+"name": "Lagrot ech early",
+"official": "Lagro tech early",
+"year": "2003",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "Below 1500",
+"months": "2.7-3.5",
+"yield_": "2.3",
+"special": "Good ear cover  Early maturing  Striga tolerant  Drought escaping"
+},
+{
+"name": "Simba 61",
+"official": "Simb a 61",
+"year": "2003",
+"altitude": [],
+"altitude_text": "1800",
+"months": "4.5",
+"yield_": "7-10",
+"special": "Tolerant to MSV and GLS"
+},
+{
+"name": "DK 8071",
+"official": "DK 8071",
+"year": "2003",
+"altitude": [
+1500,
+1700
+],
+"altitude_text": "1500-1700",
+"months": "5",
+"yield_": "6-9",
+"special": "Flint grain"
+},
+{
+"name": "DK 8031",
+"official": "DK 8031",
+"year": "2003",
+"altitude": [
+900,
+1700
+],
+"altitude_text": "900-1700",
+"months": "4 - 4.7",
+"yield_": "6-8",
+"special": "GLS tolerant"
+},
+{
+"name": "KSH62 14",
+"official": "KSH6 214",
+"year": "2004",
+"altitude": [
+1600,
+2100
+],
+"altitude_text": "1600-2100",
+"months": "6-7",
+"yield_": "9-12",
+"special": "Tolerance to GLS, leaf blight  Lodging resistant  Early maturing"
+},
+{
+"name": "KSH62 4",
+"official": "KSH6 24",
+"year": "2004",
+"altitude": [
+1500,
+1800
+],
+"altitude_text": "1500-1800",
+"months": "5-6",
+"yield_": "8-11",
+"special": "Tolerance to GLS, leaf blight, rust"
+},
+{
+"name": "DH 10",
+"official": "DH 10",
+"year": "2004",
+"altitude": [
+800,
+1400
+],
+"altitude_text": "800-1400",
+"months": "3-4",
+"yield_": "5-6",
+"special": "Resistant to rust, ear rot and lodging  Good husk cover  Short stature"
+},
+{
+"name": "DH 09",
+"official": "DH 09",
+"year": "2004",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "1000-1500",
+"months": "3-4",
+"yield_": "3-5",
+"special": "Resistant to root and stalk lodging  Good husk cover"
+},
+{
+"name": "PAN 15",
+"official": "PAN 15",
+"year": "2004",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "800-1800",
+"months": "4-5",
+"yield_": "4-6",
+"special": "Resistant to blight, rust, MSV, GLS  Good husk cover and standability"
+},
+{
+"name": "KH500 -34A",
+"official": "KH50 0- 34A",
+"year": "2004",
+"altitude": [
+1300,
+1800
+],
+"altitude_text": "1300-1800",
+"months": "5-6 8-7-2024",
+"yield_": "6-8 ",
+"special": "Early maturing  Resistant to rust, MSV, blight"
+},
+{
+"name": "KK SYN-1",
+"official": "KK SYN- 1",
+"year": "2004",
+"altitude": [
+1500,
+1800
+],
+"altitude_text": "1500-1800",
+"months": "3-4",
+"yield_": "4-5",
+"special": "Wide adaptability  Responsive to low input environment  Resistant to MSV"
+},
+{
+"name": "SC Duma 41",
+"official": "SC Dum a 41",
+"year": "2004",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "800-1800",
+"months": "4-5",
+"yield_": "6-7",
+"special": "Resistant to ear rot, rust, MSV, mottle virus, drought  Early maturity"
+},
+{
+"name": "SC Duma 43",
+"official": "SC Dum a 43",
+"year": "2004",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "800-1800",
+"months": "4-5",
+"yield_": "6-7",
+"special": "Resistant to ear rot, rust, MSV, drought  Early maturity"
+},
+{
+"name": "FICA 4",
+"official": "FICA 4",
+"year": "2004",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "800-1800",
+"months": "4-5",
+"yield_": "6-7",
+"special": "Resistant to, rust, MSV, GLS, blight  Good husk cover, drought  Striga tolerant"
+},
+{
+"name": "DKC 80-53",
+"official": "DKC 80- 53",
+"year": "2004",
+"altitude": [
+900,
+1700
+],
+"altitude_text": "900-1700",
+"months": "4-5",
+"yield_": "5-8",
+"special": "Tolerance to GLS, MSV  Good standability  Wide adaptability, Prolific"
+},
+{
+"name": "DKC 80-73",
+"official": "DKC 80- 73",
+"year": "2004",
+"altitude": [
+1500,
+1700
+],
+"altitude_text": "1500-1700",
+"months": "5-6",
+"yield_": "7-10",
+"special": "Tolerance to GLS, MSVt, Diplodia  Good husk cover"
+},
+{
+"name": "DKC 80-33",
+"official": "DKC 80- 33",
+"year": "2004",
+"altitude": [
+900,
+1700
+],
+"altitude_text": "900-1700",
+"months": "5-6",
+"yield_": "6-8",
+"special": "Resistant to GLS  Good standability"
+},
+{
+"name": "WS 202",
+"official": "WS 202",
+"year": "2004",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "0-1500",
+"months": "3-4",
+"yield_": "3-5",
+"special": "Resistant to MSV, drought, low soil nitrogen"
+},
+{
+"name": "KH500 -21A",
+"official": "KH50 0- 21A",
+"year": "2004",
+"altitude": [
+1600,
+2000
+],
+"altitude_text": "1600-2000",
+"months": "5-6",
+"yield_": "7-8",
+"special": "Good standability, Husk cover  Resistant to MSV, head smut  Early maturing"
+},
+{
+"name": "KH500 -31A",
+"official": "KH50 0- 31A",
+"year": "2004",
+"altitude": [
+1800,
+2100
+],
+"altitude_text": "1800-2100",
+"months": "6-7",
+"yield_": "6-7",
+"special": "Resistant to, rust, MSV, blight  Stays green (for fodder)"
+},
+{
+"name": "KH500 -32A",
+"official": "KH50 0- 32A",
+"year": "2004",
+"altitude": [
+1300,
+1800
+],
+"altitude_text": "1300-1800",
+"months": "5-6 8-7-2024",
+"yield_": "6-8 ",
+"special": "Resistant to blight, rust, MSV"
+},
+{
+"name": "KH500 -33A",
+"official": "KH50 0- 33A",
+"year": "2004",
+"altitude": [
+1400,
+1800
+],
+"altitude_text": "1400-1800",
+"months": "5-6",
+"yield_": "7",
+"special": "Resistant to blight"
+},
+{
+"name": "KK SYN-2",
+"official": "KK SYN- 2",
+"year": "2004",
+"altitude": [
+1500,
+1800
+],
+"altitude_text": "1500-1800",
+"months": "3-4",
+"yield_": "5-6",
+"special": "Wide adaptability  Responsive to low input environment  Resistant to MSV"
+},
+{
+"name": "KH 631Q",
+"official": "KH 631Q",
+"year": "2004",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "1000-1500",
+"months": "4-5",
+"yield_": "5-7",
+"special": "Quality protein maize  Good husk cover  Resistant to GLS, ear rot, rust, blight"
+},
+{
+"name": "EMB 204",
+"official": "EMB 204",
+"year": "2004",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "1000-1500",
+"months": "5-6",
+"yield_": "7-8",
+"special": "Quality protein maize  Good husk cover  Resistant to GLS, ear rot, rust, blight"
+},
+{
+"name": "Ua Kayon go 1",
+"official": "Ua Kayo ngo 1",
+"year": "2004",
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "1200-1600",
+"months": "4-5",
+"yield_": "4",
+"special": "Resistant to striga"
+},
+{
+"name": "KH600 -20A",
+"official": "KH60 0- 20A",
+"year": "2005",
+"altitude": [
+1800,
+2300
+],
+"altitude_text": "1800-2300",
+"months": "5-6",
+"yield_": "8-9",
+"special": "Good standability  Good resistance to blight"
+},
+{
+"name": "PAN 4M-21",
+"official": "PAN 4M- 21",
+"year": "2005",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "1000-1500",
+"months": "3-4",
+"yield_": "4-5",
+"special": "Drought tolerant  Flint grain  Good husk cover  Double cobber"
+},
+{
+"name": "SC Punda Milia 53",
+"official": "SC Pund a Milia 53",
+"year": "2005",
+"altitude": [
+1800,
+1900
+],
+"altitude_text": "1800-1900",
+"months": "5-6",
+"yield_": "8-13",
+"special": "Good standability, Tolerant to grey leaf spot  Tolerant to maize streak virus"
+},
+{
+"name": "SC Simba 63",
+"official": "SC Simb a 63",
+"year": "2005",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200-1800",
+"months": "4-5",
+"yield_": "5-10",
+"special": "Drought tolerant, Tolerant to grey leaf spot, MSV, blight and ear rot"
+},
+{
+"name": "PHB 30G19",
+"official": "PHB 30G1 9",
+"year": "2006",
+"altitude": [
+1000,
+1800
+],
+"altitude_text": "1000-1800",
+"months": "5-6 8-7-2024",
+"yield_": "8-10 ",
+"special": "Resistant to grey leaf spot  Low ear placement  Good husk cover and standability  Lodging resistant"
+},
+{
+"name": "PHB 30V53",
+"official": "PHB 30V5 3",
+"year": "2006",
+"altitude": [
+1200,
+2000
+],
+"altitude_text": "1200-2000",
+"months": "5-6",
+"yield_": "8-11",
+"special": "Resistant to grey leaf spot  Tolerant to maize streak virus  Low ear placement  Good husk cover"
+},
+{
+"name": "SC Temb o 73",
+"official": "SC Tem bo 73",
+"year": "2006",
+"altitude": [
+1800,
+1900
+],
+"altitude_text": "1800-1900",
+"months": "5-6",
+"yield_": "8-12",
+"special": "Good standability  Tolerant to grey leaf spot  Tolerant to maize streak virus"
+},
+{
+"name": "SC Temb o 71",
+"official": "SC Tem bo 71",
+"year": "2006",
+"altitude": [
+1800,
+1900
+],
+"altitude_text": "1800-1900",
+"months": "5-5.5",
+"yield_": "8-13",
+"special": "Tolerant to GLS & MSV  Good standability"
+},
+{
+"name": "SC Punda Milia 51",
+"official": "SC Pund a Milia 51",
+"year": "2006",
+"altitude": [
+800,
+1600
+],
+"altitude_text": "800-1600",
+"months": "4-4.5",
+"yield_": "6-8",
+"special": "Tolerant to GLS & MSV  Good standability  Wide adaptability"
+},
+{
+"name": "WH 602",
+"official": "WH 602",
+"year": "2006",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH 101",
+"official": "WH 101",
+"year": "2006",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH 401",
+"official": "WH 401",
+"year": "2006",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH 402",
+"official": "WH 402",
+"year": "2006",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH 507",
+"official": "WH 507",
+"year": "2006",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH 508",
+"official": "WH 508",
+"year": "2006",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "DH 06",
+"official": "DH 06",
+"year": "2007",
+"altitude": [
+900,
+1500
+],
+"altitude_text": "900-1500",
+"months": "3-4",
+"yield_": "4-6.5",
+"special": "Good standability  Good husk cover"
+},
+{
+"name": "DH 11",
+"official": "DH 11",
+"year": "2007",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "DH 12",
+"official": "DH 12",
+"year": "2007",
+"altitude": [
+900,
+1400
+],
+"altitude_text": "900-1400",
+"months": "3-4",
+"yield_": "4-6",
+"special": "Tolerant to blight and rust  Resistant to stalk lodge"
+},
+{
+"name": "Ua Kayon go 2",
+"official": "Ua Kayo ngo 2",
+"year": "2007",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "1000-1500",
+"months": "4-5 8-7-2024",
+"yield_": "4.2 ",
+"special": "Tolerant to herbicide for striga control, GLS and MSV"
+},
+{
+"name": "Ua Kayon go 3",
+"official": "Ua Kayo ngo 3",
+"year": "2007",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "1000-1500",
+"months": "4-5",
+"yield_": "4.3",
+"special": "Tolerant to herbicide for striga control, GLS and MSV, root and stalk lodging"
+},
+{
+"name": "EV042 71",
+"official": "EV04 271",
+"year": "2007",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "4-5",
+"yield_": "4.5",
+"special": "Resistant to rust  Good standability"
+},
+{
+"name": "PH 5",
+"official": "PH 5",
+"year": "2007",
+"altitude": [
+0,
+1250
+],
+"altitude_text": "0-1250",
+"months": "4-5",
+"yield_": "6-8",
+"special": "Resistant to lodging, Ear rot and rust  Good husk cover  Good standability"
+},
+{
+"name": "WS30 3",
+"official": "WS3 03",
+"year": "2007",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "PAN 4M-19",
+"official": "PAN 4M- 19",
+"year": "2008",
+"altitude": [
+900,
+1500
+],
+"altitude_text": "900-1500",
+"months": "3-4",
+"yield_": "4-6",
+"special": "Flint ,Drought tolerant  Prolific  Early maturing  Fast dry down  Good standability"
+},
+{
+"name": "PAN 4M-17",
+"official": "PAN 4M- 17",
+"year": "2008",
+"altitude": [
+900,
+1500
+],
+"altitude_text": "900-1500",
+"months": "3-4",
+"yield_": "4-6",
+"special": "Flint  Drought tolerant  Early maturing"
+},
+{
+"name": "PAN 69",
+"official": "PAN 69",
+"year": "2008",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "1200-1700",
+"months": "4-5",
+"yield_": "7-10",
+"special": "Wide adaptability  Good standability  Tolerant to leaf diseases"
+},
+{
+"name": "PAN 57",
+"official": "PAN 57",
+"year": "2008",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "1200-1700",
+"months": "4-5",
+"yield_": "6-8",
+"special": "Flint  Tolerant to leaf diseases"
+},
+{
+"name": "PAN 7M-97",
+"official": "PAN 7M- 97",
+"year": "2008",
+"altitude": [
+1400,
+1700
+],
+"altitude_text": "1400-1700",
+"months": "4-5",
+"yield_": "7-10",
+"special": "Good standability  Prolific"
+},
+{
+"name": "PAN 8M-91",
+"official": "PAN 8M- 91",
+"year": "2008",
+"altitude": [
+1400,
+2000
+],
+"altitude_text": "1400-2000",
+"months": "5-6",
+"yield_": "8-10",
+"special": "Excellent GLS and rust tolerance  Good for silage  Prolific"
+},
+{
+"name": "PAN 7M-89",
+"official": "PAN 7M- 89",
+"year": "2008",
+"altitude": [
+1400,
+2000
+],
+"altitude_text": "1400-2000",
+"months": "5-6",
+"yield_": "8-10",
+"special": "Tolerant to leaf diseases"
+},
+{
+"name": "KH500 -35E",
+"official": "KH50 0- 35E",
+"year": "2008",
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "1200-1600",
+"months": "4-5 8-7-2024",
+"yield_": "7 ",
+"special": "Resistant GLS, MSV, rust & blight  Staygreen"
+},
+{
+"name": "KH500 -36E",
+"official": "KH50 0- 36E",
+"year": "2008",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200-1800",
+"months": "4-5",
+"yield_": "7",
+"special": "Resistant MSV, rust & blight  Flint"
+},
+{
+"name": "KH500 -37E",
+"official": "KH50 0- 37E",
+"year": "2008",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200-1800",
+"months": "4-5",
+"yield_": "8",
+"special": "Resistant MSV, rust & blight"
+},
+{
+"name": "KH500 -39E",
+"official": "KH50 0- 39E",
+"year": "2008",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200-1800",
+"months": "4-5",
+"yield_": "8-9",
+"special": "Resistant GLS & blight"
+},
+{
+"name": "KEMB U 214",
+"official": "KEM BU 214",
+"year": "2008",
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "1200-1600",
+"months": "4-5",
+"yield_": "7",
+"special": "Tolerant to stem borers"
+},
+{
+"name": "KH500 -40E",
+"official": "KH50 0- 40E",
+"year": "2008",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200-1800",
+"months": "4-5",
+"yield_": "7",
+"special": "Resistant to insect  Tolerant to drought and low N"
+},
+{
+"name": "MKH5 00- 44A",
+"official": "KH50 0- 44A",
+"year": "2008",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "4-5",
+"yield_": "6.95",
+"special": "Tolerant to MSV  Early"
+},
+{
+"name": "KH500 -22A",
+"official": "KH50 0- 22A",
+"year": "2008",
+"altitude": [
+1200,
+2100
+],
+"altitude_text": "1200-2100",
+"months": "4-5",
+"yield_": "6.9",
+"special": "Tolerant to MSV  Early"
+},
+{
+"name": "KH500 -43A",
+"official": "KH50 0- 43A",
+"year": "2008",
+"altitude": [
+1200,
+2100
+],
+"altitude_text": "1200-2100",
+"months": "4-5",
+"yield_": "6.5",
+"special": "Tolerant to MSV  Double cobber  High foliage (dual purpose)"
+},
+{
+"name": "KK BS- 04",
+"official": "KK BS- 04",
+"year": "2008",
+"altitude": [],
+"altitude_text": "All striga infested regions",
+"months": "4-5",
+"yield_": "5-5.5",
+"special": "Tolerant to striga, drought & low N  Resistant to rust &GLS  Good standability"
+},
+{
+"name": "KDH4 SBR",
+"official": "KDH4 SBR",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "5.15",
+"special": "Resistant to stem borers  Tolerant to drought & low N"
+},
+{
+"name": "KDH5 SBR",
+"official": "KDH5 SBR",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "4.77",
+"special": "Resistant to stem borers  Tolerant to drought & low N"
+},
+{
+"name": "KDH6 SBR",
+"official": "KDH6 SBR",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "8-7-2024",
+"yield_": "5.06 ",
+"special": "Resistant to stem borers"
+},
+{
+"name": "KDH4 14-01 SBR",
+"official": "KDH4 14- 01 SBR",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "5.15",
+"special": "Resistant to stem borers  Tolerant to drought & low N"
+},
+{
+"name": "KDH4 14-02 SBR",
+"official": "KDH4 14- 02 SBR",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "4.77",
+"special": "Resistant to stem borers  Tolerant to drought & low N"
+},
+{
+"name": "KDH4 14-03 SBR",
+"official": "KDH4 14- 03 SBR",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "5.06",
+"special": "Resistant to stem borers  Tolerant to drought & low N"
+},
+{
+"name": "KH600 -23A",
+"official": "KH60 0- 23A",
+"year": "2008",
+"altitude": [
+1800,
+2500
+],
+"altitude_text": "1800-2500",
+"months": "5-6",
+"yield_": "8.6- 14.8",
+"special": "Resistant to GLS, rust & blight  Less lodging"
+},
+{
+"name": "KH600 -24A",
+"official": "KH60 0- 24A",
+"year": "2008",
+"altitude": [
+1800,
+2500
+],
+"altitude_text": "1800-2500",
+"months": "5-6",
+"yield_": "8.6- 14.8",
+"special": "Resistant to GLS, rust & blight  Less lodging"
+},
+{
+"name": "KH600 -24A",
+"official": "KH60 0- 24A",
+"year": "2008",
+"altitude": [
+1800,
+2500
+],
+"altitude_text": "1800-2500",
+"months": "5-6",
+"yield_": "8.7- 14.9",
+"special": "Resistant to GLS, rust & blight  Less lodging"
+},
+{
+"name": "KS- DH14",
+"official": "KS- DH14",
+"year": "2008",
+"altitude": [
+800,
+1300
+],
+"altitude_text": "800-1300",
+"months": "3.5 - 4.5",
+"yield_": "5.0 - 6.5",
+"special": "Drought tolerant  Lodging resistant  Stays green"
+},
+{
+"name": "KS- H6216",
+"official": "KS- H621 6",
+"year": "2008",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-7",
+"yield_": "8.0 – 9.5",
+"special": "Lodging resistant  Flint kernels"
+},
+{
+"name": "KS- H524",
+"official": "KS- H524",
+"year": "2008",
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "1200-1500",
+"months": "4-5",
+"yield_": "7.5 - 8.5",
+"special": "Resistant to rust  GLS & ear rot"
+},
+{
+"name": "KS- H6217",
+"official": "KS- H621 7",
+"year": "2008",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500-2100",
+"months": "6-7",
+"yield_": "8.5 – 10",
+"special": "Lodging resistant  Flint kernels"
+},
+{
+"name": "KS- DH13",
+"official": "KS- DH13",
+"year": "2008",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "800-1800",
+"months": "3.5 - 4.5",
+"yield_": "4.5 – 7.6",
+"special": "Good husk cover  Drought tolerant  Resistant to Ear rot, GLS, blight & rust"
+},
+{
+"name": "KS- H6502",
+"official": "KS- H650 2",
+"year": "2008",
+"altitude": [
+1300,
+1800
+],
+"altitude_text": "1300-1800",
+"months": "5-6 8-7-2024",
+"yield_": "7.5 – 9.0 ",
+"special": "Resistant to rust, Lodging resistant  Tolerant to GLS & blight"
+},
+{
+"name": "KS- H6503",
+"official": "KS- H650 3",
+"year": "2008",
+"altitude": [
+1300,
+1800
+],
+"altitude_text": "1300-1800",
+"months": "5-6",
+"yield_": "7.5 – 9.0",
+"special": "Resistant to rust  Lodging resistant  Tolerant to GLS & blight"
+},
+{
+"name": "PHB 30D79",
+"official": "PHB 30D7 9",
+"year": "2008",
+"altitude": [
+1000,
+1800
+],
+"altitude_text": "1000-1800",
+"months": "5-6",
+"yield_": "7-11",
+"special": "Good tolerance to blight & MSV  Resistant to GLS  Strong stalks"
+},
+{
+"name": "WH00 2",
+"official": "WH0 02",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WS10 5",
+"official": "WS1 05",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WS20 2",
+"official": "WS2 02",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH40 4",
+"official": "WH4 04",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH30 1",
+"official": "WH3 01",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH30 2",
+"official": "WH3 02",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH40 5",
+"official": "WH4 05",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH60 5",
+"official": "WH6 05",
+"year": "2008",
+"altitude": [],
+"altitude_text": "",
+"months": "",
+"yield_": "",
+"special": ""
+},
+{
+"name": "WH60 1",
+"official": "WH6 01",
+"year": "2009",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500 – 2100",
+"months": "5 – 6",
+"yield_": "6-9",
+"special": "Tolerant to GLS & blight  Lodging resistant  Good husk cover"
+},
+{
+"name": "WS20 4",
+"official": "WS2 04",
+"year": "2009",
+"altitude": [
+800,
+1400
+],
+"altitude_text": "800 – 1400",
+"months": "3-4",
+"yield_": "4 t o 3",
+"special": "Tolerant to GLS, MSV, blight, drought & Low nitrogen  Striga resistant"
+},
+{
+"name": "PAN 697",
+"official": "PAN 697",
+"year": "2010",
+"altitude": [
+1500,
+2000
+],
+"altitude_text": "1500-2000",
+"months": "5-5.5",
+"yield_": "8-10",
+"special": "Tolerant to leaf diseases especially MSV  Good husk cover  Very attractive cobs"
+},
+{
+"name": "PAN 5M-35",
+"official": "PAN 5M- 35",
+"year": "2010",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "1200-1700",
+"months": "4-4.5 8-7-2024",
+"yield_": "7-8 ",
+"special": "Double cobber, Good husk cover  Flint  Good on leaf diseases"
+},
+{
+"name": "PAN 63",
+"official": "PAN 63",
+"year": "2010",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "1200-1700",
+"months": "4-4.5",
+"yield_": "7-8",
+"special": "Prolific  Flint grained  Excellent tolerance to leaf diseases including MSV  Very good drought tolerance and adaptability  Very hard grain"
+},
+{
+"name": "KH500 -48A",
+"official": "KH50 0- 48A",
+"year": "2010",
+"altitude": [
+1400,
+1800
+],
+"altitude_text": "1400-1800",
+"months": "4-5",
+"yield_": "6-7",
+"special": "Resistant to MSV, GLS and Turcicum blight  Flint grains  Dual purpose  Large cobs"
+},
+{
+"name": "KH500 -42A",
+"official": "KH50 0- 42A",
+"year": "2010",
+"altitude": [
+1400,
+1800
+],
+"altitude_text": "1400-1800",
+"months": "4-5",
+"yield_": "6-7",
+"special": "Resistant to MSV, GLS and Turcicum blight  Dual purpose  Flint like – intermediate grains  Large cobs"
+},
+{
+"name": "KH500 -49A",
+"official": "KH50 0- 49A",
+"year": "2010",
+"altitude": [
+1400,
+1800
+],
+"altitude_text": "1400-1800",
+"months": "4-5",
+"yield_": "6-7",
+"special": "Resistant to MSV, GLS and Turcicum blight, Dual purpose  Intermediate –dent grains  Medium size cobs  Grown in medium altitude transitional areas"
+},
+{
+"name": "WH40 6",
+"official": "WH4 06",
+"year": "2010",
+"altitude": [
+1000,
+1700
+],
+"altitude_text": "1000 - 1700",
+"months": "5-6",
+"yield_": "6 - 8",
+"special": "V. good tolerance to MSV, GLS and Blight  Strong Green stem at harvest , use as cattle fodder"
+},
+{
+"name": "WH00 3",
+"official": "WH0 03",
+"year": "2010",
+"altitude": [
+0,
+1000
+],
+"altitude_text": "0 - 1000",
+"months": "3-4",
+"yield_": "5",
+"special": "V. good Tolerance to MSV/GLS  Good tolerance to Drought and low nitrogen"
+},
+{
+"name": "WH60 5",
+"official": "WH6 05",
+"year": "2010",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "High potential zone 1500- 2100m.a.s.l",
+"months": "5-6 8-7-2024",
+"yield_": "6-9 ",
+"special": "Good tolerance to MSV, GLS and Blight"
+},
+{
+"name": "WH40 4",
+"official": "WH4 04",
+"year": "2010",
+"altitude": [
+1000,
+1700
+],
+"altitude_text": "Medium altitude zone, 1000-1700 m.a.s.l",
+"months": "5-6",
+"yield_": "6-8",
+"special": "V. good tolerance to MSV, GLS and blight  Strong Green stem at harvest used as cattle fodder"
+},
+{
+"name": "WH30 2",
+"official": "WH3 02",
+"year": "2010",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "Transitional and Early, Low potential zone 0-1500 m.a.s.l",
+"months": "4-5",
+"yield_": "4-6",
+"special": "V. good tolerance to MSV/GLS  Good tolerance to Drought and Low Nitrogen  Suitable for short 2nd season planting"
+},
+{
+"name": "WH60 2",
+"official": "WH6 02",
+"year": "2010",
+"altitude": [
+1500,
+2000
+],
+"altitude_text": "High potential zone 1500- 2000 m.a.s.l",
+"months": "5.5-6.5",
+"yield_": "7-10",
+"special": "Tolerant to MSV, GLS and Rust  Tolerant to drought and Low nitrogen  Tolerant to lodging"
+},
+{
+"name": "WH50 8",
+"official": "WH5 08",
+"year": "2010",
+"altitude": [
+1000,
+1700
+],
+"altitude_text": "Medium to High 1000- 1700 m.a.s.l",
+"months": "5-6",
+"yield_": "6-9",
+"special": "Tolerant to MSV/GLS and Blight  Tolerant to Drought/Low Nitrogen  Strong ever Green stems at harvest"
+},
+{
+"name": "WH50 7",
+"official": "WH5 07",
+"year": "2010",
+"altitude": [
+1000,
+1700
+],
+"altitude_text": "Medium to High 1000- 1700 m.a.s.l",
+"months": "5-6",
+"yield_": "6-9",
+"special": "Tolerant to MSV/GLS and Blight  Tolerant to Drought/Low Nitrogen  Strong ever Green stems at harvest"
+},
+{
+"name": "WH40 1",
+"official": "WH4 01",
+"year": "2010",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "Medium potential zone 0-1500 m.a.s.l",
+"months": "4-5 8-7-2024",
+"yield_": "5-7 ",
+"special": "Tolerant to MSV/GLS and Blight  Tolerant to Drought and Low Nitrogen."
+},
+{
+"name": "WH40 2",
+"official": "WH4 02",
+"year": "2010",
+"altitude": [
+0,
+1700
+],
+"altitude_text": "Medium to Late 0-1700 m.a.s.l",
+"months": "4.5 – 5.5",
+"yield_": "5-8",
+"special": "Tolerant to MSV/GLS and Blight  Ever Green strong stem at harvest- suitable for fodder"
+},
+{
+"name": "WH30 1",
+"official": "WH3 01",
+"year": "2010",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "0-1500 m.a.s.l",
+"months": "4-5.0",
+"yield_": "4.6",
+"special": "Tolerant to MSV, GLS and Blight  Tolerant to Drought and Low Nitrogen  Particularly suitable for green maize"
+},
+{
+"name": "WH20 2",
+"official": "WH2 02",
+"year": "2010",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "Low potential zones 0-1500 m.a.s.l",
+"months": "4.0-5.0",
+"yield_": "3-5",
+"special": "Tolerant to MSV, Drought and Low Nitrogen  Cheaper option for farmers  Good 2nd season crop in medium altitudes"
+},
+{
+"name": "WH00 2",
+"official": "WH0 02",
+"year": "2010",
+"altitude": [
+0,
+1200
+],
+"altitude_text": "0-1200 m.a.s.l Coast and Lowlands",
+"months": "4.5-5.5",
+"yield_": "5-7",
+"special": "Tolerant to MSV, GLS and Blight  Tolerant to Drought and Low Nitrogen  Suitable for 2nd season planting"
+},
+{
+"name": "WH10 1",
+"official": "WH1 01",
+"year": "2010",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "0-1500 m.a.s.l Lowlands and Transitional",
+"months": "3.5-4.5",
+"yield_": "4-5",
+"special": "Tolerant to MSV, GLS and Blight  Tolerant to Drought and Low Nitrogen  Suitable for 2nd season planting"
+},
+{
+"name": "WH 105",
+"official": "WH 105",
+"year": "2010",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "0-1500 m.a.s.l Lowlands and Transitional",
+"months": "3.5-4.5",
+"yield_": "3-4",
+"special": "Tolerant to MSV, GLS and Blight  Tolerant to Drought and Low Nitrogen  Suitable for 2nd season planting"
+},
+{
+"name": "WSQ1 04",
+"official": "WSQ 104",
+"year": "2010",
+"altitude": [
+0,
+1200
+],
+"altitude_text": "0-1200 m.a.s.l Lowlands and Transitional",
+"months": "3-3.5 8-7-2024",
+"yield_": "2-4 ",
+"special": "Quality protein maize (QPM)  Tolerant to MSV, GLS and blight  Tolerant to Drought."
+},
+{
+"name": "WS 303",
+"official": "WS 303",
+"year": "2010",
+"altitude": [
+0,
+1500
+],
+"altitude_text": "0-1500 m.a.s.l Low-Mid altitudes wet",
+"months": "4-5",
+"yield_": "6",
+"special": "Tolerant to MSC, GLS and Rust, Tolerant to drought and Low Nitrogen, Resistant to Striga"
+},
+{
+"name": "KSH62 19",
+"official": "KSH6 219",
+"year": "2010",
+"altitude": [
+1500,
+2100
+],
+"altitude_text": "1500 - 2100",
+"months": "6-7",
+"yield_": "10 – 15.5",
+"special": "Resistant to grey leaf spot  Resistant to both root and stem lodge  Big semi – flint kernels"
+},
+{
+"name": "KSH52 7",
+"official": "KSH5 27",
+"year": "2010",
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "1200 - 1500",
+"months": "4-5",
+"yield_": "8-10",
+"special": "Resistant to Grey leaf Spot  Resistant to Blight  Resistant to rust"
+},
+{
+"name": "KS- 6505",
+"official": "KS- 6505",
+"year": "2010",
+"altitude": [
+1350,
+1700
+],
+"altitude_text": "1350-1700",
+"months": "6-7",
+"yield_": "6-8",
+"special": "Resistant to grey leaf spot  Excellent husk cover  Flint kernels"
+},
+{
+"name": "KS- 6506",
+"official": "KS- 6506",
+"year": "2010",
+"altitude": [
+1350,
+1700
+],
+"altitude_text": "1350-1700",
+"months": "5-6",
+"yield_": "7.5-10",
+"special": "Resistant to Grey leaf spot  Short and resistant to lodging"
+},
+{
+"name": "EMB 0702",
+"official": "KH52 3-1 LGB",
+"year": "2011",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200-1800",
+"months": "4-5",
+"yield_": "6",
+"special": "Larger Grain Borer (LGB) And Maize Weevil Tolerant  Post Harvest Insect Pests Tolerant"
+},
+{
+"name": "EMB 0703",
+"official": "KH52 3-2 LGB",
+"year": "2011",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200-1800",
+"months": "4-5",
+"yield_": "5",
+"special": "Stem Borer Resistant"
+},
+{
+"name": "PEX 602",
+"official": "PAN 7M- 81",
+"year": "2011",
+"altitude": [],
+"altitude_text": "Growing areas:- Nyeri, Kirinyaga, Embu, Busia, Siaya, Meru",
+"months": "4.0-4.5",
+"yield_": "6-7",
+"special": "Excellent standability, Double cobber  Excellent stay green character"
+},
+{
+"name": "PEX 702",
+"official": "PAN 693",
+"year": "2011",
+"altitude": [
+1500,
+2000
+],
+"altitude_text": "1500-2000, Growing areas:- Mumias, Vihiga, Yala",
+"months": "4.5-5.0 8-7-2024",
+"yield_": "8-9 ",
+"special": "Good on leaf diseases(blight, msv, GLS, rust)  Big cobs/grains"
+},
+{
+"name": "PEX 703",
+"official": "PAN 8M- 93",
+"year": "2011",
+"altitude": [
+1700,
+2100
+],
+"altitude_text": "1700-2100, Growing areas: Bungoma, Webuye, Kakamega.",
+"months": "5.0-5.5",
+"yield_": "9-10",
+"special": "Very good husk cover  Good on cob rots"
+},
+{
+"name": "H2801",
+"official": "KS- H622 0",
+"year": "2011",
+"altitude": [
+1500,
+2300
+],
+"altitude_text": "Recommende d in high altitude areas 1500-2300 meters above sea level, where rain fall lasts 5-8 moths, annual rainfall above 850mm",
+"months": "6-8",
+"yield_": "-",
+"special": "A Double cross hybrid  Resistant to ear-rots  Tolerant to leaf blight, rust and GLS"
+},
+{
+"name": "H28P1",
+"official": "KS- PH7",
+"year": "2011",
+"altitude": [
+1,
+1200
+],
+"altitude_text": "Recommende d to farmers in lowland zones 1-1200 meters above sea level. Fits bimodal rainfall pattern with about 650- 800mm per season.",
+"months": "4-5",
+"yield_": "-",
+"special": "A three-way cross hybrid  Heat tolerant  Tolerant to leaf rust"
+},
+{
+"name": "KATEH 2007- 3",
+"official": "KH41 4-4 SBR",
+"year": "2011",
+"altitude": [
+900,
+1600
+],
+"altitude_text": "900-1600",
+"months": "4",
+"yield_": "4",
+"special": "Stem Borer Resistant"
+},
+{
+"name": "SC05C 8575",
+"official": "SC Tem bo 75",
+"year": "2012",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200 to 1800 (Kakamega region) Kenya Version Optimal production altitude range (Masl)",
+"months": "5 8-7-2024 Duration to maturity (months)",
+"yield_": "8-10 ",
+"special": "Good standability  Intermediate to Semi dent  Aerial disease tolerance: GLS, HT, RUST  High shelling percentage  Wide adaptability  Medium to late maturity  Good tip cover  Tolerance of cob diseases - Diplodia & fusarium,High yields - Average of 8-10 tonnes per Ha, MSV tolerance Special attributes"
+},
+{
+"name": "SC05C 8480",
+"official": "SC Simb a 63",
+"year": "2012",
+"altitude": [
+900,
+1400
+],
+"altitude_text": "900 to 1400 (Embu region)",
+"months": "4",
+"yield_": "7-10",
+"special": "Good standability, Hard dent Intermediate to Semi dent  Good tip cover, Mid plant cob placement; Aerial disease tolerance: GLS, HT, Rust  High shelling percentage;  Good drought tolerance;  Tolerance of cob diseases - diplodia & fusarium  MSV tolerance"
+},
+{
+"name": "MTPE H2008 03",
+"official": "KH12 5-01 SG",
+"year": "2012",
+"altitude": [
+15,
+1600
+],
+"altitude_text": "15-1600",
+"months": "4",
+"yield_": "6.2",
+"special": "Wide adaptation, Staygreen, High yield, resistance to GLS, MSV"
+},
+{
+"name": "MTPE H2008 04",
+"official": "KH12 5-02 MDR",
+"year": "2012",
+"altitude": [
+15,
+1000
+],
+"altitude_text": "15-1000",
+"months": "4",
+"yield_": "6.4",
+"special": "High yield, resistance to GLS, MSV"
+},
+{
+"name": "MTPE H2008 05",
+"official": "KH12 5-03 SG",
+"year": "2012",
+"altitude": [
+15,
+1000
+],
+"altitude_text": "15-1000",
+"months": "4",
+"yield_": "6.1",
+"special": "Drought Tolerant  Resistance to GLS, MSV, Staygreen"
+},
+{
+"name": "MTPE H 0701",
+"official": "KH12 5-04 PhPR",
+"year": "2012",
+"altitude": [
+0,
+1000
+],
+"altitude_text": "Coastal lowlands (0- 1000)",
+"months": "4-5",
+"yield_": "6",
+"special": "Postharvest pest resistant (larger grain borer and maize weevil)"
+},
+{
+"name": "MTPE H 0702",
+"official": "KH12 5-05 PhPR",
+"year": "2012",
+"altitude": [
+0,
+1000
+],
+"altitude_text": "Coastal lowlands (0- 1000)",
+"months": "4-5 8-7-2024",
+"yield_": "5 ",
+"special": "Postharvest pest resistant (larger grain borer and maize weevil)"
+},
+{
+"name": "MTPE H 0703",
+"official": "KH12 5-06 SBR",
+"year": "2012",
+"altitude": [
+0,
+1000
+],
+"altitude_text": "Coastal lowlands (0- 1000)",
+"months": "4-5",
+"yield_": "6",
+"special": "Stem borer resistant"
+},
+{
+"name": "DKC90 -89",
+"official": "DKC9 0-89",
+"year": "2012",
+"altitude": [
+900,
+1700
+],
+"altitude_text": "900 -1700",
+"months": "3.5 - 4.5",
+"yield_": "7-10",
+"special": "High stable yield  Profilic  Good standability  Good flint type quality grain"
+},
+{
+"name": "ZE907 1",
+"official": "DKC9 0-53",
+"year": "2012",
+"altitude": [
+900,
+1800
+],
+"altitude_text": "900-1800",
+"months": "4 -5",
+"yield_": "6-8",
+"special": "GLS tolerant, Profilic, Exceptional grain quality (flint)  Yield stability,  Good standability"
+},
+{
+"name": "PEX 501",
+"official": "PAN 4M- 15",
+"year": "2012",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "1200-1700",
+"months": "4.0-4.5",
+"yield_": "7-8",
+"special": "Very good tolerance to leaf diseases-blight, gls, rust, msv,  Tolerance to cob rots therefore more usable ears  Drought tolerant."
+},
+{
+"name": "PEX 704",
+"official": "PAN 6M- 55",
+"year": "2012",
+"altitude": [
+1500,
+2000
+],
+"altitude_text": "1500-2000",
+"months": "4.5-5.0",
+"yield_": "9-10",
+"special": "Good husk cover  Excellent standability  Good tolerance to leaf diseases"
+},
+{
+"name": "X6C46 1W",
+"official": "P285 9W",
+"year": "2012",
+"altitude": [
+1000,
+1600
+],
+"altitude_text": "1000 - 1600",
+"months": "3- 4",
+"yield_": "7-9",
+"special": "Excellent resistance to gray leaf spot  Very good stability across environments  Good performance in drought conditions & low nitrogen environments  Improved standability"
+},
+{
+"name": "X7A34 4W",
+"official": "P381 2W",
+"year": "2012",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200 - 1800",
+"months": "4.5 - 5 8-7-2024",
+"yield_": "9-11 ",
+"special": "Very good tolerance to maize steak virus  Excellent resistance to gray leaf spot  Improved yield and grain quality  Good standability"
+},
+{
+"name": "KAT02 1-13- 28",
+"official": "MITU KI",
+"year": "2012",
+"altitude": [
+0,
+1200
+],
+"altitude_text": "Low land (0- 1200 masl)",
+"months": "2.5",
+"yield_": "5-6",
+"special": "Early/Drought Tolerant  Torelant to GLS and MSV"
+},
+{
+"name": "DH 902",
+"official": "KS- DH15",
+"year": "2013",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "1000-1500 m.a.s.l - Hill masses of Makueni , Kitui, Pokot, Perkerra, lower parts of central",
+"months": "2.5-3",
+"yield_": "4-7",
+"special": "A three- way cross hybrid, Early  Drought tolerant  Resistant to GLS, blight and rust"
+},
+{
+"name": "KSDV0 8-2",
+"official": "KSD- 01",
+"year": "2013",
+"altitude": [
+800,
+1300
+],
+"altitude_text": "800-1300 m.a.s.l Arid and sem arid regions of eastern, central and Rift valley.",
+"months": "2-3",
+"yield_": "4-6",
+"special": "Open pollinated variety  Early  Drought, blight and GLS tolerant"
+},
+{
+"name": "EASH9 02",
+"official": "MH4 01 ‘TOS HEKA ’",
+"year": "2013",
+"altitude": [],
+"altitude_text": "Machakos, Kitui, Mbeere, Ishiara, Mwea, Kibwezi, Taveta",
+"months": "3-3.5",
+"yield_": "6-8",
+"special": "Very Good GLS , MSV , Rust and Turcicum Leaf Blight resistant  Moisture stress (drought) tolerant  Low Uniform Cob Positioning (Ear Placement)  Ear drooping when mature  White semi dent grains (kernels)  Stay Green Trait (Stover)"
+},
+{
+"name": "Masen o EH11",
+"official": "Mase no H140 1",
+"year": "2013",
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "1200 - 1600 m",
+"months": "4-4.5",
+"yield_": "8-12",
+"special": "Tolerant to Maize Streak virus, Maize Mosaic Virus, Grey Leaf Spot, and Turcicum leaf blight"
+},
+{
+"name": "Masen o EH10",
+"official": "Mase no H140 2",
+"year": "2013",
+"altitude": [
+1300,
+1700
+],
+"altitude_text": "1300 -1700 m",
+"months": "4-4.5 8-7-2024",
+"yield_": "8-11 ",
+"special": "Resistant to Maize Streak Virus, Maize Mosaic Virus, Grey"
+},
+{
+"name": "MU01 -016",
+"official": "KH50 0- 39A",
+"year": "2013",
+"altitude": [
+1600,
+1800
+],
+"altitude_text": "Mid-High Altitude (1600- 1800):Kakame ga, Bungoma, Nandi, Trans Nzoia",
+"months": "5-6",
+"yield_": "6-7",
+"special": "Mid-late maturity, Resistant to MSV, GLS, Blight  Large sized cobs  Intermediate-sized, flinty, white grains."
+},
+{
+"name": "MU01 -009",
+"official": "KH50 0- 40A",
+"year": "2013",
+"altitude": [
+1600,
+1800
+],
+"altitude_text": "Mid-High Altitude (1600- 1800):Kakame ga, Bungoma, Nandi, Trans Nzoia",
+"months": "5-6",
+"yield_": "6-7",
+"special": "Mid-late maturity  Resistant to MSV, GLS, Blight  Large sized cobs  Large-sized, white grains"
+},
+{
+"name": "MU01 -104",
+"official": "KH50 0- 41A",
+"year": "2013",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Medium Altitude (1400- 1600):Embu, Kiambu, Nyeri, Meru, Bomet, Bungoma, Siaya, Busia",
+"months": "4-5",
+"yield_": "5-6",
+"special": "Medium maturity  Resistant to MSV, GLS, Blight  Medium sized cobs  Intermediate-sized, white grains; Dual purpose (for food and feed)."
+},
+{
+"name": "MU07 -010",
+"official": "KH50 0- 50A",
+"year": "2013",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Medium Altitude (1400- 1600):Embu, Kiambu, Nyeri, Meru, Siaya, Bomet, Bungoma,",
+"months": "4-5",
+"yield_": "6-7",
+"special": "Medium maturity  Resistant to MSV, GLS, Blight  Medium-sized cobs  Intermediate-sized, flinty white grains"
+},
+{
+"name": "CKH11 0078",
+"official": "WE1 101 (Tum aini- 1)",
+"year": "2013",
+"altitude": [],
+"altitude_text": "Mid-altitude areas of E. and Western Kenya, Rift Valley, Lake Victoria Basin",
+"months": "4.5",
+"yield_": "7.1",
+"special": "Tolerant to drought  Resistant to MSV, NCLB, and GLS diseases"
+},
+{
+"name": "SC727",
+"official": "SC TEM",
+"year": "2013",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200 to 1800",
+"months": "5 8-7-2024",
+"yield_": "9-12 ",
+"special": "Good standability  MSV tolerance"
+},
+{
+"name": "05C36 2",
+"official": "SC Simb a 65",
+"year": "2013",
+"altitude": [
+900,
+1400
+],
+"altitude_text": "900 to 1400",
+"months": "4",
+"yield_": "7-10",
+"special": "Good standability  Hard dent (Intermediate to Semi dent)  Air borne disease tolerance: GLS, HT, Rust  High shelling percentage  MSV tolerance"
+},
+{
+"name": "SC529",
+"official": "SC Pund a Milia 529",
+"year": "2013",
+"altitude": [
+600,
+1200
+],
+"altitude_text": "600 to 1200",
+"months": "3.4-5",
+"yield_": "6-9",
+"special": "Good tip cover  Tolerant to air borne diseases - GLS, HT, Rust"
+},
+{
+"name": "06C41 00",
+"official": "SC Dum a 45",
+"year": "2013",
+"altitude": [
+400,
+1200
+],
+"altitude_text": "400 to 1200",
+"months": "3-3.5",
+"yield_": "6-9",
+"special": "Drought tolerance  Tolerant to air borne diseases - GLS, HT, Rust"
+},
+{
+"name": "07C32 67",
+"official": "SC Dum a 47",
+"year": "2013",
+"altitude": [
+400,
+1200
+],
+"altitude_text": "400 to 1200",
+"months": "3-3.5",
+"yield_": "6-9",
+"special": "Drought tolerance  Tolerant to air borne diseases - GLS, HT, Rust"
+},
+{
+"name": "CKIR0 4002",
+"official": "PAM UKA 2",
+"year": "2014",
+"altitude": [
+1000,
+1600
+],
+"altitude_text": "1000 -1600",
+"months": "3.6 – 4.3 8-7-2024",
+"yield_": "3.5 – 5.0 ",
+"special": "Open pollinated maize variety  Insect resistant to maize stem borers  Good standability  Combines tolerance to drought and low soil nitrogen  Moderately resistant to maize streak virus (MSV), Turcicum leaf blight and Gray leaf spot (GLS) diseases  Has a good plant and ear aspect"
+},
+{
+"name": "CKIR0 4003",
+"official": "PAM UKA 1",
+"year": "2014",
+"altitude": [
+1000,
+1600
+],
+"altitude_text": "1000 -1600",
+"months": "3.5-4.3",
+"yield_": "4.5-6.5",
+"special": "Open pollinated maize variety  Insect resistant to maize stem borers or stalkborer  Good standability  Combines tolerance to drought and low soil nitrogen  Moderately resistant to maize streak virus (MSV)  Turcicum leaf blight and Gray leaf spot (GLS) diseases  Has a good plant and ear aspect  Has mainly flint grain texture, Has long ear peduncle"
+},
+{
+"name": "06C41 06",
+"official": "SC PUN DAM ILIA 55",
+"year": "2014",
+"altitude": [
+1000,
+1400
+],
+"altitude_text": "1000-1400",
+"months": "3-4",
+"yield_": "6-9",
+"special": "Highly tolerant to GLS  Highly tolerant to MSV  High shelling percentage  Good husk / tip cover  Moderately tolerant to drought"
+},
+{
+"name": "06C41 02",
+"official": "SC Dum a 49",
+"year": "2014",
+"altitude": [
+800,
+1200
+],
+"altitude_text": "800-1200",
+"months": "3-4",
+"yield_": "6-9",
+"special": "Highly tolerant to drought  Highly tolerant to MSV  High shelling percentage  Highly tolerant to heat stress"
+},
+{
+"name": "07C21 19",
+"official": "SC Tem bo 77",
+"year": "2014",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200-1800 Kenya Version Optimal production altitude range (Masl)",
+"months": "4.5-5.5 8-7-2024 Duration to maturity (months)",
+"yield_": "9-12 ",
+"special": "Highly tolerant to GLS  Good husk / tip cover  Good standability hence reduced lodging  Uniform cob placement  High shelling percentage Special attributes"
+},
+{
+"name": "EASH9 06",
+"official": "MH5 01",
+"year": "2014",
+"altitude": [],
+"altitude_text": "",
+"months": "4-5",
+"yield_": "7-9",
+"special": "Resistant to GLS (2), Rust (1), MSV (2) and TLB (1)  White semi-dent grains  Uniform cob placement (Good for mechanized operations)  Good milling quality  Strong stalks (Reduced lodging)  Stay green trait (Stover)  Ear drooping when mature"
+},
+{
+"name": "05C55 61",
+"official": "SC SIMB A 67",
+"year": "2014",
+"altitude": [],
+"altitude_text": "",
+"months": "4 – 4.5",
+"yield_": "6 – 7",
+"special": "Good tip cover  Tolerance of cob diseases - diplodia & fusarium  Good standability: this is as a result of short stature and strong roots of this variety  Moderately tolerant to drought"
+},
+{
+"name": "05C7",
+"official": "SC TEM BO 79",
+"year": "2014",
+"altitude": [],
+"altitude_text": "",
+"months": "4.5 – 5.5 8-7-2024",
+"yield_": "8 – 10 ",
+"special": "Good standability due to strong roots & stalks hence low lodging  Tolerant to Grey Leaf Spot and northern leaf Blight  Low and Uniform cob placement hence"
+},
+{
+"name": "04C34 48",
+"official": "SC DUM A 413",
+"year": "2014",
+"altitude": [],
+"altitude_text": "",
+"months": "3 - 3.5",
+"yield_": "5 – 7",
+"special": "Tolerant to drought and heat  Tolerant to MSV; Blight and GLS  High shelling percentage  Good tip cover  Good standability."
+},
+{
+"name": "DK681 5",
+"official": "DK68 15 (EH6 716)",
+"year": "2014",
+"altitude": [],
+"altitude_text": "",
+"months": "3-4",
+"yield_": "6-8",
+"special": "Yellow maize variety  Good standability  Early maturing, medium tall to short in stature  Low ear placement, Fixed girthy ear with very deep kernels and high number of kernel rows  Very well adapted to high plant density  Good heat stress tolerance"
+},
+{
+"name": "EH102 73",
+"official": "KH60 0-25",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mt. Elgon slopes, Trans- Nzoia, West Pokot, Uasin Gishu, Nandi, Greater Kericho, Nyeri, Laikipia, Nyandarua, Kakamega, Nakuru, Bungoma,",
+"months": "6-8",
+"yield_": "9.5- 13.0",
+"special": "Well established roots  Strong stalks, Less rotting  Resistance to blight, rust and GLS  Tasty (Boiled or roast)  Top cross- hence wide genetic base"
+},
+{
+"name": "EH102 71",
+"official": "KH60 0-26",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mt. Elgon slopes,Trans- Nzoia, West Pokot, Uasin Kenya Version Gishu, Nandi, Greater Kericho, Nyeri, Laikipia, Nyandarua,Ka kamega, Nakuru, Bungoma Optimal production altitude range (Masl)",
+"months": "6-8 8-7-2024 Duration to maturity (months)",
+"yield_": "10.85- 14.5 ",
+"special": "Well established roots  Strong stalks  Less rotting  Good husk cover  Resistance to blight,rust and GLS  Early maturity  Reduced ear height Special attributes"
+},
+{
+"name": "EH112 71",
+"official": "KH60 0-27",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mt. Elgon slopes,Trans- Nzoia, West Pokot, Uasin Gishu, Nandi, Greater Kericho, Nyeri, Laikipia, Nyandarua,Ka kamega, Nakuru, Bungoma",
+"months": "6-8",
+"yield_": "10.9- 14.8",
+"special": "Well established roots  Strong stalks  Less rotting  Resistance to blight, rust and GLS  Drooping ears  Top cross- hence wide genetic base"
+},
+{
+"name": "FRC 425IR",
+"official": "FRC 425I R",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Siaya, Homa Bay, Busia, Kisumu, Migori, parts of Kakamega and Bungoma that are infested with the striga weed.",
+"months": "3-4",
+"yield_": "5-6",
+"special": "Resistant to Imazapyr herbicide that kills Striga weed therefore it is specially developed to be grown in striga weed prone areas  It is an early maturing variety"
+},
+{
+"name": "KATEH 2011- 01",
+"official": "KDH4 14- 05 (Uka mez- 1)",
+"year": "2015",
+"altitude": [
+800,
+1600
+],
+"altitude_text": "800-1600 Metres a.s.l, Dry Mid Altitude and Transitional maturity adaptation.",
+"months": "3.6-4.5",
+"yield_": "4.9-9.4",
+"special": "Wide adaptation  Stay-green  Resistance to GLS, MSV  Good ear cover  Good standability"
+},
+{
+"name": "KATEH 2011- 04",
+"official": "KDH4 14- 06(U kame z-2)",
+"year": "2015",
+"altitude": [
+800,
+1600
+],
+"altitude_text": "800-1600 Metres a.s.l: Dry Mid Altitude and Transitional and Drought-",
+"months": "3.6-4.5 8-7-2024",
+"yield_": "4.5-7.0 ",
+"special": "Single cross Hybrid  Wide adaptation  Stay-green  Resistance to GLS, MSV  Good ear cover"
+},
+{
+"name": "KATEH 2011- 05",
+"official": "KDH4 14- 07(U kame z-3)",
+"year": "2015",
+"altitude": [
+800,
+1600
+],
+"altitude_text": "800-1600 Metres a.s.l:Dry Mid Altitude and Transitional and Drought- prone areas of Eastern Kenya",
+"months": "3.6-4.5",
+"yield_": "4.4-9.3",
+"special": "Drought tolerant  Three-way Hybrid  Resistance to GLS, MSV  Good ear cover  Good husk cover  Good plant and ear aspects"
+},
+{
+"name": "KATEH 2011- 07",
+"official": "KDH4 14- 08 (Uka mez- 4)",
+"year": "2015",
+"altitude": [
+800,
+1600
+],
+"altitude_text": "800-1600 Metres a.s.l:Dry Mid Altitude and Transitional and Drought- prone areas of Eastern Kenya",
+"months": "3.6-4.5",
+"yield_": "4.6-8.2",
+"special": "Drought tolerant  Three-way Hybrid  Resistance to GLS, MSV  Good ear cover  Good husk cover  Good plant and ear aspects"
+},
+{
+"name": "KATEH 2011- 10",
+"official": "KDH4 14- 09 (Uka mez- 5)",
+"year": "2015",
+"altitude": [
+800,
+1600
+],
+"altitude_text": "800-1600 Metres a.s.l:Dry Mid Altitude and Transitional and Drought- prone areas of Eastern Kenya",
+"months": "3.6-4.5",
+"yield_": "3.5-5.0",
+"special": "Drought tolerant  Three-way Hybrid  Resistance to GLS, MSV  Good ear cover  Good husk cover  Heat sensitive"
+},
+{
+"name": "DSLH1 03",
+"official": "SAW A",
+"year": "2015",
+"altitude": [
+700,
+1400
+],
+"altitude_text": "transitional areas/Altitude 700-1400 m asl",
+"months": "3.6-4",
+"yield_": "6-8",
+"special": "Drought tolerance  GLS & MSV resistant  Semi-dent white grain"
+},
+{
+"name": "WE21 06",
+"official": "WE2 106",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the transitional region of lower and upper eastern, central and Nyanza regions",
+"months": "4.5-5 8-7-2024",
+"yield_": "4.7-9.1 ",
+"special": "Drought tolerant  Good husk cover  Resistant to GLS and northern Leaf bright  Resistant to Maize streak virus (MSV)  Dent grain texture"
+},
+{
+"name": "WE21 10",
+"official": "WE2 110",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the transitional region of lower and upper eastern, central and Nyanza regions",
+"months": "4.5-5.0",
+"yield_": "4.2.-9.1",
+"special": "Drought tolerant  Good husk cover  Resistant to GLS and northern Leaf bright  Resistant to Maize streak virus (MSV)  Flint-like grain texture"
+},
+{
+"name": "WE21 11",
+"official": "WE2 111",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the coastal region (Fundisa, Kikonni, Mariakani, Mpeketoni and Mtwapa) of Kenya",
+"months": "4.5-5.0",
+"yield_": "4.7-8.7",
+"special": "Drought tolerant  Good husk cover  Resistant to GLS and northern Leaf bright  Resistant to Maize streak virus (MSV)  Dent grain texture"
+},
+{
+"name": "WE21 09",
+"official": "WE2 109",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Dry Mid altitude and transitional maturity adaptation. Recommende d for growing in the coastal region (Fundisa, Kikonni, Mariakani, Mpeketoni and Mtwapa) of Kenya",
+"months": "4.5 -5.0",
+"yield_": "4.8-9.2",
+"special": "Drought tolerant  Good husk cover  Resistant to GLS and northern Leaf bright  Resistant to Maize streak virus (MSV)  Dent grain texture"
+},
+{
+"name": "10C32 53",
+"official": "SC Sung ura 301",
+"year": "2015",
+"altitude": [
+300,
+1200
+],
+"altitude_text": "Altitudes of between 300 – 1200 m.a.s.l e.g.; Makueni Machakos, Kitui, Thika, Meru, Embu, isiolo, Kisumu, Siaya, Busia, Homabay, Baringo e.t.c.",
+"months": "3",
+"yield_": "4.8",
+"special": "Ultra early, Good husk / tip cover hence reduced ear rots  GLS tolerance lodging  High shelling percentage"
+},
+{
+"name": "PEX 4405",
+"official": "PAN 3M- 01",
+"year": "2015",
+"altitude": [
+900,
+1400
+],
+"altitude_text": "900-1400 m ASL",
+"months": "3-3.5 8-7-2024",
+"yield_": "4.8 ",
+"special": "Very early  Good husk cover  Good standability"
+},
+{
+"name": "PEX 5503",
+"official": "PAN 6777",
+"year": "2015",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200-1800m ASL",
+"months": "4-5",
+"yield_": "7.1",
+"special": "Good standability  Double cobber  Ear rot and rust tolerant  Widely adaptable"
+},
+{
+"name": "MU07 -018",
+"official": "KH50 0- 51A",
+"year": "2015",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Altitude:1400- 1600 m ASL Embu, Kiambu, Nyeri, Meru, Bomet, Bungoma, Vihiga, Siaya",
+"months": "5-6",
+"yield_": "6.51",
+"special": "MSV, blight and GLS resistant  Flint like to intermediate grains  Medium to large sized cobs  White grains"
+},
+{
+"name": "EMB2 25",
+"official": "K- BEST",
+"year": "2015",
+"altitude": [
+1000,
+1800
+],
+"altitude_text": "Zones:UM1- UM4, Altitude:1000- 1800 m ASL, Embu, Kirinyaga, Nyeri, Kakamega, Homabay, Kisii, Kiambu, Vihiga, Kwale, Meru",
+"months": "3-4",
+"yield_": "4.63",
+"special": "Blight,rust, MSV resistant"
+},
+{
+"name": "EMB2 26",
+"official": "EMB U POA",
+"year": "2015",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "Zones:(UM1- UM4), Altitude;1200- 1800 m ASL, Embu, Kirinyaga, Nyeri, Kakamega, Homabay, Kisii, Kiambu",
+"months": "3-4",
+"yield_": "6.51",
+"special": "Good husk cover  Stay green characteristic  Tolerant to blight"
+},
+{
+"name": "MU08 -005",
+"official": "KH50 0- 52A",
+"year": "2015",
+"altitude": [
+1200,
+1400
+],
+"altitude_text": "Altitude:1200- 1400 m ASL, Kangundo, Muranga, Thika, Mwea,",
+"months": "4-5 8-7-2024",
+"yield_": "4.39 ",
+"special": "Early maturing  MSV, blight and GLS resistant  Drought tolerant"
+},
+{
+"name": "MU10 -010",
+"official": "KH50 0- 53A",
+"year": "2015",
+"altitude": [
+1200,
+1400
+],
+"altitude_text": "Altitude:1200- 1400 m ASL, Kangundo, Muranga, Thika, Mwea, Embu, Homa Bay, Bomet, Meru, Kirinyaga, Narok",
+"months": "4-5",
+"yield_": "5.05",
+"special": "Early maturing, MSV, blight and GLS resistant  Drought tolerant  Flint like to intermediate grains"
+},
+{
+"name": "WE21 01",
+"official": "WE2 101",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mid altitude Areas of Kenya",
+"months": "4.5",
+"yield_": "6.91",
+"special": "Resistant to gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE21 04",
+"official": "WE2 104",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mid altitude Areas of Kenya",
+"months": "4.5",
+"yield_": "6.74",
+"special": "Resistant to gray leaf spot,Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE21 07",
+"official": "WE2 107",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mid altitude Areas of Kenya",
+"months": "4.5",
+"yield_": "7.16",
+"special": "Resistant to gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE21 08",
+"official": "WE2 108",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mid altitude Areas of Kenya",
+"months": "4.5 8-7-2024",
+"yield_": "6.81 ",
+"special": "Resistant to gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE31 01",
+"official": "WE3 101",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Early to transitional areas",
+"months": "4",
+"yield_": "5.37",
+"special": "Resistant to gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE31 02",
+"official": "WE3 102",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Early to transitional areas",
+"months": "4",
+"yield_": "5.22",
+"special": "Resistant to gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE31 04",
+"official": "WE3 104",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Transitional areas",
+"months": "4",
+"yield_": "5.60",
+"special": "Resistant to gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE31 05",
+"official": "WE3 105",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Coastal region of Kenya.",
+"months": "4",
+"yield_": "6.31",
+"special": "Resistant to gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE31 06",
+"official": "WE3 106",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Early to transitional regions of kenya",
+"months": "4",
+"yield_": "3.28",
+"special": "Resistant to gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE12 03",
+"official": "WM1 203",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mid - Altitude areas",
+"months": "4",
+"yield_": "6.63",
+"special": "Good adaptability  Excellent ear phenotype"
+},
+{
+"name": "WE12 54",
+"official": "WM1 254",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mid - Altitude areas",
+"months": "4 8-7-2024",
+"yield_": "6.10 ",
+"special": "Good adaptability  Excellent ear phenotype"
+},
+{
+"name": "WE12 59",
+"official": "WM1 259",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mid - Altitude areas",
+"months": "4",
+"yield_": "6.60",
+"special": "Good adaptability  Excellent ear uniformity"
+},
+{
+"name": "WE32 01",
+"official": "WE3 201",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mid - Altitude areas",
+"months": "4.5",
+"yield_": "6.45",
+"special": "Good adaptability  Excellent ear uniformity"
+},
+{
+"name": "WE32 02",
+"official": "WE3 202",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Mid - Altitude areas",
+"months": "",
+"yield_": "5.63",
+"special": "Good adaptability  Excellent ear uniformity"
+},
+{
+"name": "WA11 523",
+"official": "WKL 523",
+"year": "2015",
+"altitude": [],
+"altitude_text": "Drylands and Transitional zones of Kenya; Kangundo, Kathiani, Mariakani, Mwea, Thigio, Thika, Homa Bay, Siaya, and Embu",
+"months": "3.5 -4",
+"yield_": "3.93",
+"special": "Early maturing  Semi-flint  Tolerant to Maize rust, Grey Leaf Spot and Maize Blight"
+},
+{
+"name": "WE41 08",
+"official": "WE4 108",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the dry transitional to dry-mid altitude regions of lower and upper eastern, Central, Rift valley (Homa bay, Kambi yam awe, Kathiani, Katumani, Kiboko, Kitui, Masongaleni, mogotio, Rwika and salama) Kenya",
+"months": "3-4 8-7-2024",
+"yield_": "4.3-5.3 ",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot  Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE41 09",
+"official": "WE4 109",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the dry transitional to dry-mid altitude regions of lower and upper eastern, Central, Rift valley (Homa bay, Kambi yam awe, Kathiani, Katumani, Kiboko, Kitui, Masongaleni, mogotio, Rwika and salama) Kenya",
+"months": "3-4",
+"yield_": "3.8-4.7",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE41 04",
+"official": "WE4 104",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thikaand Nyanza (Homabay) Kenya",
+"months": "3-4.5",
+"yield_": "5.3-6.0",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE41 15",
+"official": "WE4 115",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the moist transitional Kenya Version and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thikaand Nyanza (Homabay) Kenya Optimal production altitude range (Masl)",
+"months": "3-4.5 8-7-2024 Duration to maturity (months)",
+"yield_": "5.5-6.1 ",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects Special attributes"
+},
+{
+"name": "WE41 17",
+"official": "WE4 117",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thikaand Nyanza (Homabay) Kenya (Homabay) Kenya",
+"months": "3-4.5",
+"yield_": "5.4-6.5",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE32 05",
+"official": "WE3 205",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the moist medium and moist mid- altitude regions of Kenya Version Eastern, Central and Rift valley (Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu) Kenya Optimal production altitude range (Masl)",
+"months": "4-5 8-7-2024 Duration to maturity (months)",
+"yield_": "6.3-6.5 ",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects  High grain density and ear flex  Early maturing Special attributes"
+},
+{
+"name": "WE32 10",
+"official": "WE3 210",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the moist medium and moist mid- altitude regions of Eastern, Central and Rift valley (Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu) Kenya",
+"months": "4-5",
+"yield_": "6.1-7.7",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects  Excellent Standability"
+},
+{
+"name": "WE42 07",
+"official": "WE4 207",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the moist medium and moist mid- altitude regions of Eastern, Central and Rift valley (Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and",
+"months": "4-5 8-7-2024",
+"yield_": "6.8-7.7 ",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects  Excellent Standability"
+},
+{
+"name": "WE42 08",
+"official": "WE4 208",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Recommende d for growing in the moist medium and moist mid- altitude regions of Eastern, Central and Rift valley (Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu) Kenya",
+"months": "4-5",
+"yield_": "7.6-7.7",
+"special": "The hybrid is drought tolerant, resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects  Excellent Standability"
+},
+{
+"name": "DK777",
+"official": "DK77 7",
+"year": "2016",
+"altitude": [
+1400,
+1800
+],
+"altitude_text": "Medium to Mid -high Altitude (1400 – 1800): Kakamega, Transoia, Nandi, Bugoma, Nyeri, Meru, Bomet, Njoro, Busia, Kiambu, siaya, Embu)",
+"months": "4 – 5",
+"yield_": "5-8",
+"special": "Highly prolific  Exceptional good grain texture (flint grain type) good for poundability  Tolerant to cercospora zea- maydis (Grey Leaf spot) and helminthosporium turcicum (leaf blight)  Tolerant to maize lethal necrosis (MLN) and resistant to Diplodia  Good standability and uniform cob placement"
+},
+{
+"name": "ZG878 1 e",
+"official": "DKC8 1-81",
+"year": "2016",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Med ium Altitude (1400 – 1600): Embu, Kiambu, Nyeri, Meru, Kenya Version (Masl)",
+"months": "4-5 8-7-2024 (months)",
+"yield_": "7.6-8.0 ",
+"special": "Very good tolerance to Maize streak virus  Moderate tolerance to Puccinia sorghii (common rust), Cercospora zea-"
+},
+{
+"name": "07C26 02",
+"official": "SC Tem bo71 1",
+"year": "2016",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "1200 to 1800 meters above sea level e.g. Kisii; Kericho; Bomet; Kakamega; Busia; Nakuru; Nyamira; Yala; Bungoma",
+"months": "4.5 – 5.5",
+"yield_": "7.5-9.3",
+"special": "Helminthosporium turcicum blight tolerance  Grey Leaf Spot and Maize Streak Virus tolerance  High shelling percentage  Good husk / tip cover  Good standabilty hence reduced lodging"
+},
+{
+"name": "00C48 23",
+"official": "SC Tem bo 713",
+"year": "2016",
+"altitude": [
+1400,
+2200
+],
+"altitude_text": "1400 to 2200 meters above sea level e.g. Kakamega; Bungoma; Transnzoia; Nandi; Transmara; Kericho; Kisii; Bomet; Nakuru; Nyamira; Nyahururu and Narok",
+"months": "5 – 6",
+"yield_": "9.5-9.7",
+"special": "Strong stalks & root system hence reduced lodging incidences  Good tip cover; hence low incidences of cob diseases  Grey Leaf Spot tolerance  Robust growth – provides opportunity for alternative use as fodder crop  Uniform mid-plant cob placement hence suitability for mechanized farming  Tolerant to MSV"
+},
+{
+"name": "Masen o EH12",
+"official": "Ocha Kayo ngo",
+"year": "2016",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "Striga weed infested counties around Lake Victoria in Kenya of altitudes 1200 -1700 m",
+"months": "4- 4.5 8-7-2024",
+"yield_": "4.0-7.5 ",
+"special": "Tolerant to Striga weed (S. hermomthica)  Tolerant to Maize Streak virus, Turcicum leaf blight."
+},
+{
+"name": "Masen o EH14",
+"official": "Ohin go Kayo ngo",
+"year": "2016",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "Striga weed infested counties around Lake Victoria in Kenya of altitudes 1200 -1700 m",
+"months": "4- 4.5",
+"yield_": "5.3-7.8",
+"special": "Tolerant to Striga weed (S. hermomthica)  Tolerant to Maize Streak virus, Turcicum leaf blight."
+},
+{
+"name": "CKHR M120 2",
+"official": "PRES TIGE STRI GAW AY 01",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Striga infested regions in Western Kenya such as Busia, Nyahera, Kibos, Alupe, Homabay, Luanda",
+"months": "4-4.5",
+"yield_": "5.2",
+"special": "Herbicide (Imazapyr) resistant maize for control of Striga"
+},
+{
+"name": "CKHR M120 4",
+"official": "FH52 5-IR",
+"year": "2016",
+"altitude": [],
+"altitude_text": "Striga infested regions in Western Kenya such as Busia, Nyahera, Kibos, Alupe, Homabay, Luanda",
+"months": "4-4.5",
+"yield_": "5.0-5.2",
+"special": "Herbicide (Imazapyr) resistant maize for control of Striga"
+},
+{
+"name": "Maize Early",
+"official": "WE4 140",
+"year": null,
+"altitude": [],
+"altitude_text": "For dry low and transitional to dry-mid altitude regions",
+"months": "3-3.5",
+"yield_": "5-8",
+"special": "The hybrid is early maturing  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and plant and ear aspects"
+},
+{
+"name": "Maize Early",
+"official": "WE4 141",
+"year": null,
+"altitude": [],
+"altitude_text": "For dry low and transitional to dry-mid altitude regions",
+"months": "3-3.5 8-7-2024",
+"yield_": "4-8 ",
+"special": "The hybrid is early maturing  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot,"
+},
+{
+"name": "Maize Early",
+"official": "WE4 142",
+"year": null,
+"altitude": [],
+"altitude_text": "For dry low and transitional to dry-mid altitude regions",
+"months": "3-3.5",
+"yield_": "5-9",
+"special": "The hybrid is early maturing  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and plant and ear aspects"
+},
+{
+"name": "Maize Midlat e",
+"official": "KM1 201",
+"year": null,
+"altitude": [
+1600,
+1800
+],
+"altitude_text": "Medium to mid-Late (upper Midland AEZ) Altitude: 1600 to 1800m asl",
+"months": "5-6",
+"yield_": "9-11",
+"special": "Resistant to blight and GLS"
+},
+{
+"name": "Maize Early",
+"official": "X35F 962 W",
+"year": null,
+"altitude": [],
+"altitude_text": "Medium altitude areas, early to intermediate maturity .e.g. Machakos, Makueni, Embu, Meru, Kisumu, Busia, Migori , Muranga, etc",
+"months": "3-4",
+"yield_": "9",
+"special": "Excellent grain texture (Flint)  Stable hybrid  Good MSV tolerance  Good cob rot tolerance  Quick dry down"
+},
+{
+"name": "Maize Transi tional",
+"official": "MU1 0- 233",
+"year": null,
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "Moist - transition 1200-1600m asl",
+"months": "3-4 8-7-2024",
+"yield_": "6-7 ",
+"special": "Early maturity, MSV and GLS Resistant  Drought tolerant  Flint like to intermediate grains  Medium sized cobs, white grains"
+},
+{
+"name": "Maize Mediu m",
+"official": "MZ1 202",
+"year": null,
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "Medium AEZ’S 1200 -1500 masl",
+"months": "4-5",
+"yield_": "8-9",
+"special": "Drought tolerance  MSV and foliar disease tolerance  Flint grains"
+},
+{
+"name": "WE51 17",
+"official": "WE5 117",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Dry transitional to dry-mid altitude regions of lower and upper eastern, Central , Rift valley (Homa bay, Kambi yam awe, Kathiani, Katumani, Kiboko, Kitui, Masongaleni, Mogotio, Rwika and Salama) Kenya",
+"months": "3.5-4.5",
+"yield_": "3.9-7.4",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE51 20",
+"official": "WE5 120",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Dry transitional to dry-mid altitude regions of lower and upper eastern, Central , Rift valley (Homa bay, Kambi yam awe, Kathiani, Katumani, Kiboko, Kitui, Masongaleni, Mogotio, Rwika and Salama) Kenya",
+"months": "4-5",
+"yield_": "3.8-7.4",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE51 07",
+"official": "WE5 107",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid Kenya Version altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya Optimal production altitude range (Masl)",
+"months": "4-5 8-7-2024 Duration to maturity (months)",
+"yield_": "3.7-7.2 ",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects Special attributes"
+},
+{
+"name": "WE51 13",
+"official": "WE5 113",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya",
+"months": "4-5",
+"yield_": "3.7-.7.3",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE52 02",
+"official": "WE5 202",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza",
+"months": "4-5 8-7-2024",
+"yield_": "6.6-9.3 ",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE52 06",
+"official": "WE5 206",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo, Mwea, and Kianjai) Thika and Nyanza (Homabay) Kenya",
+"months": "4-5",
+"yield_": "7.9- 10.0",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE52 30",
+"official": "WE5 230",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya",
+"months": "4-5",
+"yield_": "7.0-9.6",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE52 27",
+"official": "WE5 227",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kenya Version Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya Optimal production altitude range (Masl)",
+"months": "4-5 8-7-2024 Duration to maturity (months)",
+"yield_": "7.5-9.8 ",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects Special attributes"
+},
+{
+"name": "WE52 18",
+"official": "WE5 218",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo, Mwea, and Kianjai) Nyanza (Homabay) Kenya",
+"months": "4-5",
+"yield_": "7.3- 10.1",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE52 15",
+"official": "WE5 215",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Homabay) Kenya",
+"months": "4-5",
+"yield_": "7.2-9.6",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE52 13",
+"official": "WE5 213",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of Kenya Version lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya Optimal production altitude range (Masl)",
+"months": "4-5 8-7-2024 Duration to maturity (months)",
+"yield_": "7.5-9.6 ",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects Special attributes"
+},
+{
+"name": "WE52 10",
+"official": "WE5 210",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya",
+"months": "4-5",
+"yield_": "7.6- 10.0",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE52 05",
+"official": "WE5 205",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya",
+"months": "4-5 8-7-2024",
+"yield_": "7.4-9.6 ",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE41 01",
+"official": "WE4 101",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist medium and moist mid-altitude regions of Eastern, Central and Rift valley (Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu) Kenya",
+"months": "4-5",
+"yield_": "5.3-7.5",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE41 18",
+"official": "WE4 118",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist medium and moist mid-altitude regions of Eastern, Central and Rift valley (Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu) Kenya",
+"months": "4-5",
+"yield_": "4.8-7.0",
+"special": "The hybrid is drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE41 19",
+"official": "WE4 119",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist medium and moist mid-altitude regions of Eastern, Central and Rift valley (Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu) Kenya",
+"months": "4-5 8-7-2024",
+"yield_": "4.8- 7.1 ",
+"special": "Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE51 35",
+"official": "WE5 135",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya",
+"months": "4-5",
+"yield_": "3.5 -7.1",
+"special": "MLN tolerant with a score of 2.9  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "WE51 38",
+"official": "WE5 138",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya",
+"months": "4-5",
+"yield_": "4.0-6.5",
+"special": "Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "WE51 39",
+"official": "WE5 139",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw",
+"months": "4-5 8-7-2024",
+"yield_": "3.5-6.4 ",
+"special": "MLN tolerant with a score of 2.5  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "WE51 40",
+"official": "WE5 140",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Moist transitional and moist mid altitude regions of lower and upper eastern, Central (Mukuyuni, Kathiani, Kangundo,Mw ea, and Kianjai) Thika and Nyanza (Homabay) Kenya",
+"months": "4-5",
+"yield_": "3.7-6.6",
+"special": "MLN tolerant with a score of 2.5  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "KATEH 14-03",
+"official": "KDH4 14- 11- Uka mez 6)",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Dry transitional to dry-mid altitude regions of lower and upper eastern, Central , Rift valley (Homa bay, Kambi yam awe, Kathiani, Katumani, Kiboko, Kitui, Masongaleni, mogotio, Rwika and salama) Kenya",
+"months": "3-3.5",
+"yield_": "4.6- 7.5",
+"special": "Early maturing  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "KATEH 14-05",
+"official": "KDH4 14- 12 (Uka mez 7)",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Dry transitional to dry-mid altitude Kenya Version regions of lower and upper eastern, Central , Rift valley (Homa bay, Kambi yam awe, Kathiani, Katumani, Kiboko, Kitui, Masongaleni, mogotio, Rwika and salama) Optimal production altitude range (Masl)",
+"months": "3-3.5 8-7-2024 Duration to maturity (months)",
+"yield_": "4.3- 7.8 ",
+"special": "Early maturing  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus, Stay green Special attributes"
+},
+{
+"name": "FRC12 02",
+"official": "FH- 1202",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Dry transitional to dry-mid altitude",
+"months": "3-4",
+"yield_": "8-10",
+"special": "Resistant to GLS and maize streak virus  Has good husk cover"
+},
+{
+"name": "Proge ne X5- 5",
+"official": "Prog ene FH- 1205",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Dry transitional to dry-mid altitude",
+"months": "3-3.5",
+"yield_": "8-10",
+"special": "Resistant To GLS, MSV, and leaf Blight  Has good husk cover"
+},
+{
+"name": "Proge ne X5- 8",
+"official": "Prog ene FH- 1208",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Dry transitional to dry-mid altitude",
+"months": "4-5",
+"yield_": "8-10",
+"special": "Resistant to GLS and MSV  Has good husk cover"
+},
+{
+"name": "CKH08 069",
+"official": "Shuk ran- 16",
+"year": "2017",
+"altitude": [],
+"altitude_text": "COASTAL LOWLANDS (CL) 2, 3 and 4",
+"months": "4",
+"yield_": "6.0-7.5",
+"special": "Drought tolerant  Tolerant to foliar diseases"
+},
+{
+"name": "CKH12 2114",
+"official": "SIFA",
+"year": "2017",
+"altitude": [
+1200,
+1800
+],
+"altitude_text": "Medium Altitude (1200-1800 masl)",
+"months": "3-4",
+"yield_": "7-9",
+"special": "Drought tolerance  Tolerance to TLB, GLS and Common rust"
+},
+{
+"name": "CKH10 778",
+"official": "KH50 0- 54A",
+"year": "2017",
+"altitude": [
+1600,
+1800
+],
+"altitude_text": "Mid-Late- 1600-1800 M ASL Kakamega, Bungoma, Kitale, Kericho, Nandi,",
+"months": "5-6 8-7-2024",
+"yield_": "8-9 ",
+"special": "Medium maturity  MSV and GLS Resistant  Flint like to intermediate grains  Large sized cobs, white grains  Good husk cover and other ear aspects"
+},
+{
+"name": "KM11 01",
+"official": "KH50 0- 56A",
+"year": "2017",
+"altitude": [
+1600,
+1800
+],
+"altitude_text": "Mid-Late- 1600-1800 M ASL Kakamega, Bungoma, Kitale, Kericho, Nandi, Vihhiga, Yala, Busia",
+"months": "5-6",
+"yield_": "8-10",
+"special": "Medium maturity  MSV and GLS Resistant  Flint like to intermediate grains  Large sized cobs, white grains  Good husk cover and other ear aspects"
+},
+{
+"name": "CKH14 3975",
+"official": "TS40 1",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Dry transitional to dry-mid altitude",
+"months": "4-5",
+"yield_": "7-8.5",
+"special": ""
+},
+{
+"name": "EMH1 101",
+"official": "KH50 0- 13E",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Dry transitional to dry-mid altitude",
+"months": "4",
+"yield_": "5.5-7",
+"special": "Drought tolerant  Tolerant to foliar diseases and ear rots"
+},
+{
+"name": "MRI 594",
+"official": "SY 594",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Medium Altitude & Transition zones",
+"months": "4-5",
+"yield_": "4.4-4.6",
+"special": "GLS & rust tolerance and medium Turcicum tolerance  Ear rot tolerance, especially Diplodia"
+},
+{
+"name": "10C27 38",
+"official": "SC Dum a 419",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Medium Altitude & Transition zones",
+"months": "3-4 8-7-2024",
+"yield_": "5.5-7.5 ",
+"special": "High density grain hence enhanced storability  Uniform cob placement hence ease in machine operations  High shelling percentage hence more usable cobs  Good tip cover  Wide adaptation  Drought tolerance  Fast dry down  Drooping ear at maturity  Loose husks"
+},
+{
+"name": "10C84 47",
+"official": "SC Pund amili a 545",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Medium Altitude & Transition zones",
+"months": "3-4",
+"yield_": "5.0-7.0",
+"special": "High shelling percentage  Tolerant to leaf diseases – GLS, Rust & MSV  Tolerant to Grain diseases hence reduced post-harvest losses  Stay green, hence can be used as animal feed after harvest  Drought tolerance  Tight husk cover preventing water from accessing the grains during rains after cob formation"
+},
+{
+"name": "11C86",
+"official": "SC Simb a 649",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Medium & Altitude Mid- late zones",
+"months": "4-5 8-7-2024",
+"yield_": "8.0- 12.0 ",
+"special": "Wide adaptability – Does well in Medium, mid-late and late environments  Robust plant type that gives both high yield and high biomass also suitable as animal feed  Tolerance to leaf diseases like blight, rust and MSV  Drought tolerance, Good tip cover. Helps in reducing water entry into the cob thus preventing associated rots  MSV tolerance  Tolerant to lodging  Flint medium sized grains  Stay green  Drought tolerant"
+},
+{
+"name": "H12M L1",
+"official": "H650 6",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Medium altitude/transi tional late",
+"months": "4-5",
+"yield_": "6 – 7",
+"special": ""
+},
+{
+"name": "H13M 2",
+"official": "H650 7",
+"year": "2017",
+"altitude": [],
+"altitude_text": "Mid late altitude-late",
+"months": "4-5",
+"yield_": "8",
+"special": "Low ear placement  GLS tolerant, Large intermediate kernels  Drought tolerant"
+},
+{
+"name": "EASH1 129",
+"official": "MH5 02 (Taji)",
+"year": "2018",
+"altitude": [
+1300,
+1900
+],
+"altitude_text": "Areas 1300- 1900m above sea level such as Machakos, Makueni, Kitui, Tharaka nithi, Siaya, Homabay.",
+"months": "4-5",
+"yield_": "7-9",
+"special": "Tolerant to GLS (2), Rust (1), MSV (2) and MLN (2.8)  White semi-flint grains  Uniform cob placement(Good for mechanized operations)  Good milling quality  Strong stalk (Reduced lodging)"
+},
+{
+"name": "X28F 421W",
+"official": "PAN 3M- 05",
+"year": "2018",
+"altitude": [],
+"altitude_text": "Meduim Dry- Machakos, Makueni, Kitui, Tharaka nithi, Siaya, Homabay",
+"months": "3-4",
+"yield_": "4-9",
+"special": "Good standability  Grain quality is semi- flint  Good Common Rust tolerance  Good Head Smut resistance  Maize Streak Virus tolerant  Drought tolerant"
+},
+{
+"name": "CKH 13605",
+"official": "ADV2 304 W",
+"year": "2018",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Medium altitude (1400 - 1600 meters above sea level",
+"months": "4 - 5 8-7-2024",
+"yield_": "5-7 ",
+"special": "Highly adaptable to low nitrogen soils  Tolerant to major leaf diseases like GLS, Turcicum, blight, MSV  Good husk cover and standability  Uniform and good ear placement  Semi flint white grains"
+},
+{
+"name": "CKH 14396 0",
+"official": "ADV2 308 W",
+"year": "2018",
+"altitude": [],
+"altitude_text": "Moist transitional and Moist mid altitude regions",
+"months": "4",
+"yield_": "5-6",
+"special": "Excellent Drought tolerance  Tolerant to major leaf diseases like GLS, Turcicum, blight, MSV  Good husk cover and standability  Semi flint white grains  Drought tolerant"
+},
+{
+"name": "WE71 18",
+"official": "WE7 118",
+"year": "2018",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "Transitional to mid-late maturity (1000-1500M) - (Kangundo, Meru, Kathiani (Hill Masses), Mukuyuni, Mwea and Thika)",
+"months": "4-5",
+"yield_": "5.5-6.0",
+"special": "The hybrid is MLN tolerant (2)  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "WE71 19",
+"official": "WE7 119",
+"year": "2018",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "Transitional to mid-late maturity (1000- 1500M)- (Kangundo, Meru, Kathiani (Hill Masses), Mukuyuni, Mwea and Thika)",
+"months": "4-5",
+"yield_": "5.5",
+"special": "The hybrid is MLN tolerant (2.5)  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "WE61 09",
+"official": "WE6 109",
+"year": "2018",
+"altitude": [
+500,
+1000
+],
+"altitude_text": "Transitional to mod-late maturity (500- 1000M)- (Kangundo, Meru, Kathiani (Hill Masses), Mukuyuni, Mwea and Thika)",
+"months": "3-4 8-7-2024",
+"yield_": "7 ",
+"special": "The hybrid is MLN tolerant (2.7)  Drought tolerant, Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "KATEH 16-01",
+"official": "KALZ m- H4- 301",
+"year": "2018",
+"altitude": [
+1000,
+2200
+],
+"altitude_text": "Transitional to mid-late maturity (1000- 2200M)- (Kangundo, Meru, Kathiani (Hill Masses), Mukuyuni, Mwea, Bomet, Narok and Thika)",
+"months": "4-5",
+"yield_": "6.5-7.7",
+"special": "The hybrid is MLN tolerant (2.04)  Drought tolerant  Resistant to maize streak virus  It has good plant and ear aspects and double cobber"
+},
+{
+"name": "KATEH 16-02",
+"official": "KALZ m- H4- 302",
+"year": "2018",
+"altitude": [
+500,
+1800
+],
+"altitude_text": "Transitional to the dry land (500-1800M)- (Machakos, Kitui, Makueni, Kangundo, Meru, Mukuyuni, Mwea, Bomet, Narok and Thika)",
+"months": "3-4",
+"yield_": "5.9-6.7",
+"special": "The hybrid is MLN tolerant (1.71)  Drought tolerant  Resistant to maize streak virus  It has good plant and ear aspects and good husk cover"
+},
+{
+"name": "KATEH 16-03",
+"official": "KALZ m- H4- 303",
+"year": "2018",
+"altitude": [
+1000,
+2000
+],
+"altitude_text": "Transitional to mid-late maturity (1000-2000 M)- (Kangundo, Meru, Kathiani (Hill Masses), Mukuyuni, Mwea , Bomet, Narok and Thika)",
+"months": "4-5",
+"yield_": "5.5-6.1",
+"special": "The hybrid is MLN tolerant (1.7)  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good plant and ear aspects and good husk cover"
+},
+{
+"name": "KATEH 14-02",
+"official": "KALZ m- H330 1",
+"year": "2018",
+"altitude": [],
+"altitude_text": "Growing in the dry low and transitional to dry-mid",
+"months": "3-4 8-7-2024",
+"yield_": "4.7 ",
+"special": "The hybrid is early maturing  Drought tolerant  Resistant to major leaf diseases such as"
+},
+{
+"name": "WE71 17",
+"official": "WE7 117",
+"year": "2018",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "Transitional to mid-late maturity (1000- 1500M)- (Kangundo, Meru, Kathiani (Hill Masses), Mukuyuni, Mwea andThika)",
+"months": "4-5",
+"yield_": "5.4-6.0",
+"special": "The hybrid is MLN tolerant (2)  Drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "EASH1 220",
+"official": "Tajiri",
+"year": "2019",
+"altitude": [
+100,
+1500
+],
+"altitude_text": "Altitude: 100- 1500 masl Examples: Kianjai,Mwea, Homabay,Kan gundo,Kathian i,Mukuyuni,M ariakani and Thika",
+"months": "4-5",
+"yield_": "6-8",
+"special": "Good grain texture  Uniform cob placement( Good for mechanized operations)  Good milling quality, Strong stalks (Reduced lodging)  Drought tolerant"
+},
+{
+"name": "11C33 30",
+"official": "SC SIMB A 661",
+"year": "2019",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Altitude: 1400-1600 masl AEZ: UH3-4; LH2-4; UM1-2 Examples:Emb u, Busia, Bungoma, Siaya, Kirinyaga, Kericho, Nyeri.",
+"months": "4-5",
+"yield_": "8-10",
+"special": "Good standability hence less lodging  High shelling percentage hence less waste  Stay green hybrid  Highly uniform cob placement  Tight and closed tip cover hence no bare tips  Excellent white grain, Resistance to cob diseases  Very good tolerance to GLS and leaf blight"
+},
+{
+"name": "CKML N1500 74",
+"official": "SC DUM A 441",
+"year": "2019",
+"altitude": [
+100,
+1200
+],
+"altitude_text": "Altitude: 100- 1200 m.a.s.l AEZ: ; LM1-4; Kenya Version L3-4, CL3 Examples:Mug uga, Naivasha, Bomet, Kisii, Kisumu, Thika, Meru, Kangundo, Machakos, mariakani, Mwea, Kathiani, Mukuyuni. Optimal production altitude range (Masl)",
+"months": "3-4 8-7-2024 Duration to maturity (months)",
+"yield_": "6-7 ",
+"special": "Tolerant to MLND (score of 1-3 in the scale of 1-9) 224  Good standability hence less lodging  Tolerant to leaf diseases like blight, MSV and GLS  Drought tolerant hybrid Special attributes"
+},
+{
+"name": "X35C4 54W",
+"official": "P350 6W",
+"year": "2019",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Altitude: 1400-1600 masl AEZ: UH3-4; LH2-4; UM1-2 Examples: Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu",
+"months": "14-5",
+"yield_": "6.4-9",
+"special": "Semi Flint, Stable hybrid  Good MSV, Leaf blight and GLS tolerance  Good cob rot tolerance  Very good husk cover"
+},
+{
+"name": "WE61 08",
+"official": "WE6 108",
+"year": "2019",
+"altitude": [
+100,
+1500
+],
+"altitude_text": "Altitude: 100- 1500 masl Examples: Kangundo, Meru, Kathiani (Hill Masses), Mukuyuni, Mwea and Thika",
+"months": "4-5",
+"yield_": "6-7",
+"special": "The hybrid is post flowering drought tolerant  High yielder under optimum and drought conditions  Resistant to major leaf diseases such as gray leaf spot,Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "WE61 10",
+"official": "WE6 110",
+"year": "2019",
+"altitude": [
+100,
+1500
+],
+"altitude_text": "Altitude: 100- 1500 masl Examples: Kangundo, Meru, Kathiani (Hill Masses),",
+"months": "4-5 8-7-2024",
+"yield_": "5-6 ",
+"special": "The hybrid is post flowering drought tolerant, (High yielder under optimum and drought conditions)  Resistant to major leaf diseases such as 224"
+},
+{
+"name": "WE61 01",
+"official": "WE6 101",
+"year": "2019",
+"altitude": [
+100,
+1500
+],
+"altitude_text": "Altitude: 100- 1500 masl Examples: Homa bay, Kambi yam awe, Kathiani, Katumani, Kiboko, Kitui, Masongaleni, mogotio, Rwika and salama) Kenya",
+"months": "3-4",
+"yield_": "4-6",
+"special": "The hybrid is post flowering drought tolerant  Resistant to major leaf diseases Ruch as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects"
+},
+{
+"name": "WE61 03",
+"official": "WE6 103",
+"year": "2019",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Altitude: 1400-1600 masl AEZ: UH3-4; LH2-4; UM1-2 Examples: Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu",
+"months": "4-5",
+"yield_": "7-8",
+"special": "The hybrid is post flowering drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus"
+},
+{
+"name": "WE61 05",
+"official": "WE6 105",
+"year": "2019",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Altitude: 1400-1600 masl AEZ: UH3-4; LH2-4; UM1-2 Examples: Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu",
+"months": "4-5",
+"yield_": "6-7",
+"special": "The hybrid is post flowering drought tolerant  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects  Early maturing in the highlands"
+},
+{
+"name": "WE61 06",
+"official": "WE6 106",
+"year": "2019",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Altitude: 1400-1600 masl AEZ: Kenya Version UH3-4; LH2-4; UM1-2 Examples: Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu Optimal production altitude range (Masl)",
+"months": "4-5 8-7-2024 Duration to maturity (months)",
+"yield_": "5-6 ",
+"special": "The hybrid is post flowering drought tolerant 224  Resistant to major leaf diseases such as gray leaf spot, Turcicum leaf blight and maize streak virus  It has good husk cover and good plant and ear aspects Special attributes"
+},
+{
+"name": "CKDH H1500 8",
+"official": "ADV2 309 W",
+"year": "2019",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Altitude: 1400-1600 masl AEZ: UH3-4; LH2-4; UM1-2 Examples: Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu",
+"months": "4-5",
+"yield_": "5-7",
+"special": "High shelling percentage  Tolerant to major leaf diseases like GLS, Turcicum, blight, MSV  Good husk cover and standability  Uniform and good ear placement"
+},
+{
+"name": "CKDH H1506 4",
+"official": "ADV2 310 W",
+"year": "2019",
+"altitude": [
+1400,
+1600
+],
+"altitude_text": "Altitude: 1400-1600 masl AEZ: UH3-4; LH2-4; UM1-2 Examples: Busia, Embu, Kaguru, Kimaite, Kirinyaga, Siaya, soin and Wambugu",
+"months": "4-5",
+"yield_": "5-8",
+"special": "High shelling percentage  Tolerant to major leaf diseases like GLS, Turcicum, blight, MSV  Good husk cover and standability  Uniform and good ear placement"
+},
+{
+"name": "CZH12 57",
+"official": "SWA RA PLH 457",
+"year": "2019",
+"altitude": [
+100,
+1200
+],
+"altitude_text": "Altitude: 100- 1200 m.a.s.l AEZ: ; LM1-4; L3-4, CL3 Examples:Mug uga, Naivasha, Bomet, Kisii, Kisumu, Thika, Meru, Kangundo,",
+"months": "3-4 8-7-2024",
+"yield_": "6-8 ",
+"special": "Drought tolerant  Early maturing  Good standability  Good husk cover 224"
+},
+{
+"name": "CZH12 58",
+"official": "KISHI NDO PLH 458",
+"year": "2019",
+"altitude": [
+100,
+1500
+],
+"altitude_text": "Altitude: 100- 1500 masl Examples: Kianjai,Mwea, Homabay,Kan gundo,Kathian i,Mukuyuni,M ariakani and Thika",
+"months": "4-5",
+"yield_": "6.5-8",
+"special": "Drought tolerant  Early maturing  Good standability  Good husk cover  Double cobber"
+},
+{
+"name": "CKH 12602",
+"official": "SY 4150",
+"year": "2020",
+"altitude": [
+600,
+1200
+],
+"altitude_text": "Altitude: 600 - 1200 AEZ: Mid –Low altitude Sites: Makueni, Machakos, Kitui, Thika, Meru, Embu, Kisumu, Siaya, Busia, Homabay, Baringo, Kiambu, Muguga, Bungoma",
+"months": "3-4",
+"yield_": "6.5 -7.5",
+"special": "Flint grain  Good ear rot tolerance  Drought tolerant  Good common rust tolerance"
+},
+{
+"name": "CKH 12603",
+"official": "SY 6350",
+"year": "2020",
+"altitude": [
+600,
+1200
+],
+"altitude_text": "Altitude: 600- 1200 AEZ: Mid-Low altitude Sites: Makueni, Machakos, Kitui, Thika, Meru, Embu, Kisumu, Siaya, Busia, Homabay, Baringo, Kiambu,",
+"months": "3-4 8-7-2024",
+"yield_": "6.5 -7.5 ",
+"special": "Flint grain  Drought tolerant  Medium prolific potential  Good standability 224"
+},
+{
+"name": "CKH16 00055",
+"official": "SY 6450",
+"year": "2020",
+"altitude": [
+600,
+1200
+],
+"altitude_text": "Altitude: 600- 1200 AEZ: Mid – Low altitude Sites: Makueni, Machakos, Kitui, Thika, Meru, Embu, Kisumu, Siaya, Busia, Homabay, Baringo, Kiambu, Muguga, Bungoma",
+"months": "3-4",
+"yield_": "6.5 -7.5",
+"special": "Flinty grain  Low prolificacy  Good standability  Drought tolerant"
+},
+{
+"name": "SY 5344",
+"official": "SY 5344",
+"year": "2020",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "Altitude: 1000-1500 AEZ: Mid – Low altitude Sites: Makueni, Machakos, Kitui, Thika, Meru, Embu, Kisumu, Siaya, Busia, Homabay, Baringo, Kiambu, Muguga, Bungoma",
+"months": "3-4",
+"yield_": "7.5-8.5",
+"special": "Average ear rot tolerance  Average standability  Drought tolerant  Low prolificacy"
+},
+{
+"name": "X30M 330W",
+"official": "PAN 4M- 11",
+"year": "2020",
+"altitude": [
+1000,
+1200
+],
+"altitude_text": "Altitude:1000- 1200m asl AEZ:LM1-4 Sites:Kangund o,Mbooni,Mac hakos,Embu, Meru,Siaya,Bu sia,Homabay,T hika,Muranga",
+"months": "3-4 8-7-2024",
+"yield_": "6-8 ",
+"special": "Grain-semi flint  Tolerance to MSV  Drought tolerant  Good husk cover  Good cob placement 224"
+},
+{
+"name": "X30M 355W",
+"official": "P284 8W",
+"year": "2020",
+"altitude": [
+900,
+1200
+],
+"altitude_text": "Altitude:900- 1200m asl AEZ: Sites:Machako s,Kitui,Homab ay,Busia,Hom abay,Siaya,Kis umu,,Embu,Th araka Nithi",
+"months": "3-3.5",
+"yield_": "6-8",
+"special": "Good grain quality  Tolerance to MSV  Drought tolerance  Good cob placement"
+},
+{
+"name": "PAN 4M-23",
+"official": "PAN 4M- 23",
+"year": "2020",
+"altitude": [
+1000,
+1200
+],
+"altitude_text": "Altitude:1000- 1200m asl AEZ:LM1-4 Sites: Kangundo,Mb ooni,Machako s,Embu,Meru, Siaya,Busia,Ho mabay,Thika, Muranga",
+"months": "3-4",
+"yield_": "6-8",
+"special": "Good grain quality  Tolerance to MSV  Good cob placement  Drought tolerant  Good husk cover"
+},
+{
+"name": "PAN 7M-83",
+"official": "PAN7 M-83",
+"year": "2020",
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "Altitude:1200- 1500m AEZ:UM1-4 Sites:kakameg a,Nyeri,Nakur u,Kirinyaga,Bu ngoma,Vihiga, Bomet,Kisii",
+"months": "4-5",
+"yield_": "7-9",
+"special": "Good grain quality  Tolerance to MSV  Good husk cover  Tolerance to cob rots"
+},
+{
+"name": "15C25 488",
+"official": "SC 447",
+"year": "2020",
+"altitude": [
+100,
+1200
+],
+"altitude_text": "Altitude – 100 to 1200 masl AEZ: CL 1-5, L(IL) 1-5, UM 3-5 Sites: Muguga, Naivasha, Bomet, Kisii, Kisumu, Thika, Meru, Kangundo, Machakos, mariakani, Mwea, Kathiani, Mukuyuni.",
+"months": "3.5-4.5 8-7-2024",
+"yield_": "5-6 ",
+"special": "Good standability hence less lodging  Drought tolerant  Tolerant to MLND  3-Way Hybrid 224"
+},
+{
+"name": "16C37 289",
+"official": "SC 445",
+"year": "2020",
+"altitude": [
+100,
+1200
+],
+"altitude_text": "Altitude – 100 to 1200 masl AEZ: CL 1-5, L(IL) 1-5, UM 3-5 Sites: Muguga, Naivasha, Bomet, Kisii, Kisumu, Thika, Meru, Kangundo, Machakos, mariakani, Mwea, Kathiani, Mukuyuni.",
+"months": "3.5-4.5",
+"yield_": "5-5.5",
+"special": "Highly tolerant to cob diseases like diplodia and fusarium cob rots  White grain  Tolerant to MLND  Drought tolerant  Single Cross Hybrid"
+},
+{
+"name": "12CK1",
+"official": "SC 801",
+"year": "2020",
+"altitude": [
+1400,
+1800
+],
+"altitude_text": "Altitude – 1400 to 1800 masl AEZ: LH 1-3, UM 1-2 Sites: Bungoma, Kakamega, Kapsabet, Nakuru, Kitale, Eldoret, Kabianga.",
+"months": "5.5- 6.0",
+"yield_": "9-12",
+"special": "Extended stay green leading to longer period of green Stover availability for animal feed  Closed tip cover hence no bare tips leading to reduced rots  White grain – 3W Hybrid  Moderate Resistance to cob diseases like diplodia and fusarium cob rots  Highly tolerant to GLS and leaf blight"
+},
+{
+"name": "SY 6444",
+"official": "SY 6444",
+"year": "2020",
+"altitude": [
+1400,
+1800
+],
+"altitude_text": "Altitude: 1400 -1800, AEZ: Mid- Transitional High altitude, Sites: Western Kenya, Elegyo Marakwet, Central Kenya, Migori, Kisii,",
+"months": "5-6 8-7-2024",
+"yield_": "9-10 ",
+"special": "Excellent Ear rot tolerance  Excellent GLS tolerance  Medium prolificacy (density dependant) 224"
+},
+{
+"name": "UH53 54",
+"official": "BAZO OKA",
+"year": "2021",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "Altitude: 800- 1800 m.a.s.1 AEZ: LM1-4, UM1-4, LH1-3 Sites: Busia, Embu, Kaguru, Kimaeti, Siaya, Soin and Wambugu,",
+"months": "4-5",
+"yield_": "8-12",
+"special": "Heavy Semi flint grain with good grain texture and milling extraction  Highly prolific double cobber  GLS and MSV and Turcicum tolerant  Uniform cob placement with good tip cover"
+},
+{
+"name": "X40H4 75W",
+"official": "PAN 7M- 87",
+"year": "2021",
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "Altitude:1200- 1500, AEZ: LM1-4, Sites: Busia, Embu, Kaguru, Kimaeti, Siaya, Soin, Wambugu",
+"months": "4-5",
+"yield_": "7-9",
+"special": "Grain-Flint  Tolerance to diplodia ear rot  Tolerant to GLS  Good standability  Double cobs  Highly adaptable  Stay green characteristic"
+},
+{
+"name": "X35H4 78W",
+"official": "PAN 5M- 37",
+"year": "2021",
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "Altitude:1200- 1500 AEZ: LM1-4 Sites: Busia, Embu, Kaguru, Kimaeti, Siaya, Soin, Wambugu",
+"months": "4-5",
+"yield_": "6-8",
+"special": "Tolerance to MSV  Grain-Semi flint  Tolerant to NLB  Good standability  Drooping characteristic"
+},
+{
+"name": "SEG18 7RC e",
+"official": "SY62 50",
+"year": "2021",
+"altitude": [
+1100,
+1900
+],
+"altitude_text": "Altitude: 1100—1900 m.a.s.l _AEZ: LH 3-4, UM 1- 4, LM 1-4 Sites: Busia, Embu, Kimaeti, Kirinyaga, Siaya, Bukura, Kiambu, Siaya, Kenya Version (Masl)",
+"months": "3-4 8-7-2024 (months)",
+"yield_": "7-10 ",
+"special": "Semi flint grain  Drought tolerant  Wide adaptation, over region  Excellent ear rot tolerance  Good lodging resistance 224"
+},
+{
+"name": "SY505 4",
+"official": "SY50 54",
+"year": "2021",
+"altitude": [
+800,
+1900
+],
+"altitude_text": "Altitude: 800- 1900 tn.a.s.l AEZ: LH 3-4, UM 1- 4, LM 1-4 Sites: Busia, Embu, Kimaeti, Kirinyaga, Siaya, Bukura, Kiambu, Siaya, Nyeri, Meru, Kakamega, Nakuru, Homabay, Kisii, Kangundo, Makueni, Machakos, Kitui,",
+"months": "3-4",
+"yield_": "6-9",
+"special": "Wide adaptation over region  Semi dent grain  Good lodging resistance  Very good GLS tolerance  Drought tolerant"
+},
+{
+"name": "ETGM 601",
+"official": "ETG M60 1 FALC ON",
+"year": null,
+"altitude": [
+1000,
+2000
+],
+"altitude_text": "Altitude: 1000-2000 m.a.s.l, AEZ : LM 1-3, Sites: Embu, Siaya, Migori,Soin, Kirinyaga, Meru, Busia, Kimaeti, Nyeri",
+"months": "3-4",
+"yield_": "9-10",
+"special": "Drought tolerant  Grain-semi flint(Intermediate)  Medium maturity  High grain density  Good husk cover  Good standability"
+},
+{
+"name": "X35N1 87W",
+"official": "X35N 187 W",
+"year": null,
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "Altitude: 1200-1500 m.a.s.l AEZ: lm 1-3, Site: Embu, Siaya, Migori,Soin, Kirinyaga, Meru, Busia, Kimaeti, Nyeri",
+"months": "3-4 8-7-2024",
+"yield_": "8-11 ",
+"special": "Grain –semi flint  Good husk cover  Good standability  Tolerance to NCLB  Wide adaptability 224"
+},
+{
+"name": "X35N1 86W",
+"official": "X35N 186 W",
+"year": null,
+"altitude": [
+1200,
+1500
+],
+"altitude_text": "Altitude: 1200-1500 m.a.s.l AEZ: LM 1-3 Sites: Nyeri, Kimaeti, Siaya, Embu, Meru, Kirinyaga,Mig ori, Busia, Soin",
+"months": " 3-4 7.5-  10.5  ",
+"yield_": "",
+"special": "Grain –semi flint Good husk cover Good standability Tolerance to NCLB"
+},
+{
+"name": "X40P6 39W",
+"official": "P402 5W",
+"year": null,
+"altitude": [
+1500,
+1800
+],
+"altitude_text": "Altitude: 1500-1800 m.a.s.l AEZ: lh1-UM1-3 Sites: Uasin Gishu, Trans – Nzoia, Nakuru, Kakamega, Kisii, Kericho, Nyamira",
+"months": " 4-5 8-13   ",
+"yield_": "",
+"special": "Grain –flint, Medium cob placement Tolerant to GLS, NCLB, Diplodia Excellent standability Excellent husk cover"
+},
+{
+"name": "SC 557",
+"official": "SC 557",
+"year": "2022",
+"altitude": [
+300,
+1300
+],
+"altitude_text": "Altitude:300 to 1300 m.a.s.l AEZ: LM 1-4, UM 1-4, LH 1- 4 Sites: Homabay, Kangundo, Kathiani, Kianjai, Mukuyuni, Mwea, Thika and similar environments",
+"months": "3-4 5.3 –  8.2",
+"yield_": "",
+"special": "Drought tolerance, Closed tip hence protecting the cob from rainwater that could lead to cob rots, High tolerance to the cob rots"
+},
+{
+"name": "SC 559",
+"official": "SC 559",
+"year": "2022",
+"altitude": [
+300,
+1300
+],
+"altitude_text": "Altitude:300 to 1300 m.a.s.l AEZ: LM 1-4, UM 1-4, LH 1- 4 Sites: Homabay, Kangundo, Kathiani, Kianjai, Mukuyuni, Mwea, Thika",
+"months": " 3-4 5.3 –  7.4 8-7-2024 ",
+"yield_": "",
+"special": "Drought tolerance Closed tip hence protecting the cob from rainwater that could lead to cob rots, High tolerance to the cob rots"
+},
+{
+"name": "SC 555",
+"official": "SC 555",
+"year": "2022",
+"altitude": [
+300,
+1300
+],
+"altitude_text": "Altitude:300 to 1300 m.a.s.l AEZ: LM 1-4, UM 1-4, LH 1- 4 Sites: Homabay, Kangundo, Kathiani, Kianjai, Mukuyuni, Mwea, Thika and similar environments",
+"months": "4-5",
+"yield_": "5.4 – 7.6",
+"special": "Drought tolerance  High shelling percentage ensuring a bigger proportion of the cob being food"
+},
+{
+"name": "X40P6 40W",
+"official": "PAN 9M- 91",
+"year": "2022",
+"altitude": [
+1500,
+1800
+],
+"altitude_text": "Altitude:1500- 1800 m.a.s.l AEZ: UM-LH Sites: Uasin Gishu, Nakuru, Kericho, Kakemega, Nandi, and lower highlands of Kisii, Bomet, Bungoma, Laikipia, Embu, Meru, Nyeri, Kirinyaga",
+"months": "5-6",
+"yield_": "9-11",
+"special": "Tolerance to Northern Leaf Blight (Score of 2 in the scale of 1-5)  Flint  Good standability  Low cob placement  Good husk cover"
+},
+{
+"name": "X40N5 84W",
+"official": "P381 5W",
+"year": "2022",
+"altitude": [],
+"altitude_text": "Altitude:1500 m.a.s.l AEZ: LM-UM Sites: Kakamega, Bungoma, Nakuru, kericho, and upper midland of Nyeri, Embu, Busia, Kirinyaga,",
+"months": "3-4 8-7-2024",
+"yield_": "7-10 ",
+"special": "Tolerance to Northern Leaf Blight (Score of 2 in the scale of 1-5)  Flint  Good for milling-white grain  Wide adaptation- grown in Mid-late to transitional highland  Good standability-Low cob placement 224"
+},
+{
+"name": "X40M 329W",
+"official": "PAN 8M- 97",
+"year": "2022",
+"altitude": [],
+"altitude_text": "Altitude:1500 m.a.s.l AEZ: LM-UM Sites: Kakamega, Bungoma, Nakuru, kericho, and upper midland of Nyeri, Embu, Busia, Kirinyaga, Kisii, Migori, Bomet, meru",
+"months": "3-4",
+"yield_": "9-11",
+"special": "Tolerance to GLS Score of 1.5 in the scale of 1-5)  Resistance Northern leaf blight (Score of 2 in the scale of 1-5)  Good standability (low ear placement  Excellent grain texture (Flint)  Has wide adaptation (grown from Medium to Mid-late)"
+},
+{
+"name": "ETG M 401",
+"official": "ETG M 401 FALC ON",
+"year": "2022",
+"altitude": [
+60,
+1500
+],
+"altitude_text": "Altitude:60- 1500 m.a.s. lAEZ: L 1-3 Sites: Machakos, Mbeere, Lower Meru, Kitui, Makueni, Narok, Tharaka/Nithi, Taveta, Kilifi, Kwale",
+"months": "3-4",
+"yield_": "4-5",
+"special": "Drought tolerant  Grain- semi flint(intermediate)  High grain density  Good husk cover  Good stand ability"
+},
+{
+"name": "ZMS 623",
+"official": "ZMS 623",
+"year": "2022",
+"altitude": [
+1000,
+1500
+],
+"altitude_text": "Altitude:1000- 1500 m.a.s.l Sites: Kangundo, Meru, Kathiani,Muku yuni, Mwea and Thika",
+"months": "3-4",
+"yield_": "6-7",
+"special": "Drought tolerant  Tolerant to cob rots"
+},
+{
+"name": "CKDH H1700 18",
+"official": "KISHI NDO B PLH 518",
+"year": "2022",
+"altitude": [
+800,
+2000
+],
+"altitude_text": "Altitude: 800 - 2000 m.a.s.l Sites: Embu, Kirinyaga, Busia, Meru, Narok,",
+"months": "5-6 8-7-2024",
+"yield_": "10-12 ",
+"special": "Good stand ability  Low ear placement  Excellent tolerance to GLS(Score of 2 in the scale of 1-5) 224"
+},
+{
+"name": "CKH15 5902",
+"official": "KIFA RU PLH 615",
+"year": "2022",
+"altitude": [
+1500,
+2200
+],
+"altitude_text": "Altitude:1500- 2200 m.a.s.l Sites: Kakamega, Lanet,Bukura, Bumula Kitale, Yala, Mabanga.",
+"months": "5-6",
+"yield_": "11-13",
+"special": "Excellent tolerance to GLS(Score of 2 in the scale of 1-5)  Good stand ability  Good husk cover"
+},
+{
+"name": "Popco rn (R400 MR)",
+"official": "R400 MR",
+"year": "2023",
+"altitude": [
+1000,
+2100
+],
+"altitude_text": "Altitude:1000- 2100 m.a.s.l AEZ: UM 3-4 Sites:Embu, Kirinyaga,Kagu ru, Siaya,Soin,Bus ia and Kimaeti",
+"months": "3-4",
+"yield_": "6-7",
+"special": "High resistance to common blight  High resistance to rust and Northen con leaf rust"
+},
+{
+"name": "YG018",
+"official": "COW COR N",
+"year": "2023",
+"altitude": [
+1000,
+2100
+],
+"altitude_text": "Altitude:1000- 2100 m.a.s.l AEZ:LH3 & UM4 Site: Embu, Nyeri, Meru,Narok,B omet, Nakuru,Uasin Gishu, Tranzoia and Nandi county",
+"months": "3-4",
+"yield_": "50-53 fresh weight",
+"special": "Yellow maize  Tolerant to GLS (2),rust(1),MSV (2),TLB (2)  High crude protein (11.95%)  High dry matter content (20.9%)  High digestibility of organic matter in dry matter (71%)  High energy (10.4%)"
+},
+{
+"name": "FS 532",
+"official": "FS 787",
+"year": "2023",
+"altitude": [
+1100,
+2100
+],
+"altitude_text": "Altitude:1100- 2100 m.a.s.l AEZ: UM 3-4 Site:Mwea, Thika,Embu, Kibos, Kakemega, Alupe Busia, Kaguru, Kimaite,Kiriny aga, Siaya",
+"months": "4-5 8-7-2024",
+"yield_": "5-7 ",
+"special": "Good grain texture and grain density  Strong stems that does not lodge easily 224"
+},
+{
+"name": "FAWT H2001",
+"official": "KALZ m- H5- 301",
+"year": "2023",
+"altitude": [
+1100,
+2100
+],
+"altitude_text": "Altitude:1100- 2100 m.a.s.l AEZ: Lower mid-land to upper midland zones Site:Mwea, Thika, Embu, Kibos, Kakamega, Alupe Busia, Kaguru,Kimait e, Kirinyaga,Siay a, Soin and Wambugu",
+"months": "4-5",
+"yield_": "6-7",
+"special": "Good adaptability across agro –ecologies  tolerant to fall armyworm  resistant to gray leaf spot, Turcicum leaf blight and common rust  Good husk cover"
+},
+{
+"name": "FAWT H2002",
+"official": "KALZ m- H5- 302",
+"year": "2023",
+"altitude": [
+1100,
+2100
+],
+"altitude_text": "Altitude:1100- 2100 m.a.s.l AEZ: Lower mid-land to upper midland zones Site:Mwea, Thika, Embu, Kibos, Kakamega, Alupe Busia, Kaguru,Kimait e, Kirinyaga,Siay a, Soin and Wambugu",
+"months": "4-5",
+"yield_": "6-8",
+"special": "Good adaptability across agro –ecologies  tolerant to fall armyworm  resistant to gray leaf spot, Turcicum leaf blight and common rust  Good husk cover"
+},
+{
+"name": "FAWT H2003",
+"official": "KALZ m- H5- 303",
+"year": "2023",
+"altitude": [
+1100,
+2100
+],
+"altitude_text": "Altitude:1100- 2100 m.a.s.l AEZ: Lower mid-land to upper midland zones Site:Mwea, Thika, Embu, Kibos, Kakamega, Alupe Busia,",
+"months": "4-5 8-7-2024",
+"yield_": "6-8 ",
+"special": "Good adaptability across agro –ecologies  Tolerant to fall armyworm  Resistant to gray leaf spot, Turcicum leaf blight and common rust  Good husk cover 224"
+},
+{
+"name": "Masen o Sukari",
+"official": "Mase no Sukar i",
+"year": "2023",
+"altitude": [
+1200,
+1700
+],
+"altitude_text": "Altitude:1200- 1700 m.a.s.l AEZ: UM 1-4, LH 1-3 Site:Kisumu, Kakamega,Vihi ga, Homabay,Mig ori, Busia, Embu, Siaya, Kisii, Kitale",
+"months": "4-5",
+"yield_": "7-14",
+"special": "Resistant to major foliar disaeses,GLS (2), Rust (1), MSV (2),TLB(2), and Maize streak virus  Very sweet as green maize"
+},
+{
+"name": "EASH1 710",
+"official": "MH5 04",
+"year": "2023",
+"altitude": [
+1100,
+2000
+],
+"altitude_text": "Altitude:1100- 2000 m.a.s.l AEZ: LH 3 ( Lower Highland sub humid zone&UM4(U pper mid land transitional zones Site:Embu, Nyeri, Nakuru, Uasin Gishu, Transzoia,and Nandi county among others",
+"months": "4-5",
+"yield_": "7-8",
+"special": "Resistant to major foliar disaeses,GLS (2), Rust (1), MSV (2),TLB(2)  Good standibility (reduced lodging)  Good husk cover, plant aspect and ear aspect"
+},
+{
+"name": "KSDH 17002 9",
+"official": "H533",
+"year": "2023",
+"altitude": [
+1000,
+1700
+],
+"altitude_text": "Altitude:1000- 1700 m.a.s.l AEZ: UM2- LM2 Sites:Embu, Kirinyaga,Kia mbu,Busia,Kak amega",
+"months": "4-5",
+"yield_": "6-10",
+"special": "Uniform ear placement  Resistance to leaf blight  Large flint like kernels  Lodge tolerance  Good husk cover"
+},
+{
+"name": "19mz- 27",
+"official": "H534",
+"year": "2023",
+"altitude": [
+900,
+1700
+],
+"altitude_text": "Altitude:900- 1700 m.a.s.l AEZ: UM2-",
+"months": "4-5 8-7-2024",
+"yield_": "5.5-8.5 ",
+"special": "Excellent husk cover  Drooping ears  Flint grains 224"
+},
+{
+"name": "DK750 0",
+"official": "DK75 00",
+"year": "2023",
+"altitude": [
+900,
+1500
+],
+"altitude_text": "Altitude:900- 1500 m.a.s.l AEZ: LM1-4 Sites:Mwea, Thika, Kangundo,Kat hiani,Mukuyu ni,Homabay, kianjai",
+"months": "3.4-5",
+"yield_": "8.5-9.0",
+"special": "Yellow maize -dual purpose for both food/ feed utilization  Good standability- strong roots/stalks hence low lodging  Excellent tolerance to foliar disease  Uniform cob placement - good for mechanized operations"
+},
+{
+"name": "ZS770 1",
+"official": "DKC8 3-43",
+"year": "2023",
+"altitude": [
+900,
+1500
+],
+"altitude_text": "Altitude:900- 1500 m.a.s.l AEZ: LM1-4 Sites:Mwea, Thika, Kangundo,Kat hiani,Mukuyu ni,Homabay, kianjai",
+"months": "3.4-5",
+"yield_": "7.5-8.5",
+"special": "Exceptional good grain texture(Flint type)-good for green maize  Good standability - strong roots / stalks hence low lodging  Uniform cob placement -good for machenized operations  Excellent tolerance to foliar diease"
+},
+{
+"name": "ZR864 3",
+"official": "DKC8 8-45",
+"year": "2023",
+"altitude": [
+1000,
+1800
+],
+"altitude_text": "Altitude:1000- 1800 m.a.s.l AEZ: UM1-3 Sites:Busia, Embu, Kaguru, Kimaeti, Siaya, Soin, Kirinyaga,Wa mbugu Kenya Version Optimal production altitude range (Masl)",
+"months": "5-6 8-7-2024 Duration to maturity (months)",
+"yield_": "8-9 ",
+"special": "Highly tolerant to maize leaf necrosis(MLN)(score of 3.5-4.5 in a scale of 1-9)  Exceptional good grain texture(Flint type)-good for green maize  Good standability - strong roots / stalks hence low lodging 224  Uniform cob placement -good for machenized operations  Excellent tolerance to foliar diease and highly prolific -double cobbing Special attributes"
+},
+{
+"name": "ZR970 9",
+"official": "DKC9 7-09",
+"year": "2023",
+"altitude": [
+1500,
+2200
+],
+"altitude_text": "Altitude:1500- 2200 m.a.s.l AEZ: LH1-3 Sites:Bukura, Bumula,Kabia nga, Kakamega, Lanet, Mabanga, Yala, Baraton, Kitale, Chepkoilel",
+"months": "6-8",
+"yield_": "9-10",
+"special": "Highly tolerant to maize leaf necrosis(MLN)(score of 3.5-4.5 in a scale of 1-9)  Exceptional good grain texture(Flint type)-good for green maize  Good standability - strong roots / stalks hence low lodging  Uniform cob placement -good for machenized operations  Excellent tolerance to foliar diease  Highly prolific -double cobbing"
+},
+{
+"name": "H1100",
+"official": "H110 0",
+"year": "2023",
+"altitude": [
+800,
+1500
+],
+"altitude_text": "Altitude:800- 1500 m.a.s.l AEZ: LM1- 5 Sites:Thika,Ka ngunda, Kianjai, Mwea, Kathiani, Homabay and Soin",
+"months": "3-4",
+"yield_": "7-8",
+"special": "Good Standability  Good husk/ tip cover  Good milling quality  Long peduncle and suitable for the dry and green maize markets  Stay green trait"
+},
+{
+"name": "H2055",
+"official": "H205 5",
+"year": "2023",
+"altitude": [
+800,
+1800
+],
+"altitude_text": "Altitude:800- 1800 m.a.s.l AEZ: LM1- 5, UM 4 Sites:Giaka, Mitunguu,",
+"months": "3-4 8-7-2024",
+"yield_": "6-7.5 ",
+"special": "Yellow kernels  Early Maturity  Good husk/tip cover  Stay green trait 224"
+},
+{
+"name": "H0330",
+"official": "Y203 *001",
+"year": "2023",
+"altitude": [
+800,
+1500
+],
+"altitude_text": "Altitude:800- 1500 m.a.s.l AEZ: LM1- 5 Sites:Kakameg a ,Bungoma, Embu, Rwika, Loitoktok,Ken du Bay, Bondo",
+"months": "3.4-5.5",
+"yield_": "8-9",
+"special": "Yellow kernels  Stay green trait  Good husk/tip cover  Tolerant to NCLB  Good milling quality"
+},
+{
+"name": "SC553",
+"official": "SC55 3",
+"year": "2023",
+"altitude": [
+300,
+1300
+],
+"altitude_text": "Altitude:300- 1300 m.a.s.l AEZ: LM1- 4, UM 1-4, LH 1- 4 Sites:Homaba y, Kangundo, Kathiani, Kianjai, Mukuyuni, Mwea, Thika, Busia and similar environments",
+"months": "3-4",
+"yield_": "5-7",
+"special": "Cobs with closed tips protecting the grains from rain water thus reducing incidences of cob rots  Tolerant to drought"
+},
+{
+"name": "CHKE2 1W00 1",
+"official": "MAZ AO KAM E 1",
+"year": "2024",
+"altitude": [
+800,
+1450
+],
+"altitude_text": "Altitude:800- 1450 m.a.s.l AEZ: IL 6, LM 5-6, LM 6 Sites:Kampi ya Mawe, Kitui, Rwika, Homabay, Mogotio, Katumani, Kathiani, Salama, Masimba, Kiboko etc",
+"months": "3-4 8-7-2024",
+"yield_": "4-6 ",
+"special": "High female inbred parent(INP) is introgressed with a dominant male sterile gene(MS44) which eliminates the process of detasseling during seed production 224"
+},
+{
+"name": "CHKM 21W0 02",
+"official": "MAZ AO 1",
+"year": "2024",
+"altitude": [
+1100,
+1500
+],
+"altitude_text": "Altitude:1100- 1500 m.a.s.l AEZ: LM2, LM 3, LM 4, LM 5 Sites:Busia, Siaya, Lower Kakamega, Lower Bungoma, Vihiga, Embu, Kirinyaga, Nyeri, Meru, Tharaka Nithi",
+"months": "4-5",
+"yield_": "5-8",
+"special": "High female inbred parent(INP) is introgressed with a dominant male sterile gene(MS44) which eliminates the process of detasseling during seed production"
+},
+{
+"name": "CHKM 21W0 03",
+"official": "MAZ AO 2",
+"year": "2024",
+"altitude": [
+1100,
+1500
+],
+"altitude_text": "Altitude:1100- 1500 m.a.s.l AEZ: LM2, LM 3, LM 4, LM 5 Sites:Busia, Siaya, Lower Kakamega, Lower Bungoma, Vihiga, Embu, Kirinyaga, Nyeri, Meru, Tharaka Nithi",
+"months": "4-5",
+"yield_": "5-7",
+"special": "High female inbred parent(INP) is introgressed with a dominant male sterile gene(MS44) which eliminates the process of detasseling during seed production"
+},
+{
+"name": "HKE16 0279",
+"official": "ADV2 401 W",
+"year": "2024",
+"altitude": [
+1400,
+1800
+],
+"altitude_text": "Altitude:1400- 1800 m.a.s.l AEZ: UM 3, UM 4-5, LM1- 3 Sites:Kakameg a, Lanet,Bumula, Mabanga, Yala Bukura, Kabianga etc",
+"months": "4-5",
+"yield_": "8-10",
+"special": "Tolerant to major leaf disease like GLS, Blight, rust, MSV & ear rots  Good Standability  Uniform ear placement with good husk cover  Resistant to root and stem lodging  Stay green at maturity for fodder utilization in addition to grain"
+},
+{
+"name": "CKDH H1500 8FNP",
+"official": "ADV2 309 W- EDV)",
+"year": "2024",
+"altitude": [
+1200,
+1600
+],
+"altitude_text": "Altitude:1200- 1600 m.a.s.l AEZ: UM 4-5, UM5, LM1- 2",
+"months": "4-5 8-7-2024",
+"yield_": "6-8 ",
+"special": "Excellent Standability due to seed production from male sterility system 224"
+}
+]

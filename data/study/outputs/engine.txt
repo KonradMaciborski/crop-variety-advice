@@ -1,0 +1,33 @@
+== wheat: national yield of the next harvest, dt/ha, mean of two input levels; 3 varieties
+                                          2022    2023    2024    2025    2026    all   years with lists
+all tested                               100.2   104.2    92.5   106.3    90.2    98.7    96.8
+official lists                           100.8   103.8    91.7       -    89.9       -    96.6
+three harvests, a year earlier               -   107.0    95.6   110.7    91.8       -       -
+last harvest only                        103.5   108.2    96.1   109.0    92.8   101.9   100.2
+mean of three harvests                   103.5   108.5    94.6   110.0    92.8   101.9    99.9
+three harvests, tested in all three      103.5   109.5    94.6   110.0    92.8   102.1   100.1
+shrunken mean                            103.5   108.5    94.6   110.0    92.8   101.9    99.9
+best in hindsight                        105.0   110.4    99.8   112.3    93.9   104.3   102.3
+   varieties to choose from, noise ratio, provinces with a list: {2022: (52, 0.52, 16), 2023: (64, 0.34, 16), 2024: (70, 0.27, 16), 2025: (62, 0.44, 0), 2026: (76, 0.74, 16)} | better than the list of the province: 128 of 128 | with the data of the list's authors: 96 of 96
+== triticale: national yield of the next harvest, dt/ha, mean of two input levels; 3 varieties
+                                          2021    2022    2023    2024    2025    2026    all   years with lists
+all tested                                84.1    91.9    96.3    88.4    97.4    86.2    90.7    89.4
+official lists                            84.5    92.2    96.0    87.7       -    86.1       -    89.3
+three harvests, a year earlier               -    95.3    98.6    92.7    99.4    86.9       -       -
+last harvest only                         89.4    96.2   102.2    91.3   104.0    89.5    95.4    93.7
+mean of three harvests                    90.2    95.3   102.2    92.1   103.1    89.5    95.4    93.9
+three harvests, tested in all three       90.2    95.4   102.2    92.1   103.1    89.5    95.4    93.9
+shrunken mean                             90.2    95.4   102.2    92.1   103.1    89.5    95.4    93.9
+best in hindsight                         91.7    96.2   103.0    94.9   104.0    90.9    96.8    95.3
+   varieties to choose from, noise ratio, provinces with a list: {2021: (22, 2.47, 16), 2022: (19, 0.45, 16), 2023: (23, 0.33, 16), 2024: (26, 0.46, 16), 2025: (26, 0.45, 0), 2026: (25, 0.25, 16)} | better than the list of the province: 160 of 160 | with the data of the list's authors: 122 of 128
+== rye: national yield of the next harvest, dt/ha, mean of two input levels; 3 varieties
+                                          2021    2022    2023    2024    2025    2026    all   years with lists
+all tested                                81.2    93.4    90.1    80.1    95.5    88.4    88.1    86.6
+official lists                            80.9    93.2    89.3    79.0       -    88.8       -    86.2
+three harvests, a year earlier               -   103.0   100.1    86.5   103.5    93.4       -       -
+last harvest only                         91.9   103.9   100.0    86.8   103.2    93.3    96.5    95.2
+mean of three harvests                    91.9   104.1    99.2    86.8   103.5    92.7    96.4    95.0
+three harvests, tested in all three       91.9   104.1    99.2    86.8   103.5    92.7    96.4    95.0
+shrunken mean                             91.9   104.1    99.2    86.8   103.5    92.7    96.4    95.0
+best in hindsight                         92.7   104.3   100.5    88.4   106.1    95.7    98.0    96.4
+   varieties to choose from, noise ratio, provinces with a list: {2021: (27, 0.06, 16), 2022: (27, 0.06, 16), 2023: (32, 0.06, 16), 2024: (31, 0.04, 16), 2025: (29, 0.1, 0), 2026: (30, 0.13, 16)} | better than the list of the province: 160 of 160 | with the data of the list's authors: 128 of 128

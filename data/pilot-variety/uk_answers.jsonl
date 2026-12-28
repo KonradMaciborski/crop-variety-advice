@@ -1,0 +1,336 @@
+{"model": "gptoss", "cond": "alone", "q": 5, "text": "Ovation  \n\nOrion  \n\nPavon\n\n", "usd": 7.785e-05, "sec": 1.4}
+{"model": "gptoss", "cond": "alone", "q": 8, "text": "Renesansa  \nKWS ZiQQ  \nRGT Reforma", "usd": 9.434999999999999e-05, "sec": 1.7}
+{"model": "llama", "cond": "alone", "q": 0, "text": "Skyfall\nZyatt\nGraham", "usd": 4.15e-05, "sec": 1.8}
+{"model": "gptoss", "cond": "alone", "q": 6, "text": "Mercia  \nChandler  \nBrigade", "usd": 9.825e-05, "sec": 1.8}
+{"model": "llama", "cond": "alone", "q": 7, "text": "Graham\nSkyfall\nRagusa", "usd": 4.6399999999999996e-05, "sec": 1.9}
+{"model": "llama", "cond": "alone", "q": 6, "text": "Graham\nSkyfall\nKielder", "usd": 4.009999999999999e-05, "sec": 1.9}
+{"model": "llama", "cond": "alone", "q": 11, "text": "KWS Extase\nGraham\nSkyfall", "usd": 4.2499999999999996e-05, "sec": 2.0}
+{"model": "llama", "cond": "alone", "q": 3, "text": "KWS Extase\nSkyfall\nGraham", "usd": 4.005e-05, "sec": 2.0}
+{"model": "llama", "cond": "alone", "q": 8, "text": "Graham\nSkyfall\nRGT Saki", "usd": 4.284999999999999e-05, "sec": 2.0}
+{"model": "llama", "cond": "alone", "q": 2, "text": "Gleam\nKWS Extase\nSkyfall", "usd": 4.28e-05, "sec": 2.0}
+{"model": "llama", "cond": "alone", "q": 5, "text": "KWS Extase\nSkyfall\nGleam", "usd": 4.56e-05, "sec": 2.0}
+{"model": "llama", "cond": "alone", "q": 10, "text": "KWS Extase\nSkyfall\nGleam", "usd": 4.5950000000000006e-05, "sec": 2.0}
+{"model": "llama", "cond": "alone", "q": 4, "text": "Graham\nKWS Extase\nKWS Zyatt", "usd": 4.3799999999999994e-05, "sec": 2.1}
+{"model": "llama", "cond": "alone", "q": 9, "text": "Graham\nKWS Extase\nLG Skysail", "usd": 4.765e-05, "sec": 2.1}
+{"model": "llama", "cond": "alone", "q": 1, "text": "KWS Extase\nRGT Saki\nGleam", "usd": 4.3049999999999996e-05, "sec": 2.2}
+{"model": "gpt-low", "cond": "alone", "q": 8, "text": "KWS Extase\n\nLG Skyscraper\n\nKWS Dawsum", "usd": 0.000682, "sec": 2.6}
+{"model": "gptoss", "cond": "alone", "q": 3, "text": "Alderman  \nMercia  \nKWS Erymus", "usd": 0.00013814999999999997, "sec": 2.6}
+{"model": "gptoss", "cond": "alone", "q": 0, "text": "Speedwell  \nRialto  \nLee", "usd": 0.00014084999999999998, "sec": 2.6}
+{"model": "llama", "cond": "alone", "q": 14, "text": "Skyfall\nZyatt\nGraham", "usd": 4.6049999999999994e-05, "sec": 0.8}
+{"model": "llama", "cond": "alone", "q": 12, "text": "KWS Kerrin\nRGT Saki\nGraham", "usd": 4.485e-05, "sec": 1.0}
+{"model": "llama", "cond": "alone", "q": 17, "text": "Graham\nSkyfall\nRGT Saki", "usd": 4.215e-05, "sec": 0.8}
+{"model": "llama", "cond": "alone", "q": 18, "text": "Graham\nSkyfall\nKWS Extase", "usd": 4.284999999999999e-05, "sec": 0.9}
+{"model": "llama", "cond": "alone", "q": 16, "text": "KWS Extase\nGleam\nSkyfall", "usd": 4.3849999999999995e-05, "sec": 0.9}
+{"model": "llama", "cond": "alone", "q": 13, "text": "Graham\nKWS Kerrin\nRGT Saki", "usd": 4.905e-05, "sec": 1.0}
+{"model": "llama", "cond": "alone", "q": 15, "text": "Graham\nKWS Barn Owl\nKWS Extase", "usd": 4.975e-05, "sec": 1.0}
+{"model": "llama", "cond": "alone", "q": 22, "text": "KWS Extase\nGleam\nSkyfall", "usd": 4.6299999999999994e-05, "sec": 0.9}
+{"model": "llama", "cond": "alone", "q": 19, "text": "KWS Kerrin\nGraham\nKWS Extase", "usd": 4.66e-05, "sec": 1.0}
+{"model": "llama", "cond": "alone", "q": 20, "text": "KWS Kerrin\nGleam\nKWS Extase", "usd": 4.865e-05, "sec": 1.0}
+{"model": "llama", "cond": "alone", "q": 21, "text": "KWS Extase\nGraham\nKWS Siskin", "usd": 4.585e-05, "sec": 1.0}
+{"model": "llama", "cond": "alone", "q": 23, "text": "KWS Extase\nGraham\nKWS Siskin", "usd": 4.76e-05, "sec": 1.0}
+{"model": "gpt-low", "cond": "alone", "q": 0, "text": "Crusoe\n\nRGT Skyfall\n\nSY Cheer", "usd": 0.001085, "sec": 3.4}
+{"model": "gpt-low", "cond": "alone", "q": 3, "text": "KWS Dawsum\n\nKWS Extase\n\nLG Redwald", "usd": 0.000874, "sec": 3.4}
+{"model": "gptoss", "cond": "alone", "q": 1, "text": "KWS Zafir  \nRenesansa  \nEpiphany", "usd": 0.0001836, "sec": 3.4}
+{"model": "gptoss", "cond": "alone", "q": 7, "text": "KWS Kielder  \nCaden  \nStag", "usd": 0.0001896, "sec": 3.5}
+{"model": "gpt-low", "cond": "alone", "q": 7, "text": "KWS Extase\n\nChampion\n\nKWS Palladium", "usd": 0.001103, "sec": 3.7}
+{"model": "gpt-low", "cond": "alone", "q": 6, "text": "KWS Dawsum\n\nChampion\n\nGraham", "usd": 0.000976, "sec": 3.7}
+{"model": "gpt-low", "cond": "alone", "q": 1, "text": "KWS Dawsum\n\nKWS Extase\n\nChampion", "usd": 0.001072, "sec": 3.8}
+{"model": "gpt-low", "cond": "alone", "q": 4, "text": "LG Illuminate\n\nLG Spotlight\n\nLG Skyscraper", "usd": 0.001261, "sec": 4.0}
+{"model": "gptoss", "cond": "alone", "q": 16, "text": "Scepter  \nCapelle  \nAlix", "usd": 8.55e-05, "sec": 1.4}
+{"model": "gptoss", "cond": "alone", "q": 2, "text": "KWS Siskin  \nKWS Covington  \nKWS Henge", "usd": 0.00021525, "sec": 4.0}
+{"model": "gptoss", "cond": "alone", "q": 12, "text": "KWS Quali  \nRGT Quench  \nApex", "usd": 0.00015464999999999996, "sec": 2.8}
+{"model": "gpt-low", "cond": "alone", "q": 2, "text": "Champion\n\nKWS Extase\n\nKWS Palladium", "usd": 0.000935, "sec": 4.3}
+{"model": "llama", "cond": "parse", "q": 6, "text": "{\"codes\": [\"second\"]}", "usd": 7.944999999999999e-05, "sec": 1.4}
+{"model": "llama", "cond": "parse", "q": 5, "text": "{\"codes\": [\"bread\", \"brown_rust\"]}", "usd": 8.69e-05, "sec": 1.4}
+{"model": "llama", "cond": "parse", "q": 4, "text": "{\"codes\": [\"soft\", \"late_sown\"]}", "usd": 8.444999999999999e-05, "sec": 1.4}
+{"model": "llama", "cond": "parse", "q": 8, "text": "{\"codes\": [\"late_sown\", \"soft\"]}", "usd": 8.48e-05, "sec": 1.3}
+{"model": "llama", "cond": "parse", "q": 7, "text": "{\"codes\": [\"lodging\", \"septoria\", \"wet\"]}", "usd": 9.224999999999998e-05, "sec": 1.3}
+{"model": "llama", "cond": "parse", "q": 1, "text": "{\"codes\": [\"yellow_rust\"]}", "usd": 8.109999999999999e-05, "sec": 1.5}
+{"model": "llama", "cond": "parse", "q": 2, "text": "{\"codes\": [\"septoria\"]}", "usd": 8.214999999999999e-05, "sec": 1.5}
+{"model": "llama", "cond": "parse", "q": 0, "text": "{\"codes\": [\"bread\"]}", "usd": 8.085e-05, "sec": 1.6}
+{"model": "llama", "cond": "parse", "q": 3, "text": "{\"codes\": [\"light_soil\"]}", "usd": 8.004999999999998e-05, "sec": 1.4}
+{"model": "llama", "cond": "parse", "q": 9, "text": "{\"codes\": [\"soft\", \"lodging\"]}", "usd": 8.765e-05, "sec": 1.3}
+{"model": "llama", "cond": "parse", "q": 10, "text": "{\"codes\": [\"bread\", \"yellow_rust\"]}", "usd": 8.724999999999998e-05, "sec": 1.2}
+{"model": "llama", "cond": "parse", "q": 11, "text": "{\"codes\": [\"early\"]}", "usd": 8.12e-05, "sec": 1.1}
+{"model": "gptoss", "cond": "alone", "q": 14, "text": "Mercia\nSolstice\nScepter", "usd": 0.0001446, "sec": 2.5}
+{"model": "gpt-low", "cond": "alone", "q": 11, "text": "KWS Extase\n\nSY Insitor\n\nKWS Zyatt", "usd": 0.001161, "sec": 4.4}
+{"model": "gpt-low", "cond": "alone", "q": 10, "text": "KWS Extase\n\nMayflower\n\nSY Cheer", "usd": 0.001489, "sec": 4.8}
+{"model": "gptoss", "cond": "alone", "q": 11, "text": "Caden  \nKWS Burt  \nKWS Sirius", "usd": 0.0002538, "sec": 4.8}
+{"model": "llama", "cond": "parse", "q": 18, "text": "{\"codes\": [\"fusarium\"]}", "usd": 8.285e-05, "sec": 0.7}
+{"model": "llama", "cond": "parse", "q": 17, "text": "{\"codes\": [\"lodging\"]}", "usd": 8.15e-05, "sec": 0.8}
+{"model": "gptoss", "cond": "alone", "q": 4, "text": "Julius  \nKWS Zaffre  \nKWS Polaris", "usd": 0.000267, "sec": 5.1}
+{"model": "llama", "cond": "parse", "q": 20, "text": "{\"codes\": [\"bread\", \"early\"]}", "usd": 8.735e-05, "sec": 0.9}
+{"model": "llama", "cond": "parse", "q": 14, "text": "{\"codes\": [\"bread\", \"lodging\"]}", "usd": 8.8e-05, "sec": 1.0}
+{"model": "llama", "cond": "parse", "q": 21, "text": "{\"codes\": [\"early\", \"sprouting\"]}", "usd": 8.52e-05, "sec": 0.9}
+{"model": "llama", "cond": "parse", "q": 22, "text": "{\"codes\": [\"second\", \"lodging\"]}", "usd": 8.695e-05, "sec": 0.9}
+{"model": "llama", "cond": "parse", "q": 23, "text": "{\"codes\": [\"early\", \"yellow_rust\"]}", "usd": 8.759999999999999e-05, "sec": 1.0}
+{"model": "llama", "cond": "parse", "q": 16, "text": "{\"codes\": [\"second\", \"brown_rust\"]}", "usd": 8.515e-05, "sec": 1.0}
+{"model": "llama", "cond": "parse", "q": 12, "text": "{\"codes\": [\"light_soil\", \"yellow_rust\"]}", "usd": 8.679999999999998e-05, "sec": 1.1}
+{"model": "llama", "cond": "parse", "q": 13, "text": "{\"codes\": [\"septoria\", \"sprouting\", \"early\"]}", "usd": 9.23e-05, "sec": 1.1}
+{"model": "llama", "cond": "parse", "q": 19, "text": "{\"codes\": [\"late_sown\", \"yellow_rust\"]}", "usd": 8.854999999999998e-05, "sec": 1.1}
+{"model": "llama", "cond": "parse", "q": 15, "text": "{\"codes\": [\"soft\", \"sprouting\", \"early\"]}", "usd": 9.169999999999999e-05, "sec": 1.1}
+{"model": "gpt-low", "cond": "alone", "q": 9, "text": "LG Astronomer\n\nLG Illuminate\n\nRGT Bairstow", "usd": 0.001742, "sec": 6.0}
+{"model": "gpt-low", "cond": "alone", "q": 12, "text": "KWS Dawsum\n\nChampion\n\nLG Beowulf", "usd": 0.001164, "sec": 3.6}
+{"model": "gpt-low", "cond": "alone", "q": 17, "text": "KWS Dawsum\n\nKWS Extase\n\nChampion", "usd": 0.00069, "sec": 2.4}
+{"model": "gptoss", "cond": "alone", "q": 23, "text": "Caden  \nKWS Kryti  \nSiskin", "usd": 0.0001086, "sec": 1.6}
+{"model": "gptoss", "cond": "alone", "q": 10, "text": "Brittany  \nKWS Darshana  \nKWS Larnaca", "usd": 0.0002844, "sec": 6.4}
+{"model": "gptoss", "cond": "alone", "q": 17, "text": "KWS Tytan  \nApex  \nSturdy", "usd": 0.00011024999999999998, "sec": 3.0}
+{"model": "gptoss", "cond": "alone", "q": 13, "text": "KWS Kielder  \nFrost  \nCapitol", "usd": 0.0002145, "sec": 4.7}
+{"model": "gptoss", "cond": "alone", "q": 18, "text": "Rialto  \nCaden  \nMaire", "usd": 0.00012015, "sec": 2.9}
+{"model": "gptoss", "cond": "alone", "q": 22, "text": "Victo  \nFennell  \nFortrix", "usd": 0.00013319999999999999, "sec": 2.1}
+{"model": "gptoss", "cond": "parse", "q": 0, "text": "{\"codes\": [\"bread\"]}", "usd": 0.00012585, "sec": 1.5}
+{"model": "gptoss", "cond": "alone", "q": 9, "text": "KWS Aster  \nAgra 1125  \nCeltic", "usd": 0.00036704999999999995, "sec": 6.6}
+{"model": "mistral", "cond": "alone", "q": 0, "text": "• Skyfall\n• Zyatt\n• LG Skyscraper", "usd": 2.1550000000000002e-05, "sec": 1.7}
+{"model": "gpt-low", "cond": "parse", "q": 0, "text": "{\"codes\":[\"bread\"]}", "usd": 0.000241, "sec": 0.8}
+{"model": "mistral", "cond": "alone", "q": 1, "text": "Skyfall\nExtase\nZyatt", "usd": 1.795e-05, "sec": 2.0}
+{"model": "gptoss", "cond": "alone", "q": 15, "text": "Earl  \nMace  \nHereward", "usd": 0.00027539999999999997, "sec": 4.7}
+{"model": "gpt-low", "cond": "alone", "q": 5, "text": "RGT Goldfinch\n\nMayflower\n\nKWS Extase", "usd": 0.002193, "sec": 7.6}
+{"model": "gpt-low", "cond": "alone", "q": 13, "text": "KWS Extase\n\nKWS Dawsum\n\nLG Beowulf", "usd": 0.0013, "sec": 4.2}
+{"model": "mistral", "cond": "alone", "q": 2, "text": "Here are three recommended winter wheat varieties for your situation in Devon:\n\nSkyfall\nLG Spotlight\nKWS Zyatt", "usd": 2.705e-05, "sec": 2.4}
+{"model": "gpt-low", "cond": "alone", "q": 16, "text": "Graham\n\nKWS Dawsum\n\nChampion", "usd": 0.001298, "sec": 3.9}
+{"model": "gpt-low", "cond": "parse", "q": 1, "text": "{\"codes\":[\"yellow_rust\"]}", "usd": 0.000248, "sec": 0.8}
+{"model": "gpt-low", "cond": "alone", "q": 18, "text": "KWS Extase\n\nKWS Palladium\n\nRGT Stokes", "usd": 0.001112, "sec": 3.8}
+{"model": "gpt-low", "cond": "alone", "q": 14, "text": "KWS Extase\n\nSY Cheer\n\nRGT Illustrious", "usd": 0.001578, "sec": 4.4}
+{"model": "gpt-low", "cond": "alone", "q": 19, "text": "KWS Extase\n\nLG Beowulf\n\nKWS Dawsum", "usd": 0.001079, "sec": 3.6}
+{"model": "gpt-low", "cond": "alone", "q": 20, "text": "Skyfall\n\nKWS Zyatt\n\nCrusoe", "usd": 0.001138, "sec": 3.6}
+{"model": "mistral", "cond": "alone", "q": 5, "text": "Skyfall\nExtase\nZyatt", "usd": 1.945e-05, "sec": 2.8}
+{"model": "mistral", "cond": "alone", "q": 4, "text": "- KWS Jackal\n- LG Spotlight\n- RGT Wolverine", "usd": 2.2700000000000003e-05, "sec": 2.8}
+{"model": "gptoss", "cond": "alone", "q": 21, "text": "KWS Fentry  \nKWS Synthon  \nKWS Zdrav", "usd": 0.00023490000000000002, "sec": 4.0}
+{"model": "gptoss", "cond": "parse", "q": 1, "text": "{\"codes\": [\"yellow_rust\"]}", "usd": 0.000117, "sec": 1.7}
+{"model": "gpt-low", "cond": "parse", "q": 2, "text": "{\"codes\":[\"septoria\"]}", "usd": 0.000246, "sec": 0.8}
+{"model": "mistral", "cond": "alone", "q": 3, "text": "Hereford\nSkystar\nChampion", "usd": 1.6800000000000002e-05, "sec": 3.2}
+{"model": "mistral", "cond": "alone", "q": 7, "text": "Hereford Diamond\nSkyfall\nZyatt", "usd": 2.09e-05, "sec": 3.1}
+{"model": "mistral", "cond": "alone", "q": 6, "text": "Hereford\nKWS Feeris\nSkyfall", "usd": 1.8200000000000002e-05, "sec": 3.1}
+{"model": "gpt-low", "cond": "parse", "q": 4, "text": "{\"codes\": [\"soft\"]}", "usd": 0.000247, "sec": 0.8}
+{"model": "gptoss", "cond": "parse", "q": 6, "text": "{\"codes\": [\"second\"]}", "usd": 0.00012944999999999998, "sec": 2.0}
+{"model": "gpt-low", "cond": "parse", "q": 5, "text": "{\"codes\":[\"bread\",\"brown_rust\"]}", "usd": 0.000269, "sec": 0.8}
+{"model": "gpt-low", "cond": "parse", "q": 3, "text": "{\"codes\":[\"light_soil\"]}", "usd": 0.000245, "sec": 1.0}
+{"model": "gpt-low", "cond": "parse", "q": 6, "text": "{\"codes\": [\"second\"]}", "usd": 0.000297, "sec": 0.8}
+{"model": "mistral", "cond": "alone", "q": 10, "text": "Hereford\nGraham\nSkyfall", "usd": 1.92e-05, "sec": 3.2}
+{"model": "mistral", "cond": "alone", "q": 8, "text": "Skyfall\nZulu\nLG Typhoon", "usd": 1.84e-05, "sec": 3.2}
+{"model": "gpt-low", "cond": "parse", "q": 7, "text": "{\"codes\":[\"septoria\",\"lodging\"]}", "usd": 0.000274, "sec": 0.9}
+{"model": "gpt-low", "cond": "parse", "q": 9, "text": "{\"codes\":[\"soft\",\"lodging\"]}", "usd": 0.000268, "sec": 0.7}
+{"model": "gpt-low", "cond": "parse", "q": 8, "text": "{\"codes\": [\"late_sown\"]}", "usd": 0.000358, "sec": 0.9}
+{"model": "gpt-low", "cond": "alone", "q": 21, "text": "KWS Extase\n\nKWS Dawsum\n\nKWS Siskin", "usd": 0.001333, "sec": 4.0}
+{"model": "mistral", "cond": "alone", "q": 9, "text": "KWS Jackal\nLG Skyscraper\nRGT Gravity", "usd": 2.3100000000000002e-05, "sec": 3.6}
+{"model": "gpt-low", "cond": "alone", "q": 15, "text": "LG Spotlight\n\nLG Astronomer\n\nRGT Bairstow", "usd": 0.001577, "sec": 5.6}
+{"model": "gpt-low", "cond": "parse", "q": 10, "text": "{\"codes\":[\"bread\",\"yellow_rust\"]}", "usd": 0.00027, "sec": 1.0}
+{"model": "mistral", "cond": "alone", "q": 11, "text": "KWS Extase\nLG Spotlight\nRGT Wolverine", "usd": 2.0600000000000003e-05, "sec": 3.8}
+{"model": "gpt-low", "cond": "parse", "q": 14, "text": "{\"codes\":[\"bread\",\"lodging\"]}", "usd": 0.000269, "sec": 0.7}
+{"model": "gpt-low", "cond": "parse", "q": 16, "text": "{\"codes\": [\"second\", \"brown_rust\"]}", "usd": 0.000274, "sec": 0.7}
+{"model": "gpt-low", "cond": "parse", "q": 11, "text": "{\"codes\":[\"early\"]}", "usd": 0.000242, "sec": 0.9}
+{"model": "gpt-low", "cond": "parse", "q": 12, "text": "{\"codes\":[\"light_soil\",\"yellow_rust\"]}", "usd": 0.000275, "sec": 0.8}
+{"model": "gpt-low", "cond": "parse", "q": 17, "text": "{\"codes\":[\"lodging\"]}", "usd": 0.000246, "sec": 0.8}
+{"model": "gpt-low", "cond": "parse", "q": 15, "text": "{\"codes\":[\"soft\",\"sprouting\",\"early\"]}", "usd": 0.000398, "sec": 1.0}
+{"model": "gptoss", "cond": "alone", "q": 20, "text": "Pursuit  \nOvation  \nJagger", "usd": 0.0002796, "sec": 5.6}
+{"model": "gptoss", "cond": "parse", "q": 5, "text": "{\"codes\": [\"bread\", \"brown_rust\"]}", "usd": 0.00017685, "sec": 3.2}
+{"model": "gptoss", "cond": "parse", "q": 3, "text": "{\"codes\": [\"light_soil\"]}", "usd": 0.00013875, "sec": 3.2}
+{"model": "gptoss", "cond": "alone", "q": 19, "text": "Cadenza  \nMace  \nMercia", "usd": 0.00029519999999999997, "sec": 5.6}
+{"model": "gptoss", "cond": "parse", "q": 10, "text": "{\"codes\": [\"bread\", \"yellow_rust\"]}", "usd": 0.0001044, "sec": 1.5}
+{"model": "gptoss", "cond": "parse", "q": 8, "text": "{\"codes\": [\"late_sown\"]}", "usd": 0.00013155, "sec": 3.0}
+{"model": "gpt-low", "cond": "parse", "q": 18, "text": "{\"codes\":[\"fusarium\"]}", "usd": 0.000328, "sec": 0.9}
+{"model": "mistral", "cond": "alone", "q": 12, "text": "• Skyscraper\n• Graham\n• SY Insitor", "usd": 2.1200000000000004e-05, "sec": 3.0}
+{"model": "gpt-low", "cond": "alone", "q": 22, "text": "KWS Dawsum\n\nChampion\n\nSY Insitor", "usd": 0.001129, "sec": 3.8}
+{"model": "gptoss", "cond": "parse", "q": 2, "text": "{\"codes\": [\"septoria\"]}", "usd": 0.00020145, "sec": 3.3}
+{"model": "gptoss", "cond": "parse", "q": 7, "text": "{\"codes\": [\"septoria\", \"lodging\"]}", "usd": 0.0002058, "sec": 3.3}
+{"model": "gpt-low", "cond": "parse", "q": 20, "text": "{\"codes\":[\"bread\",\"early\"]}", "usd": 0.000264, "sec": 0.7}
+{"model": "gpt-low", "cond": "parse", "q": 22, "text": "{\"codes\":[\"second\",\"lodging\"]}", "usd": 0.000265, "sec": 0.7}
+{"model": "gptoss", "cond": "parse", "q": 9, "text": "{\"codes\": [\"soft\", \"lodging\"]}", "usd": 0.00018045, "sec": 2.7}
+{"model": "gpt-low", "cond": "parse", "q": 23, "text": "{\"codes\":[\"early\",\"yellow_rust\"]}", "usd": 0.00027, "sec": 0.7}
+{"model": "gptoss", "cond": "parse", "q": 11, "text": "{\"codes\": [\"early\"]}", "usd": 0.00013979999999999998, "sec": 1.9}
+{"model": "gpt-low", "cond": "parse", "q": 13, "text": "{\"codes\":[\"septoria\",\"sprouting\",\"early\"]}", "usd": 0.000681, "sec": 1.7}
+{"model": "mistral", "cond": "alone", "q": 14, "text": "Skyfall\nZyatt\nExtase", "usd": 2.02e-05, "sec": 2.7}
+{"model": "mistral", "cond": "alone", "q": 13, "text": "Skyfall\nGraham\nKWS Extase", "usd": 2.12e-05, "sec": 3.2}
+{"model": "gpt-low", "cond": "parse", "q": 19, "text": "{\"codes\":[\"yellow_rust\",\"late_sown\"]}", "usd": 0.00038, "sec": 1.1}
+{"model": "gptoss", "cond": "parse", "q": 12, "text": "{\"codes\": [\"light_soil\", \"yellow_rust\"]}", "usd": 0.00014084999999999998, "sec": 2.0}
+{"model": "gptoss", "cond": "parse", "q": 4, "text": "{\"codes\": [\"soft\"]}", "usd": 0.00023940000000000002, "sec": 4.0}
+{"model": "mistral", "cond": "alone", "q": 18, "text": "Hereford\nChampion\nSkyfall", "usd": 1.745e-05, "sec": 2.4}
+{"model": "mistral", "cond": "alone", "q": 17, "text": "Hereford\nSkyscraper\nChampion", "usd": 1.825e-05, "sec": 2.4}
+{"model": "mistral", "cond": "alone", "q": 19, "text": "Skyfall\nExtase\nLG Illuminate", "usd": 1.92e-05, "sec": 2.4}
+{"model": "mistral", "cond": "alone", "q": 21, "text": "Skyway\nKWS Extase\nLG Beowulf", "usd": 2.05e-05, "sec": 2.3}
+{"model": "gptoss", "cond": "parse", "q": 17, "text": "{\"codes\": [\"lodging\"]}", "usd": 0.00012405, "sec": 1.5}
+{"model": "mistral", "cond": "alone", "q": 16, "text": "Hereford\nExtase\nSkyfall", "usd": 1.8149999999999997e-05, "sec": 3.2}
+{"model": "gptoss", "cond": "parse", "q": 15, "text": "{\"codes\": [\"soft\", \"sprouting\"]}", "usd": 0.0001506, "sec": 1.8}
+{"model": "gpt-low", "cond": "parse", "q": 21, "text": "{\"codes\":[\"sprouting\",\"early\"]}", "usd": 0.000654, "sec": 2.2}
+{"model": "gpt-low", "cond": "alone", "q": 23, "text": "KWS Extase\n\nRGT Bairstow\n\nKWS Palladium", "usd": 0.001489, "sec": 5.4}
+{"model": "mistral", "cond": "alone", "q": 23, "text": "Hereford\nSkyfall\nLG Astronomer", "usd": 1.99e-05, "sec": 2.4}
+{"model": "mistral", "cond": "parse", "q": 0, "text": "{\"codes\": [\"bread\", \"septoria\"]}", "usd": 3.75e-05, "sec": 2.1}
+{"model": "gptoss", "cond": "parse", "q": 22, "text": "{\"codes\": [\"second\", \"lodging\"]}", "usd": 0.00014759999999999998, "sec": 1.8}
+{"model": "gptoss", "cond": "parse", "q": 20, "text": "{\"codes\": [\"bread\", \"early\"]}", "usd": 0.00017939999999999997, "sec": 2.2}
+{"model": "mistral", "cond": "alone", "q": 22, "text": "SY Insitor\nExtase\nSkyfall", "usd": 1.9600000000000002e-05, "sec": 3.2}
+{"model": "gptoss", "cond": "parse", "q": 19, "text": "{\"codes\": [\"late_sown\", \"yellow_rust\"]}", "usd": 0.00014519999999999998, "sec": 2.6}
+{"model": "gptoss", "cond": "parse", "q": 21, "text": "{\"codes\": [\"early\", \"sprouting\"]}", "usd": 0.0002169, "sec": 2.5}
+{"model": "mistral", "cond": "parse", "q": 1, "text": "{\"codes\": [\"yellow_rust\"]}", "usd": 3.6099999999999997e-05, "sec": 2.4}
+{"model": "mistral", "cond": "parse", "q": 3, "text": "```json\n{\n  \"codes\": [\"light_soil\"]\n}\n```", "usd": 3.935e-05, "sec": 1.9}
+{"model": "mistral", "cond": "alone", "q": 15, "text": "Champion\nSkyfall\nZulu", "usd": 2.015e-05, "sec": 4.7}
+{"model": "gptoss", "cond": "parse", "q": 23, "text": "{\"codes\": [\"early\", \"yellow_rust\"]}", "usd": 0.0001578, "sec": 2.3}
+{"model": "gptoss", "cond": "parse", "q": 16, "text": "{\"codes\": [\"second\", \"brown_rust\"]}", "usd": 0.0001125, "sec": 3.8}
+{"model": "mistral", "cond": "alone", "q": 20, "text": "Hereford\nSkyfall\nSavannah", "usd": 2.02e-05, "sec": 5.1}
+{"model": "mistral", "cond": "parse", "q": 9, "text": "```json\n{\n  \"codes\": [\"soft\", \"lodging\"]\n}\n```", "usd": 4.29e-05, "sec": 2.2}
+{"model": "mistral", "cond": "parse", "q": 5, "text": "{\"codes\": [\"bread\", \"brown_rust\"]}", "usd": 3.9800000000000005e-05, "sec": 3.2}
+{"model": "mistral", "cond": "parse", "q": 8, "text": "```json\n{\"codes\": [\"late_sown\"]}\n```", "usd": 3.875e-05, "sec": 2.4}
+{"model": "gptoss", "cond": "parse", "q": 13, "text": "{\"codes\": [\"septoria\", \"sprouting\", \"early\"]}", "usd": 0.0002115, "sec": 4.5}
+{"model": "mistral", "cond": "parse", "q": 6, "text": "{\"codes\": [\"second\"]}", "usd": 3.4699999999999996e-05, "sec": 3.6}
+{"model": "gemini", "cond": "alone", "q": 0, "text": "SY Cheer\nCrusoe\nSkyfall", "usd": 0.0025125, "sec": 5.7}
+{"model": "mistral", "cond": "parse", "q": 11, "text": "{\"codes\": [\"early\"]}", "usd": 3.5449999999999994e-05, "sec": 2.6}
+{"model": "gemma", "cond": "alone", "q": 0, "text": "KWS Luna\nKWS Apollon\nSkyfall", "usd": 0.00022075, "sec": 5.0}
+{"model": "mistral", "cond": "parse", "q": 10, "text": "```json\n{\"codes\": [\"bread\", \"yellow_rust\"]}\n```", "usd": 4.175e-05, "sec": 3.5}
+{"model": "mistral", "cond": "parse", "q": 12, "text": "{\"codes\": [\"light_soil\", \"yellow_rust\"]}", "usd": 4.045e-05, "sec": 3.0}
+{"model": "mistral", "cond": "parse", "q": 2, "text": "{\"codes\": [\"septoria\"]}", "usd": 3.5850000000000004e-05, "sec": 6.0}
+{"model": "gemini", "cond": "alone", "q": 3, "text": "KWS Dawsum\nChampion\nSY Insitor", "usd": 0.0023775, "sec": 6.8}
+{"model": "gemini", "cond": "alone", "q": 6, "text": "KWS Dawsum\nChampion\nSY Insitor", "usd": 0.002919, "sec": 6.5}
+{"model": "gemini", "cond": "alone", "q": 1, "text": "KWS Dawsum\nMayflower\nBamford", "usd": 0.00294525, "sec": 7.1}
+{"model": "mistral", "cond": "parse", "q": 17, "text": "```json\n{\n  \"codes\": [\"lodging\"]\n}\n```", "usd": 3.9149999999999996e-05, "sec": 2.7}
+{"model": "mistral", "cond": "parse", "q": 15, "text": "{\"codes\": [\"soft\", \"sprouting\", \"late_sown\"]}", "usd": 4.3799999999999994e-05, "sec": 2.7}
+{"model": "mistral", "cond": "parse", "q": 13, "text": "```json\n{\"codes\": [\"septoria\", \"sprouting\", \"late_sown\"]}\n```", "usd": 4.595e-05, "sec": 3.9}
+{"model": "mistral", "cond": "parse", "q": 14, "text": "```json\n{\"codes\": [\"bread\", \"lodging\", \"septoria\"]}\n```", "usd": 4.385e-05, "sec": 3.0}
+{"model": "mistral", "cond": "parse", "q": 7, "text": "{\"codes\": [\"septoria\", \"lodging\"]}", "usd": 4.015e-05, "sec": 5.7}
+{"model": "mistral", "cond": "parse", "q": 4, "text": "{\"codes\": [\"soft\"]}", "usd": 3.59e-05, "sec": 6.1}
+{"model": "gemini", "cond": "alone", "q": 2, "text": "Mayflower\nChampion\nLG Typhoon", "usd": 0.0035145, "sec": 7.4}
+{"model": "bielik", "cond": "alone", "q": 2, "text": "\nLG Aurelian\n\nLG Fidelio\n\nLG Zetor", "usd": 2.44e-05, "sec": 0.3}
+{"model": "bielik", "cond": "alone", "q": 0, "text": "\nLG 136\n\nLG 137\n\nLG 138", "usd": 2.52e-05, "sec": 0.3}
+{"model": "bielik", "cond": "alone", "q": 1, "text": "\nLG 34.4\n\nLG 33.3\n\nLG 31.4", "usd": 2.53e-05, "sec": 0.4}
+{"model": "bielik", "cond": "alone", "q": 4, "text": "\nLG 161\n\nLG 162\n\nLG 163", "usd": 2.5600000000000002e-05, "sec": 0.3}
+{"model": "bielik", "cond": "alone", "q": 3, "text": "\nLG 137\n\nKWS Irina\n\nKWS Othello", "usd": 2.32e-05, "sec": 0.3}
+{"model": "bielik", "cond": "alone", "q": 5, "text": "\nLG 132\n\nLG 133\n\nLG 134", "usd": 2.64e-05, "sec": 0.3}
+{"model": "gemma", "cond": "alone", "q": 1, "text": "KWS Apollonia\nKWS Dewland\nRAGT Sirius", "usd": 0.000222, "sec": 6.3}
+{"model": "bielik", "cond": "alone", "q": 6, "text": "\nLG 38.2\n\nLG 38.4\n\nLG 38.5", "usd": 2.51e-05, "sec": 0.3}
+{"model": "bielik", "cond": "alone", "q": 7, "text": "\nLG Fusion\n\nLG Triton\n\nLG Pioneer", "usd": 2.64e-05, "sec": 0.3}
+{"model": "gptoss", "cond": "parse", "q": 18, "text": "{\"codes\": [\"fusarium\"]}", "usd": 0.00012075, "sec": 7.9}
+{"model": "bielik", "cond": "alone", "q": 8, "text": "\nLG 34.40\n\nKWS Emil\n\nKWS Intrapac", "usd": 2.5600000000000002e-05, "sec": 0.4}
+{"model": "mistral", "cond": "parse", "q": 18, "text": "{\"codes\": [\"fusarium\", \"second\"]}", "usd": 3.78e-05, "sec": 3.1}
+{"model": "bielik", "cond": "alone", "q": 12, "text": "\nLG 35.2\n\nKWS Emilio\n\nKWS Oskar", "usd": 2.5600000000000002e-05, "sec": 0.3}
+{"model": "bielik", "cond": "alone", "q": 10, "text": "\nLG 2025\n\nLG 2026\n\nLG 2027", "usd": 2.7899999999999997e-05, "sec": 0.4}
+{"model": "bielik", "cond": "alone", "q": 11, "text": "\nLG 39.11\n\nLG 39.12\n\nLG 39.13", "usd": 2.68e-05, "sec": 0.4}
+{"model": "mistral", "cond": "parse", "q": 19, "text": "{\"codes\": [\"late_sown\", \"yellow_rust\"]}", "usd": 4.065e-05, "sec": 2.6}
+{"model": "mistral", "cond": "parse", "q": 16, "text": "{\"codes\": [\"second\", \"brown_rust\"]}", "usd": 3.905e-05, "sec": 3.9}
+{"model": "bielik", "cond": "alone", "q": 14, "text": "\nLG 32.32\n\nCresco\n\nTriton", "usd": 2.6200000000000003e-05, "sec": 0.3}
+{"model": "gptoss", "cond": "parse", "q": 14, "text": "{\"codes\": [\"bread\", \"lodging\"]}", "usd": 0.0001782, "sec": 8.3}
+{"model": "gemini", "cond": "alone", "q": 8, "text": "Champion\nKWS Dawsum\nKWS Extase", "usd": 0.002934, "sec": 7.7}
+{"model": "gemini", "cond": "alone", "q": 4, "text": "KWS Bamford\nSwallow\nLG Skyscraper", "usd": 0.0038445, "sec": 8.3}
+{"model": "bielik", "cond": "alone", "q": 15, "text": "\nKWS Viking\n\nKWS Olympos\n\nKWS Vivaldi", "usd": 2.79e-05, "sec": 0.3}
+{"model": "bielik", "cond": "alone", "q": 13, "text": "\nLG 32.86\n\nLG 32.85\n\nLG 32.84", "usd": 3e-05, "sec": 0.4}
+{"model": "mistral", "cond": "parse", "q": 21, "text": "{\"codes\": [\"sprouting\", \"septoria\"]}", "usd": 3.9200000000000004e-05, "sec": 2.4}
+{"model": "mistral", "cond": "parse", "q": 20, "text": "```json\n{\"codes\": [\"bread\", \"early\"]}\n```", "usd": 4.11e-05, "sec": 2.4}
+{"model": "bielik", "cond": "alone", "q": 17, "text": "\nLG 1000\n\nLG 1001\n\nLG 1002", "usd": 2.59e-05, "sec": 0.3}
+{"model": "bielik", "cond": "alone", "q": 16, "text": "\nLG 3504\n\nLG 3503\n\nLG 3505", "usd": 2.6299999999999996e-05, "sec": 0.3}
+{"model": "mistral", "cond": "parse", "q": 22, "text": "```json\n{\"codes\": [\"second\", \"lodging\"]}\n```", "usd": 4.1049999999999995e-05, "sec": 1.8}
+{"model": "mistral", "cond": "parse", "q": 23, "text": "{\"codes\": [\"early\", \"yellow_rust\"]}", "usd": 3.9699999999999996e-05, "sec": 1.5}
+{"model": "bielik", "cond": "alone", "q": 20, "text": "\nLG 32.74\n\nLG 31.42\n\nLG 33.36", "usd": 2.9400000000000003e-05, "sec": 0.4}
+{"model": "bielik", "cond": "alone", "q": 19, "text": "\nLG 444\n\nLG 443\n\nLG 442", "usd": 2.7400000000000002e-05, "sec": 0.4}
+{"model": "bielik", "cond": "alone", "q": 18, "text": "\nLG 22.34\n\nLG 23.30\n\nLG 23.31", "usd": 2.7400000000000002e-05, "sec": 0.4}
+{"model": "bielik", "cond": "parse", "q": 1, "text": "{\"codes\": [\"yellow_rust\"]}", "usd": 4.6700000000000003e-05, "sec": 0.2}
+{"model": "bielik", "cond": "parse", "q": 2, "text": "{\"codes\": [\"septoria\"]}", "usd": 4.7e-05, "sec": 0.2}
+{"model": "bielik", "cond": "parse", "q": 6, "text": "{\"codes\": [\"second\"]}", "usd": 4.5600000000000004e-05, "sec": 0.2}
+{"model": "bielik", "cond": "parse", "q": 8, "text": "{\"codes\": [\"late_sown\", \"second\"]}", "usd": 4.880000000000001e-05, "sec": 0.3}
+{"model": "bielik", "cond": "parse", "q": 7, "text": "{\"codes\": [\"lodging\", \"septoria\"]}", "usd": 5.11e-05, "sec": 0.3}
+{"model": "bielik", "cond": "parse", "q": 5, "text": "{\"codes\": [\"bread\", \"yellow_rust\", \"brown_rust\"]}", "usd": 5.14e-05, "sec": 0.4}
+{"model": "bielik", "cond": "parse", "q": 9, "text": "{\"codes\": [\"soft\", \"lodging\", \"late_sown\"]}", "usd": 5.250000000000001e-05, "sec": 0.3}
+{"model": "bielik", "cond": "alone", "q": 9, "text": "\nLG 2025\n\nKWS Firebird\n\nKWS Intrapid", "usd": 2.75e-05, "sec": 1.4}
+{"model": "bielik", "cond": "parse", "q": 10, "text": "{\"codes\": [\"bread\", \"yellow_rust\"]}", "usd": 5.02e-05, "sec": 0.2}
+{"model": "bielik", "cond": "parse", "q": 12, "text": "{\"codes\": [\"light_soil\", \"yellow_rust\"]}", "usd": 5.03e-05, "sec": 0.3}
+{"model": "bielik", "cond": "parse", "q": 11, "text": "{\"codes\": [\"early\", \"second\", \"late_sown\"]}", "usd": 4.94e-05, "sec": 0.3}
+{"model": "bielik", "cond": "parse", "q": 14, "text": "{\"codes\": [\"bread\", \"lodging\", \"second\"]}", "usd": 5.1200000000000004e-05, "sec": 0.3}
+{"model": "gemini", "cond": "alone", "q": 10, "text": "Crusoe\nKWS Extase\nMayflower", "usd": 0.0035955, "sec": 7.6}
+{"model": "bielik", "cond": "parse", "q": 16, "text": "{\"codes\": [\"brown_rust\", \"second\"]}", "usd": 4.860000000000001e-05, "sec": 0.3}
+{"model": "bielik", "cond": "parse", "q": 17, "text": "{\"codes\": [\"lodging\", \"second\"]}", "usd": 4.79e-05, "sec": 0.3}
+{"model": "bielik", "cond": "parse", "q": 19, "text": "{\"codes\": [\"yellow_rust\", \"late_sown\", \"second\"]}", "usd": 5.2400000000000007e-05, "sec": 0.4}
+{"model": "bielik", "cond": "parse", "q": 0, "text": "{\"codes\": [\"bread\", \"late_sown\"]}", "usd": 4.8400000000000004e-05, "sec": 1.3}
+{"model": "bielik", "cond": "alone", "q": 21, "text": "\nLG Triton\n\nLG Triton\n\nLG Triton", "usd": 2.4900000000000002e-05, "sec": 1.4}
+{"model": "bielik", "cond": "parse", "q": 20, "text": "{\"codes\": [\"bread\", \"early\", \"late_sown\"]}", "usd": 5.2e-05, "sec": 0.3}
+{"model": "bielik", "cond": "parse", "q": 3, "text": "{\"codes\": [\"light_soil\", \"late_sown\"]}", "usd": 4.7900000000000006e-05, "sec": 1.3}
+{"model": "bielik", "cond": "alone", "q": 23, "text": "\nLG 33.30\n\nLG 33.20\n\nLG 33.10", "usd": 2.8800000000000002e-05, "sec": 1.4}
+{"model": "bielik", "cond": "parse", "q": 13, "text": "{\"codes\": [\"septoria\", \"sprouting\", \"late_sown\"]}", "usd": 5.3200000000000006e-05, "sec": 1.3}
+{"model": "bielik", "cond": "parse", "q": 15, "text": "{\"codes\": [\"soft\", \"late_sown\", \"sprouting\"]}", "usd": 5.3200000000000006e-05, "sec": 1.3}
+{"model": "gemini", "cond": "alone", "q": 7, "text": "Mayflower\nLG Typhoon\nKWS Palladium", "usd": 0.0042705, "sec": 10.0}
+{"model": "gemini", "cond": "alone", "q": 5, "text": "SY Cheer\nMayflower\nKWS Extase", "usd": 0.00358725, "sec": 10.2}
+{"model": "gemma", "cond": "alone", "q": 3, "text": "KWS Luna\nAH Sky\nKWS Spiridon", "usd": 0.000294, "sec": 8.2}
+{"model": "bielik", "cond": "parse", "q": 22, "text": "{\"codes\": [\"lodging\", \"second\"]}", "usd": 4.97e-05, "sec": 1.4}
+{"model": "bielik", "cond": "parse", "q": 23, "text": "{\"codes\": [\"early\", \"yellow_rust\"]}", "usd": 5.05e-05, "sec": 1.5}
+{"model": "bielik", "cond": "alone", "q": 22, "text": "\nLG 330\n\nLG 4100\n\nLG 4300", "usd": 2.7400000000000002e-05, "sec": 3.3}
+{"model": "gemma", "cond": "alone", "q": 7, "text": "KWS Ophelia\nKWS Milenium\nKWS Apollon", "usd": 0.00034825, "sec": 8.6}
+{"model": "bielik", "cond": "parse", "q": 4, "text": "{\"codes\": [\"soft\"]}", "usd": 4.7e-05, "sec": 3.2}
+{"model": "gemma", "cond": "alone", "q": 4, "text": "KWS Apollonia\nKWS Luna\nKWS Dewana", "usd": 0.0003545, "sec": 9.9}
+{"model": "bielik", "cond": "parse", "q": 18, "text": "{\"codes\": [\"fusarium\", \"second\", \"late_sown\"]}", "usd": 5.03e-05, "sec": 3.4}
+{"model": "gemma", "cond": "alone", "q": 6, "text": "Skyfall\nCroissant\nKWS Apollon", "usd": 0.000389, "sec": 9.8}
+{"model": "bielik", "cond": "parse", "q": 21, "text": "{\"codes\": [\"late_sown\", \"sprouting\"]}", "usd": 4.9300000000000006e-05, "sec": 3.4}
+{"model": "gemini", "cond": "alone", "q": 11, "text": "KWS Extase\nKWS Parkin\nSkyfall", "usd": 0.00499875, "sec": 11.4}
+{"model": "gemma", "cond": "alone", "q": 5, "text": "KWS Apollonia\nKWS Ophelia\nDuetto", "usd": 0.00038075, "sec": 10.6}
+{"model": "gemini", "cond": "alone", "q": 9, "text": "Bamford\nRGT Bairstow\nSwallow", "usd": 0.00552825, "sec": 12.7}
+{"model": "gemma", "cond": "alone", "q": 8, "text": "KWS Luna\nKWS Apollon\nKWS Paradiso", "usd": 0.00038275, "sec": 9.6}
+{"model": "gemini", "cond": "alone", "q": 12, "text": "KWS Dawsum\nBamford\nKWS Extase", "usd": 0.00349875, "sec": 8.8}
+{"model": "gemma", "cond": "alone", "q": 10, "text": "KWS Luna\nKWS Figaro\nJS Onward", "usd": 0.0003355, "sec": 8.5}
+{"model": "gemini", "cond": "alone", "q": 14, "text": "KWS Extase\nSkyfall\nKWS Palladium", "usd": 0.003339, "sec": 7.8}
+{"model": "gemma", "cond": "alone", "q": 2, "text": "KWS Jester\nKWS Apollonia\nJS Artemis", "usd": 0.000394, "sec": 13.1}
+{"model": "gemini", "cond": "alone", "q": 18, "text": "KWS Extase\nChampion\nKWS Palladium", "usd": 0.00285975, "sec": 7.2}
+{"model": "gemini", "cond": "alone", "q": 13, "text": "KWS Extase\nMayflower\nLG Typhoon", "usd": 0.00354075, "sec": 8.8}
+{"model": "gemini", "cond": "alone", "q": 16, "text": "KWS Dawsum\nLG Beowulf\nGraham", "usd": 0.003528, "sec": 8.6}
+{"model": "gemma", "cond": "alone", "q": 12, "text": "KWS Serena\nKWS Milap\nApache", "usd": 0.0003245, "sec": 8.2}
+{"model": "gemini", "cond": "alone", "q": 19, "text": "Champion\nKWS Dawsum\nKWS Extase", "usd": 0.00345, "sec": 7.9}
+{"model": "gemma", "cond": "alone", "q": 9, "text": "KWS Luna\nKWS Sparkle\nKWS Apollon", "usd": 0.0005005, "sec": 12.8}
+{"model": "gemini", "cond": "alone", "q": 15, "text": "Bamford\nLG Astronomer\nLG Spotlight", "usd": 0.004074, "sec": 10.4}
+{"model": "gemini", "cond": "alone", "q": 20, "text": "KWS Extase\nSkyfall\nKWS Palladium", "usd": 0.002889, "sec": 7.4}
+{"model": "gemini", "cond": "parse", "q": 0, "text": "```json\n{\n  \"codes\": [\"bread\"]\n}\n```", "usd": 0.00201225, "sec": 4.2}
+{"model": "gemini", "cond": "alone", "q": 17, "text": "KWS Dawsum\nKWS Extase\nCostello", "usd": 0.004542, "sec": 10.3}
+{"model": "gemma", "cond": "alone", "q": 17, "text": "KWS Apollon\nAH Infinity\nKWS Crusoe", "usd": 0.00024, "sec": 6.1}
+{"model": "gemini", "cond": "parse", "q": 1, "text": "{\"codes\": [\"yellow_rust\"]}", "usd": 0.00170625, "sec": 4.3}
+{"model": "gemini", "cond": "parse", "q": 2, "text": "```json\n{\n  \"codes\": [\"septoria\"]\n}\n```", "usd": 0.0019455, "sec": 4.4}
+{"model": "gemini", "cond": "parse", "q": 3, "text": "{\"codes\": [\"light_soil\"]}", "usd": 0.002151, "sec": 4.3}
+{"model": "gemma", "cond": "alone", "q": 11, "text": "KWS Luna\nKWS Apollon\nKWS Solaris", "usd": 0.00048525, "sec": 12.7}
+{"model": "gemini", "cond": "parse", "q": 5, "text": "{\"codes\": [\"bread\", \"brown_rust\"]}", "usd": 0.0016545, "sec": 3.3}
+{"model": "gemini", "cond": "parse", "q": 4, "text": "```json\n{\n  \"codes\": [\"soft\"]\n}\n```", "usd": 0.0023055, "sec": 4.7}
+{"model": "gemini", "cond": "alone", "q": 21, "text": "Costello\nKWS Extase\nKWS Dawsum", "usd": 0.004521, "sec": 11.0}
+{"model": "gemma", "cond": "alone", "q": 16, "text": "KWS Sirio\nKWS Apollonia\nCroisant", "usd": 0.00034825, "sec": 9.1}
+{"model": "gemini", "cond": "parse", "q": 7, "text": "{\"codes\": [\"septoria\", \"lodging\"]}", "usd": 0.00156525, "sec": 3.7}
+{"model": "gemini", "cond": "parse", "q": 6, "text": "```json\n{\n  \"codes\": [\"second\"]\n}\n```", "usd": 0.00207, "sec": 4.2}
+{"model": "gemma", "cond": "alone", "q": 21, "text": "KWS Luna\nKWS Apollon\nSkyfall", "usd": 0.000266, "sec": 6.9}
+{"model": "gemma", "cond": "alone", "q": 14, "text": "KWS Maximus\nKWS Luna\nKWS Ophelia", "usd": 0.00043275, "sec": 11.4}
+{"model": "gemini", "cond": "parse", "q": 9, "text": "```json\n{\n  \"codes\": [\"soft\", \"lodging\"]\n}\n```", "usd": 0.0012855, "sec": 3.3}
+{"model": "gemma", "cond": "alone", "q": 19, "text": "KWS Luna\nRaine\nSkyfall", "usd": 0.00035275, "sec": 9.2}
+{"model": "gemini", "cond": "parse", "q": 8, "text": "{\"codes\": [\"late_sown\"]}", "usd": 0.00234375, "sec": 4.3}
+{"model": "gemma", "cond": "alone", "q": 15, "text": "KWS Luna\nSkyfall\nKWS Jitterbug", "usd": 0.0004275, "sec": 11.2}
+{"model": "gemini", "cond": "parse", "q": 10, "text": "```json\n{\n  \"codes\": [\"bread\", \"yellow_rust\"]\n}\n```", "usd": 0.00190275, "sec": 4.1}
+{"model": "gemma", "cond": "alone", "q": 13, "text": "KWS Luna\nJada\nKromanti", "usd": 0.00056825, "sec": 14.9}
+{"model": "gemma", "cond": "parse", "q": 0, "text": "```json\n{\"codes\": [\"bread\"]}\n```", "usd": 0.00021475, "sec": 4.7}
+{"model": "gemini", "cond": "parse", "q": 12, "text": "{\"codes\": [\"light_soil\", \"yellow_rust\"]}", "usd": 0.0019935, "sec": 3.7}
+{"model": "gemini", "cond": "parse", "q": 14, "text": "```json\n{\n  \"codes\": [\"bread\", \"lodging\"]\n}\n```", "usd": 0.00114, "sec": 3.2}
+{"model": "gemma", "cond": "alone", "q": 18, "text": "KWS Luna\nKWS Apollon\nJada", "usd": 0.0004085, "sec": 10.7}
+{"model": "gemini", "cond": "parse", "q": 11, "text": "```json\n{\n  \"codes\": [\"early\"]\n}\n```", "usd": 0.00169725, "sec": 4.3}
+{"model": "gemini", "cond": "parse", "q": 17, "text": "```json\n{\n  \"codes\": [\"lodging\"]\n}\n```", "usd": 0.00116925, "sec": 2.8}
+{"model": "gemma", "cond": "alone", "q": 22, "text": "KWS Etalon\nKWS Apollon\nJockey", "usd": 0.0003435, "sec": 8.9}
+{"model": "gemma", "cond": "alone", "q": 20, "text": "KWS Sparkle\nKWS Desire\nSkylark", "usd": 0.00042325, "sec": 11.2}
+{"model": "gemma", "cond": "parse", "q": 1, "text": "```json\n{\"codes\": [\"yellow_rust\"]}\n```", "usd": 0.0002275, "sec": 5.1}
+{"model": "gemini", "cond": "parse", "q": 16, "text": "```json\n{\n  \"codes\": [\"second\", \"brown_rust\"]\n}\n```", "usd": 0.00189525, "sec": 4.1}
+{"model": "gemini", "cond": "parse", "q": 19, "text": "```json\n{\n  \"codes\": [\n    \"late_sown\",\n    \"yellow_rust\"\n  ]\n}\n```", "usd": 0.0011985, "sec": 3.1}
+{"model": "gemini", "cond": "parse", "q": 18, "text": "```json\n{\"codes\": [\"fusarium\"]}\n```", "usd": 0.00178575, "sec": 4.1}
+{"model": "gemini", "cond": "alone", "q": 23, "text": "KWS Palladium\nMayflower\nGraham", "usd": 0.00536175, "sec": 13.0}
+{"model": "gemma", "cond": "parse", "q": 4, "text": "```json\n{\"codes\": [\"soft\"]}\n```", "usd": 0.0002105, "sec": 4.5}
+{"model": "gemma", "cond": "parse", "q": 3, "text": "```json\n{\"codes\": [\"light_soil\"]}\n```", "usd": 0.0002215, "sec": 4.8}
+{"model": "gemini", "cond": "parse", "q": 20, "text": "{\"codes\": [\"bread\", \"early\"]}", "usd": 0.0017325, "sec": 3.6}
+{"model": "gemma", "cond": "parse", "q": 2, "text": "```json\n{\"codes\": [\"septoria\"]}\n```", "usd": 0.0002405, "sec": 5.3}
+{"model": "gemini", "cond": "parse", "q": 22, "text": "```json\n{\n  \"codes\": [\"lodging\", \"second\"]\n}\n```", "usd": 0.00164025, "sec": 3.5}
+{"model": "gemini", "cond": "parse", "q": 15, "text": "```json\n{\n  \"codes\": [\"soft\", \"sprouting\"]\n}\n```", "usd": 0.00247875, "sec": 5.8}
+{"model": "gemini", "cond": "alone", "q": 22, "text": "KWS Dawsum\nLG Beowulf\nKWS Extase", "usd": 0.00600675, "sec": 14.1}
+{"model": "gemma", "cond": "parse", "q": 6, "text": "```json\n{\"codes\": [\"second\"]}\n```", "usd": 0.0002165, "sec": 4.6}
+{"model": "gemma", "cond": "parse", "q": 5, "text": "```json\n{\"codes\": [\"brown_rust\", \"bread\"]}\n```", "usd": 0.00024025, "sec": 5.1}
+{"model": "gemma", "cond": "parse", "q": 7, "text": "```json\n{\"codes\": [\"septoria\", \"lodging\"]}\n```", "usd": 0.00023775, "sec": 5.1}
+{"model": "gemini", "cond": "parse", "q": 23, "text": "{\"codes\": [\"early\", \"yellow_rust\"]}", "usd": 0.001854, "sec": 4.2}
+{"model": "gemma", "cond": "parse", "q": 9, "text": "```json\n{\"codes\": [\"soft\", \"lodging\"]}\n```", "usd": 0.000251, "sec": 5.5}
+{"model": "gemma", "cond": "parse", "q": 11, "text": "```json\n{\"codes\": [\"early\"]}\n```", "usd": 0.00020175, "sec": 4.2}
+{"model": "gemma", "cond": "parse", "q": 8, "text": "```json\n{\"codes\": [\"late_sown\"]}\n```", "usd": 0.00030125, "sec": 6.8}
+{"model": "gemma", "cond": "parse", "q": 10, "text": "```json\n{\"codes\": [\"bread\", \"yellow_rust\"]}\n```", "usd": 0.000256, "sec": 5.6}
+{"model": "gemma", "cond": "parse", "q": 14, "text": "```json\n{\"codes\": [\"bread\", \"lodging\"]}\n```", "usd": 0.00023325, "sec": 5.0}
+{"model": "gemma", "cond": "parse", "q": 15, "text": "```json\n{\"codes\": [\"soft\", \"sprouting\"]}\n```", "usd": 0.00023, "sec": 4.9}
+{"model": "gemma", "cond": "parse", "q": 12, "text": "```json\n{\"codes\": [\"light_soil\", \"yellow_rust\"]}\n```", "usd": 0.0002755, "sec": 6.2}
+{"model": "gemma", "cond": "alone", "q": 23, "text": "KWS Luna\nKWS Maximus\nCroesus", "usd": 0.0005755, "sec": 15.2}
+{"model": "gemma", "cond": "parse", "q": 17, "text": "```json\n{\"codes\": [\"lodging\"]}\n```", "usd": 0.0002215, "sec": 4.8}
+{"model": "gemma", "cond": "parse", "q": 13, "text": "```json\n{\"codes\": [\"septoria\", \"early\", \"sprouting\"]}\n```", "usd": 0.00028625, "sec": 6.4}
+{"model": "gemma", "cond": "parse", "q": 16, "text": "```json\n{\"codes\": [\"second\", \"brown_rust\"]}\n```", "usd": 0.00024575, "sec": 5.4}
+{"model": "gemma", "cond": "parse", "q": 19, "text": "```json\n{\"codes\": [\"yellow_rust\", \"late_sown\"]}\n```", "usd": 0.00018375, "sec": 3.7}
+{"model": "gemma", "cond": "parse", "q": 18, "text": "```json\n{\"codes\": [\"fusarium\"]}\n```", "usd": 0.0002515, "sec": 5.5}
+{"model": "gemma", "cond": "parse", "q": 20, "text": "```json\n{\"codes\": [\"bread\", \"early\"]}\n```", "usd": 0.00025175, "sec": 5.3}
+{"model": "gemini", "cond": "parse", "q": 13, "text": "```json\n{\n  \"codes\": [\n    \"septoria\",\n    \"sprouting\"\n  ]\n}\n```", "usd": 0.00737175, "sec": 14.8}
+{"model": "gemini", "cond": "parse", "q": 21, "text": "```json\n{\n  \"codes\": [\"sprouting\"]\n}\n```", "usd": 0.006597, "sec": 12.2}
+{"model": "gemma", "cond": "parse", "q": 22, "text": "```json\n{\"codes\": [\"second\", \"lodging\"]}\n```", "usd": 0.0002515, "sec": 6.2}
+{"model": "gemma", "cond": "parse", "q": 23, "text": "```json\n{\"codes\": [\"early\", \"yellow_rust\"]}\n```", "usd": 0.000241, "sec": 5.4}
+{"model": "gemma", "cond": "parse", "q": 21, "text": "```json\n{\"codes\": [\"sprouting\", \"early\"]}\n```", "usd": 0.0004085, "sec": 9.1}

@@ -1,0 +1,13 @@
+next harvest, dt/ha, mean over provinces and two input levels (harvests 2022, 2023, 2024, 2026); three varieties chosen by the program
+class all  recommended list                         101.2   103.3    94.8    89.6   mean   97.3
+class all  all on sale                              100.6   102.4    95.4    90.3   mean   97.2
+class all  program, data of the list's authors          -   105.9    98.9    92.6   mean   99.1   better than the list in 92 of 96 cases
+class all  program, data up to this year            104.1   107.2    99.2    93.8   mean  101.1   better than the list in 119 of 128 cases
+class A    recommended list                         100.9   102.0    93.1    88.5   mean   96.1
+class A    all on sale                               99.3   100.4    93.5    89.5   mean   95.7
+class A    program, data of the list's authors          -   103.4    94.4    90.0   mean   96.0   better than the list in 64 of 90 cases
+class A    program, data up to this year            103.1   103.5    94.1    92.5   mean   98.3   better than the list in 99 of 122 cases
+class B    recommended list                         101.0   104.0    95.2    90.0   mean   97.5
+class B    all on sale                              101.4   103.7    95.9    90.8   mean   97.9
+class B    program, data of the list's authors          -   105.5    98.9    92.5   mean   99.0   better than the list in 87 of 96 cases
+class B    program, data up to this year            104.4   107.2    99.2    93.3   mean  101.0   better than the list in 121 of 128 cases

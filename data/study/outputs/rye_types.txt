@@ -1,0 +1,16 @@
+== population varieties {2020: 17, 2021: 17, 2022: 18, 2023: 17, 2024: 14, 2025: 14, 2026: 15}
+  harvest 2021 (varieties, program, lists, all, hindsight) at a1 and a2: [(12, 68.5, 67.6, 67.7, 69.0), (12, 77.8, 76.6, 76.7, 77.8)]
+  harvest 2022 (varieties, program, lists, all, hindsight) at a1 and a2: [(11, 78.3, 77.2, 77.2, 78.6), (11, 85.8, 85.4, 85.5, 87.2)]
+  harvest 2023 (varieties, program, lists, all, hindsight) at a1 and a2: [(12, 72.8, 71.8, 72.3, 74.7), (12, 85.0, 84.9, 85.0, 87.5)]
+  harvest 2024 (varieties, program, lists, all, hindsight) at a1 and a2: [(12, 65.6, 65.7, 65.8, 68.0), (12, 78.0, 78.0, 78.0, 80.6)]
+  harvest 2025 (varieties, program, lists, all, hindsight) at a1 and a2: [(10, 78.2, None, 77.6, 79.1), (10, 89.2, None, 88.8, 89.9)]
+  harvest 2026 (varieties, program, lists, all, hindsight) at a1 and a2: [(8, 73.7, 73.4, 73.0, 74.3), (8, 82.8, 82.1, 81.6, 83.1)]
+   better than the list of the province: 118 of 160 | with the data of the list's authors: 88 of 128
+== hybrids {2020: 20, 2021: 21, 2022: 26, 2023: 27, 2024: 28, 2025: 32, 2026: 37}
+  harvest 2021 (varieties, program, lists, all, hindsight) at a1 and a2: [(15, 86.5, 82.8, 83.3, 87.4), (15, 97.3, 93.7, 93.7, 98.0)]
+  harvest 2022 (varieties, program, lists, all, hindsight) at a1 and a2: [(16, 98.4, 95.9, 96.3, 98.9), (16, 109.7, 106.4, 107.1, 109.7)]
+  harvest 2023 (varieties, program, lists, all, hindsight) at a1 and a2: [(20, 92.1, 89.0, 89.8, 93.5), (20, 106.3, 103.3, 104.2, 107.6)]
+  harvest 2024 (varieties, program, lists, all, hindsight) at a1 and a2: [(19, 79.4, 75.5, 77.5, 80.8), (19, 94.3, 91.6, 93.0, 96.0)]
+  harvest 2025 (varieties, program, lists, all, hindsight) at a1 and a2: [(19, 97.9, None, 94.7, 99.4), (19, 109.1, None, 109.2, 112.8)]
+  harvest 2026 (varieties, program, lists, all, hindsight) at a1 and a2: [(22, 88.3, 88.6, 87.6, 91.0), (22, 97.2, 98.1, 97.2, 100.5)]
+   better than the list of the province: 138 of 160 | with the data of the list's authors: 114 of 128

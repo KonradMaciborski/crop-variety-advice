@@ -1,0 +1,29 @@
+== winter_wheat, harvests 2005-2026, dt/ha over the mean of the list in force; best in hindsight +4.4
+  years behind: 0:+3.1(22/22) 1:+2.3(21/21) 2:+1.4(19/20) 3:+0.3(10/19) 4:-0.1(6/18) 5:+0.0(5/17) 6:+0.1(2/16) 7:-0.0(1/15) 8:-0.0(1/14)
+  the same 17 harvests: 0:+3.0 1:+2.2 2:+1.4 3:+0.2 4:-0.1 5:+0.0
+  list in force: mean 3.12, standard error over harvests 0.29, worst harvest 2007 +0.3
+  varieties recommended for the East: 0:+3.5(22/22) 1:+2.6(20/21) 2:+1.6(18/20) 3:+0.5(12/19) 4:+0.2(8/18) 5:+0.0(5/17)
+  varieties recommended for the West: 0:+3.5(22/22) 1:+2.6(20/21) 2:+1.6(18/20) 3:+0.5(12/19) 4:+0.2(8/18) 5:+0.0(5/17)
+  varieties recommended for the North: 0:+3.1(22/22) 1:+2.3(21/21) 2:+1.3(19/20) 3:+0.3(10/19) 4:-0.1(6/18) 5:+0.0(5/17)
+  picks still recommended by the list in force: 0:66/66 1:60/63 2:52/60 3:45/57 4:32/54 5:20/51 6:11/48 7:6/45 8:2/42
+== winter_barley, harvests 2005-2026, dt/ha over the mean of the list in force; best in hindsight +4.5
+  years behind: 0:+3.6(22/22) 1:+2.6(20/21) 2:+2.0(18/20) 3:+1.2(13/19) 4:+0.9(11/18) 5:+0.6(8/17) 6:+0.2(4/16) 7:-0.1(2/15) 8:-0.2(0/14)
+  the same 17 harvests: 0:+3.8 1:+2.8 2:+2.2 3:+1.3 4:+1.0 5:+0.6
+  list in force: mean 3.63, standard error over harvests 0.29, worst harvest 2025 +1.4
+  varieties recommended for the East: 0:+3.6(22/22) 1:+2.6(20/21) 2:+2.0(18/20) 3:+1.2(13/19) 4:+0.9(11/18) 5:+0.6(8/17)
+  varieties recommended for the West: 0:+3.7(22/22) 1:+2.6(20/21) 2:+1.9(18/20) 3:+1.1(14/19) 4:+1.0(10/18) 5:+0.5(6/17)
+  varieties recommended for the North: 0:+3.6(22/22) 1:+2.6(20/21) 2:+1.9(17/20) 3:+1.1(13/19) 4:+0.9(10/18) 5:+0.5(6/17)
+  picks still recommended by the list in force: 0:66/66 1:58/63 2:50/60 3:41/57 4:33/54 5:25/51 6:19/48 7:14/45 8:11/42
+== spring_barley, harvests 2004-2026, dt/ha over the mean of the list in force; best in hindsight +2.6
+  years behind: 0:+1.8(23/23) 1:+1.2(21/22) 2:+0.7(16/21) 3:+0.3(13/20) 4:-0.1(9/19) 5:-0.2(7/18) 6:-0.5(4/17) 7:-0.7(1/16) 8:-0.7(0/15)
+  the same 18 harvests: 0:+1.6 1:+1.2 2:+0.6 3:+0.2 4:-0.1 5:-0.2
+  list in force: mean 1.78, standard error over harvests 0.22, worst harvest 2023 +0.4
+  varieties recommended for the East: 0:+1.7(23/23) 1:+1.2(21/22) 2:+0.7(15/21) 3:+0.3(13/20) 4:-0.0(9/19) 5:-0.2(6/18)
+  varieties recommended for the West: 0:+1.8(23/23) 1:+1.2(21/22) 2:+0.7(15/21) 3:+0.3(13/20) 4:-0.1(9/19) 5:-0.3(6/18)
+  varieties recommended for the North: 0:+1.9(23/23) 1:+1.3(21/22) 2:+0.7(17/21) 3:+0.4(14/20) 4:-0.0(10/19) 5:-0.2(7/18)
+  picks still recommended by the list in force: 0:69/69 1:58/66 2:45/63 3:35/60 4:29/57 5:26/54 6:21/51 7:17/48 8:14/45
+== oilseed_rape, harvests 2006-2026, dt/ha over the mean of the list in force; best in hindsight +1.7
+  years behind: 0:+1.1(15/20) 1:+0.5(10/18) 2:+0.0(6/17) 3:-0.1(2/16) 4:-0.2(1/15) 5:-0.2(0/14) 6:+0.0(0/13) 7:+0.0(0/12) 8:+0.0(0/11)
+  the same 10 harvests: 0:+1.2 1:+0.6 2:-0.1 3:-0.1 4:-0.1 5:-0.3
+  list in force: mean 1.07, standard error over harvests 0.22, worst harvest 2007 -0.2
+  picks still recommended by the list in force: 0:60/60 1:54/54 2:47/51 3:35/48 4:24/45 5:16/42 6:6/39 7:2/36 8:0/33

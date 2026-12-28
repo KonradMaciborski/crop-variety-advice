@@ -1,0 +1,899 @@
+{
+"0": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": []
+},
+"1": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"2": {
+"asks": [
+"variety"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": []
+},
+"3": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"pests"
+]
+],
+"rest": [],
+"may": []
+},
+"5": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"11": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"weather"
+],
+"may": []
+},
+"13": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Witima"
+]
+},
+"14": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"disease",
+"pests"
+]
+],
+"rest": [],
+"may": []
+},
+"15": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"feed"
+]
+],
+"rest": [],
+"may": [
+"Kangaru"
+]
+},
+"16": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Elementaita"
+]
+},
+"19": {
+"asks": [
+"other"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": []
+},
+"20": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": []
+},
+"21": {
+"asks": [
+"choice",
+"variety"
+],
+"needs": [
+[]
+],
+"rest": [
+"tall"
+],
+"may": [
+"Duma"
+]
+},
+"22": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": [
+"Kiriaini",
+"Mathioya"
+]
+},
+"24": {
+"asks": [
+"other"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": []
+},
+"25": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Ugenya"
+]
+},
+"26": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"climate"
+]
+},
+"29": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"30": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Mukurweini"
+]
+},
+"32": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": [
+"three months"
+]
+},
+"38": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"39": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"time of year"
+]
+},
+"40": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"all conditions"
+]
+},
+"42": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"43": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"long rain"
+]
+},
+"44": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"keini"
+]
+},
+"46": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"last harvest"
+]
+},
+"48": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"practice"
+],
+"may": [
+"production",
+"enhance"
+]
+},
+"50": {
+"asks": [
+"choice",
+"other"
+],
+"needs": [
+[]
+],
+"rest": [
+"practice|soil preparation"
+],
+"may": []
+},
+"51": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"quality"
+]
+},
+"52": {
+"asks": [
+"other"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": []
+},
+"53": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"54": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"56": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"climate"
+]
+},
+"57": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": []
+},
+"59": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": []
+},
+"60": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Ololulunga"
+]
+},
+"61": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": [
+"one month"
+]
+},
+"62": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": []
+},
+"63": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": []
+},
+"64": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"cobs"
+]
+],
+"rest": [],
+"may": []
+},
+"65": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"drought"
+]
+],
+"rest": [],
+"may": []
+},
+"67": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Ngara"
+]
+},
+"68": {
+"asks": [
+"variety"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"how long|maturity"
+]
+},
+"73": {
+"asks": [
+"other"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": []
+},
+"75": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Gitinga",
+"Narumoru"
+]
+},
+"76": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"77": {
+"asks": [
+"other"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": []
+},
+"79": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Maseno"
+]
+},
+"81": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"meaning"
+],
+"may": [
+"places to grow"
+]
+},
+"85": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Chepkatet"
+]
+},
+"94": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Riana",
+"Bonchari"
+]
+},
+"98": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"99": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"pests"
+]
+],
+"rest": [],
+"may": [
+"climate",
+"Emdin",
+"Kilibwoni"
+]
+},
+"100": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"quality"
+]
+},
+"101": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"disease"
+]
+],
+"rest": [],
+"may": []
+},
+"102": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"black cotton|soil"
+],
+"may": []
+},
+"103": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"feed"
+]
+],
+"rest": [],
+"may": []
+},
+"104": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"long rain"
+]
+},
+"105": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"disease"
+]
+],
+"rest": [],
+"may": [
+"lethal necrosis"
+]
+},
+"106": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"brand"
+]
+},
+"107": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": []
+},
+"108": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"early"
+]
+],
+"rest": [],
+"may": []
+},
+"109": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"waterlog"
+],
+"may": []
+},
+"110": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"cobs"
+]
+],
+"rest": [],
+"may": [
+"mid-altitude"
+]
+},
+"111": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"112": {
+"asks": [
+"variety"
+],
+"needs": [
+[]
+],
+"rest": [
+"practice"
+],
+"may": [
+"characteristic"
+]
+},
+"113": {
+"asks": [
+"choice"
+],
+"needs": [
+[
+"disease"
+]
+],
+"rest": [],
+"may": [
+"stalk rot",
+"available"
+]
+},
+"114": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"time to plant"
+],
+"may": []
+},
+"115": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [
+"rainfall"
+],
+"may": []
+},
+"116": {
+"asks": [
+"other"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": []
+},
+"118": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Joska"
+]
+},
+"119": {
+"asks": [
+"choice"
+],
+"needs": [
+[]
+],
+"rest": [],
+"may": [
+"Ndalat",
+"Mosop"
+]
+}
+}

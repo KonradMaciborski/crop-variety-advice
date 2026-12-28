@@ -1,0 +1,150 @@
+{"model": "gemma:none", "i": 7, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010575}
+{"model": "gemma:none", "i": 9, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001095}
+{"model": "gemma:none", "i": 6, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kericho\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001055}
+{"model": "gemma:none", "i": 1, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010925}
+{"model": "gemma:none", "i": 8, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010925}
+{"model": "gemma:none", "i": 5, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Trans Nzoia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010775}
+{"model": "gemma:none", "i": 0, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"maturity period\"\n  ]\n}\n```", "usd": 0.000111}
+{"model": "gemma:none", "i": 11, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": [\n    \"mosop\"\n  ]\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 10, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"procedure for planting maize\"\n  ]\n}\n```", "usd": 0.0001115}
+{"model": "gemma:none", "i": 3, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"high humidity conditions\"\n  ]\n}\n```", "usd": 0.00010825}
+{"model": "gemma:none", "i": 4, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Trans Nzoia\",\n  \"needs\": [],\n  \"else\": [\n    \"recommended seed rate\"\n  ]\n}\n```", "usd": 0.000112}
+{"model": "gemma:none", "i": 2, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"disease\"\n  ],\n  \"else\": [\n    \"bacterial stalk rot\"\n  ]\n}\n```", "usd": 0.0001155}
+{"model": "gemma:none", "i": 14, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 17, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010375}
+{"model": "gemma:none", "i": 16, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001025}
+{"model": "gemma:none", "i": 19, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000102}
+{"model": "gemma:none", "i": 12, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Embu\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011025}
+{"model": "gemma:none", "i": 13, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"kitui\",\n  \"needs\": [],\n  \"else\": [\n    \"irrigation\"\n  ]\n}\n```", "usd": 0.000108}
+{"model": "gemma:none", "i": 15, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisumu\",\n  \"needs\": [\n    \"pests\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011}
+{"model": "gemma:none", "i": 21, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Murang'a\",\n  \"needs\": [],\n  \"else\": [\n    \"late October\"\n  ]\n}\n```", "usd": 0.000113}
+{"model": "gemma:none", "i": 18, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"feed\"\n  ],\n  \"else\": [\n    \"Kieni East\"\n  ]\n}\n```", "usd": 0.00011325}
+{"model": "gemma:none", "i": 20, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"pests\"\n  ],\n  \"else\": [\n    \"aphids\"\n  ]\n}\n```", "usd": 0.00011275}
+{"model": "gemma:none", "i": 22, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Homa Bay\",\n  \"needs\": [],\n  \"else\": [\n    \"around Lake Victoria\"\n  ]\n}\n```", "usd": 0.000112}
+{"model": "gemma:none", "i": 23, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\n    \"recommended practices for sowing\"\n  ]\n}\n```", "usd": 0.000114}
+{"model": "gemma:none", "i": 25, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010375}
+{"model": "gemma:none", "i": 26, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010375}
+{"model": "gemma:none", "i": 28, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 27, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.000114}
+{"model": "gemma:none", "i": 32, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000105}
+{"model": "gemma:none", "i": 29, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011025}
+{"model": "gemma:none", "i": 24, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": [\n    \"moderate rain\"\n  ]\n}\n```", "usd": 0.00011375}
+{"model": "gemma:none", "i": 30, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": [\n    \"6213 variety\"\n  ]\n}\n```", "usd": 0.00011325}
+{"model": "gemma:none", "i": 31, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kilifi\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001135}
+{"model": "gemma:none", "i": 34, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010175}
+{"model": "gemma:none", "i": 33, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": [\n    \"hybrids\"\n  ]\n}\n```", "usd": 0.0001145}
+{"model": "gemma:none", "i": 35, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Murang'a\",\n  \"needs\": [\n    \"pests\",\n    \"disease\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011425}
+{"model": "gemma:none", "i": 39, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001025}
+{"model": "gemma:none", "i": 40, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Siaya\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001045}
+{"model": "gemma:none", "i": 38, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\n    \"virgin land\"\n  ]\n}\n```", "usd": 0.0001145}
+{"model": "gemma:none", "i": 43, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010875}
+{"model": "gemma:none", "i": 37, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Siaya\",\n  \"needs\": [],\n  \"else\": [\n    \"What type of soil is found\"\n  ]\n}\n```", "usd": 0.000113}
+{"model": "gemma:none", "i": 36, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Kericho\",\n  \"needs\": [],\n  \"else\": [\n    \"Haraka WH301 western seed\"\n  ]\n}\n```", "usd": 0.00011725}
+{"model": "gemma:none", "i": 41, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Trans-Nzoia\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.000113}
+{"model": "gemma:none", "i": 42, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"disease\"\n  ],\n  \"else\": [\n    \"smut\"\n  ]\n}\n```", "usd": 0.000112}
+{"model": "gemma:none", "i": 44, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010925}
+{"model": "gemma:none", "i": 45, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\n    \"highland\"\n  ]\n}\n```", "usd": 0.00011}
+{"model": "gemma:none", "i": 46, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kitui\",\n  \"needs\": [],\n  \"else\": [\n    \"When is the best time to plant maize\"\n  ]\n}\n```", "usd": 0.000117}
+{"model": "gemma:none", "i": 47, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011375}
+{"model": "gemma:none", "i": 53, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisii\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001035}
+{"model": "gemma:none", "i": 52, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Vihiga\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00011}
+{"model": "gemma:none", "i": 49, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000104}
+{"model": "gemma:none", "i": 48, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001085}
+{"model": "gemma:none", "i": 57, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010525}
+{"model": "gemma:none", "i": 50, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00010925}
+{"model": "gemma:none", "i": 56, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kakamega\",\n  \"needs\": [],\n  \"else\": [\n    \"Kenya Seed Company\"\n  ]\n}\n```", "usd": 0.00011175}
+{"model": "gemma:none", "i": 55, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"drought\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00010825}
+{"model": "gemma:none", "i": 51, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": [\n    \"Kambiti area\"\n  ]\n}\n```", "usd": 0.0001145}
+{"model": "gemma:none", "i": 54, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"armyworm\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001135}
+{"model": "gemma:none", "i": 58, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010925}
+{"model": "gemma:none", "i": 65, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"current weather\"\n  ]\n}\n```", "usd": 0.00011}
+{"model": "gemma:none", "i": 59, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011025}
+{"model": "gemma:none", "i": 63, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\n    \"long rains season\"\n  ]\n}\n```", "usd": 0.00011225}
+{"model": "gemma:none", "i": 62, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010625}
+{"model": "gemma:none", "i": 60, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [\n    \"green\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001085}
+{"model": "gemma:none", "i": 69, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001045}
+{"model": "gemma:none", "i": 66, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00010675}
+{"model": "gemma:none", "i": 64, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001065}
+{"model": "gemma:none", "i": 67, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"production per acre\"\n  ]\n}\n```", "usd": 0.000108}
+{"model": "gemma:none", "i": 68, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"feed\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011375}
+{"model": "gemma:none", "i": 61, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kajiado\",\n  \"needs\": [],\n  \"else\": [\n    \"Matuu\"\n  ]\n}\n```", "usd": 0.000111}
+{"model": "gemma:none", "i": 70, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\n    \"High region\"\n  ]\n}\n```", "usd": 0.0001105}
+{"model": "gemma:none", "i": 72, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010875}
+{"model": "gemma:none", "i": 77, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 71, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00010925}
+{"model": "gemma:none", "i": 75, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"storage\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001075}
+{"model": "gemma:none", "i": 79, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\n    \"climate and soil conditions\"\n  ]\n}\n```", "usd": 0.00011225}
+{"model": "gemma:none", "i": 74, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010525}
+{"model": "gemma:none", "i": 78, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Uasin Gishu\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.00011825}
+{"model": "gemma:none", "i": 76, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001045}
+{"model": "gemma:none", "i": 73, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kilifi\",\n  \"needs\": [\n    \"early\",\n    \"green\"\n  ],\n  \"else\": [\n    \"2.5 months\"\n  ]\n}\n```", "usd": 0.00012125}
+{"model": "gemma:none", "i": 80, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Uasin Gishu\",\n  \"needs\": [\n    \"pests\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001115}
+{"model": "gemma:none", "i": 82, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Makueni\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000106}
+{"model": "gemma:none", "i": 81, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"Ward\"\n  ]\n}\n```", "usd": 0.00010825}
+{"model": "gemma:none", "i": 83, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": [\n    \"How long does the Dk 7500 maize hybrid take to mature\"\n  ]\n}\n```", "usd": 0.00012}
+{"model": "gemma:none", "i": 85, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kakamega\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010775}
+{"model": "gemma:none", "i": 84, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Makueni\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.000115}
+{"model": "gemma:none", "i": 86, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010625}
+{"model": "gemma:none", "i": 88, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001065}
+{"model": "gemma:none", "i": 92, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010325}
+{"model": "gemma:none", "i": 94, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000104}
+{"model": "gemma:none", "i": 90, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Trans-Nzoia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010725}
+{"model": "gemma:none", "i": 87, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010675}
+{"model": "gemma:none", "i": 89, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"feed\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.000106}
+{"model": "gemma:none", "i": 91, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"long rains\"\n  ]\n}\n```", "usd": 0.00011025}
+{"model": "gemma:none", "i": 93, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kakamega\",\n  \"needs\": [\n    \"striga\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001105}
+{"model": "gemma:none", "i": 96, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010575}
+{"model": "gemma:none", "i": 99, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"siaya\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010425}
+{"model": "gemma:none", "i": 101, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001055}
+{"model": "gemma:none", "i": 105, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000104}
+{"model": "gemma:none", "i": 103, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000105}
+{"model": "gemma:none", "i": 97, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kitui\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00010975}
+{"model": "gemma:none", "i": 98, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.000112}
+{"model": "gemma:none", "i": 95, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.0001145}
+{"model": "gemma:none", "i": 102, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001105}
+{"model": "gemma:none", "i": 100, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\n    \"identify healthy maize seed\"\n  ]\n}\n```", "usd": 0.000111}
+{"model": "gemma:none", "i": 106, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010325}
+{"model": "gemma:none", "i": 104, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\n    \"main season\"\n  ]\n}\n```", "usd": 0.00011375}
+{"model": "gemma:none", "i": 107, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000103}
+{"model": "gemma:none", "i": 114, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 115, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000105}
+{"model": "gemma:none", "i": 109, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011375}
+{"model": "gemma:none", "i": 108, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"armyworm\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001105}
+{"model": "gemma:none", "i": 110, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kilifi\",\n  \"needs\": [],\n  \"else\": [\n    \"irrigation\"\n  ]\n}\n```", "usd": 0.00011375}
+{"model": "gemma:none", "i": 113, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"feed\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.000113}
+{"model": "gemma:none", "i": 112, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"Naru Moru farm\"\n  ]\n}\n```", "usd": 0.00011125}
+{"model": "gemma:none", "i": 117, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Trans-Nzoia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010725}
+{"model": "gemma:none", "i": 111, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kirinyaga\",\n  \"needs\": [\n    \"drought\"\n  ],\n  \"else\": [\n    \"hybrid\"\n  ]\n}\n```", "usd": 0.0001155}
+{"model": "gemma:none", "i": 116, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\n    \"how many kilograms of maize seeds I should use\"\n  ]\n}\n```", "usd": 0.00012225}
+{"model": "gemma:none", "i": 118, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001115}
+{"model": "gemma:none", "i": 119, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\n    \"6213 variety\"\n  ]\n}\n```", "usd": 0.0001135}
+{"model": "gemma:none", "i": 121, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010275}
+{"model": "gemma:none", "i": 124, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000106}
+{"model": "gemma:none", "i": 122, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Uasin Gishu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010575}
+{"model": "gemma:none", "i": 123, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Lamu\",\n  \"needs\": [\n    \"cobs\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.000111}
+{"model": "gemma:none", "i": 120, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kakamega\",\n  \"needs\": [\n    \"cobs\"\n  ],\n  \"else\": [\n    \"quality\"\n  ]\n}\n```", "usd": 0.00011525}
+{"model": "gemma:none", "i": 134, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010825}
+{"model": "gemma:none", "i": 133, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Trans-Nzoia\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.00011725}
+{"model": "gemma:none", "i": 137, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Siaya\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010775}
+{"model": "gemma:none", "i": 139, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Meru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 127, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001035}
+{"model": "gemma:none", "i": 130, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"Elementaita\"\n  ]\n}\n```", "usd": 0.0001085}
+{"model": "gemma:none", "i": 140, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010875}
+{"model": "gemma:none", "i": 132, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nanyuki\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001045}
+{"model": "gemma:none", "i": 131, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Uasin Gishu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00011025}
+{"model": "gemma:none", "i": 138, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": [\n    \"best practices for selecting maize seeds\"\n  ]\n}\n```", "usd": 0.0001205}
+{"model": "gemma:none", "i": 141, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kakamega\",\n  \"needs\": [],\n  \"else\": [\n    \"long rains\"\n  ]\n}\n```", "usd": 0.000115}
+{"model": "gemma:none", "i": 136, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": [\n    \"Highlands\"\n  ]\n}\n```", "usd": 0.00011025}
+{"model": "gemma:none", "i": 135, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\n    \"early\",\n    \"drought\"\n  ],\n  \"else\": [\n    \"how many kilograms of seeds should I buy for half an acre?\"\n  ]\n}\n```", "usd": 0.00012825}
+{"model": "gemma:none", "i": 143, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 142, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\n    \"expected yield from 10 kilograms of maize seed\"\n  ]\n}\n```", "usd": 0.0001175}
+{"model": "gemma:none", "i": 144, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001075}
+{"model": "gemma:none", "i": 145, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000104}
+{"model": "gemma:none", "i": 146, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000108}
+{"model": "gemma:none", "i": 147, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"[REDACTED]\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000107}
+{"model": "gemma:none", "i": 149, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010875}
+{"model": "gemma:none", "i": 148, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"Ithekahuno area\"\n  ]\n}\n```", "usd": 0.00010975}
+{"model": "gemma:none", "i": 126, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010875}
+{"model": "gemma:none", "i": 125, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010525}
+{"model": "gemma:none", "i": 128, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Mombasa\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.000114}
+{"model": "gemma:none", "i": 129, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"early\",\n    \"drought\"\n  ],\n  \"else\": [\n    \"Rugi region\"\n  ]\n}\n```", "usd": 0.0001185}

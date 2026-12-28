@@ -1,0 +1,75 @@
+== pairs by country (Kenya, Poland, the United Kingdom, all), in the words of study_pairs.py: both right, only the system, only the other design, neither
+   ragplace gemma 111: 95 15 0 1 | 48: 37 10 0 1 | 48: 40 6 1 1 | 207: 172 31 1 3
+   ragplace gptoss 111: 91 17 1 2 | 48: 27 18 1 2 | 48: 39 8 1 0 | 207: 157 43 3 4
+   ragplace llama 111: 89 18 3 1 | 48: 16 30 0 2 | 48: 20 26 1 1 | 207: 125 74 4 4
+   ragplace bielik 111: 89 17 3 2 | 48: 15 33 0 0 | 48: 18 22 4 4 | 207: 122 72 7 6
+   ragplace mistral 111: 90 17 2 2 | 48: 15 31 0 2 | 48: 21 26 0 1 | 207: 126 74 2 5
+   agent gemma-none 111: 96 14 0 1 | 48: 45 2 0 1 | 48: 45 1 2 0 | 207: 186 17 2 2
+== right answers, in the words of study_exact.py
+ragplace gemma n 207: right 173, right and as many varieties as the rule names 146, exactly the varieties of the rule 8 | kenya 5/111 poland 0/48 uk 3/48 | no name 8 | right by country kenya 95 poland 37 uk 41
+ragplace gptoss n 207: right 160, right and as many varieties as the rule names 144, exactly the varieties of the rule 8 | kenya 5/111 poland 0/48 uk 3/48 | no name 2 | right by country kenya 92 poland 28 uk 40
+ragplace llama n 207: right 129, right and as many varieties as the rule names 128, exactly the varieties of the rule 4 | kenya 4/111 poland 0/48 uk 0/48 | no name 0 | right by country kenya 92 poland 16 uk 21
+ragplace bielik n 207: right 129, right and as many varieties as the rule names 123, exactly the varieties of the rule 0 | kenya 0/111 poland 0/48 uk 0/48 | no name 2 | right by country kenya 92 poland 15 uk 22
+ragplace mistral n 207: right 128, right and as many varieties as the rule names 120, exactly the varieties of the rule 3 | kenya 3/111 poland 0/48 uk 0/48 | no name 0 | right by country kenya 92 poland 15 uk 21
+agent-none gemma n 207: right 188, right and as many varieties as the rule names 186, exactly the varieties of the rule 68 | kenya 13/111 poland 24/48 uk 31/48 | no name 5 | right by country kenya 96 poland 45 uk 47
+== what the search inside the place finds among its ten rows, in the words of study_pairs.py
+   kenya              111 questions, 110 with an answer | at least one 106, three 94, all of the program 16 | mean 8.5 of ten | right answers with at least one found 463 of 530, with three found 458 of 470, none found 0 of 25
+   poland             48 questions, 48 with an answer | at least one 39, three 23, all of the program 0 | mean 4.3 of ten | right answers with at least one found 111 of 195, with three found 89 of 115, none found 0 of 45
+   uk                 48 questions, 48 with an answer | at least one 44, three 38, all of the program 3 | mean 6.2 of ten | right answers with at least one found 145 of 220, with three found 135 of 190, none found 0 of 20
+   kenya+poland+uk    207 questions, 206 with an answer | at least one 189, three 155, all of the program 19 | mean 7.0 of ten | right answers with at least one found 719 of 945, with three found 682 of 775, none found 0 of 90
+== seconds for an answer, median and nine in ten; USD for 1,000; only the questions that were asked again (the search inside the place: Kenya and the United Kingdom)
+   ragplace gemma n 159: 35.9 76.4 | 1.46
+   ragplace gptoss n 159: 14.8 20.3 | 0.93
+   ragplace llama n 159: 2.2 2.7 | 0.44
+   ragplace bielik n 159: 0.6 0.7 | 0.29
+   ragplace mistral n 159: 3.8 6.6 | 0.22
+   agent-none gemma n 207: 3.4 5.5 | 0.53 | calls 2.3
+== stability between the five open models and cost: right answers lowest to highest, right with all five, pairs with the same set, all five the same | USD for 1,000 questions and for 1,000 right answers, median seconds, by model
+   memory    right 1 to 22 (0.5% to 10.6%), all five 0 | same 0 of 2070 (0.0%), all five the same 0, sets for a question 5.00
+            USD for 1,000 questions {'gemma': 0.3, 'gptoss': 0.24, 'llama': 0.05, 'bielik': 0.03, 'mistral': 0.02} mean 0.13 | for 1,000 right answers {'gemma': 2.87, 'gptoss': 9.87, 'llama': 1.36, 'bielik': 6.94, 'mistral': 0.45} | seconds {'gemma': 10.4, 'gptoss': 4.5, 'llama': 1.1, 'bielik': 0.6, 'mistral': 2.7}
+   rag       right 50 to 153 (24.2% to 73.9%), all five 41 | same 308 of 2070 (14.9%), all five the same 2, sets for a question 3.76
+            USD for 1,000 questions {'gemma': 1.56, 'gptoss': 1.02, 'llama': 0.5, 'bielik': 0.33, 'mistral': 0.24} mean 0.73 | for 1,000 right answers {'gemma': 2.11, 'gptoss': 1.5, 'llama': 1.92, 'bielik': 1.27, 'mistral': 0.99} | seconds {'gemma': 31.2, 'gptoss': 16.9, 'llama': 3.0, 'bielik': 0.8, 'mistral': 3.1}
+   ragplace  right 128 to 173 (61.8% to 83.6%), all five 119 | same 361 of 2070 (17.4%), all five the same 1, sets for a question 3.66
+            USD for 1,000 questions {'gemma': 1.46, 'gptoss': 1.0, 'llama': 0.45, 'bielik': 0.3, 'mistral': 0.21} mean 0.68 | for 1,000 right answers {'gemma': 1.74, 'gptoss': 1.3, 'llama': 0.71, 'bielik': 0.48, 'mistral': 0.35} | seconds {'gemma': 35.6, 'gptoss': 16.0, 'llama': 2.3, 'bielik': 0.6, 'mistral': 3.5}
+   agent     right 34 to 199 (16.4% to 96.1%), all five 6 | same 196 of 2070 (9.5%), all five the same 0, sets for a question 4.07
+            USD for 1,000 questions {'gemma': 1.98, 'gptoss': 1.89, 'llama': 2.82, 'bielik': 1.35, 'mistral': 0.82} mean 1.77 | for 1,000 right answers {'gemma': 2.06, 'gptoss': 2.3, 'llama': 4.79, 'bielik': 8.23, 'mistral': 1.67} | seconds {'gemma': 41.2, 'gptoss': 27.3, 'llama': 22.0, 'bielik': 9.2, 'mistral': 10.5}
+   system    right 194 to 203 (93.7% to 98.1%), all five 180 | same 1719 of 2070 (83.0%), all five the same 142, sets for a question 1.38
+            USD for 1,000 questions {'gemma': 0.33, 'gptoss': 0.97, 'llama': 0.42, 'bielik': 0.31, 'mistral': 0.31} mean 0.47 | for 1,000 right answers {'gemma': 0.33, 'gptoss': 1.0, 'llama': 0.43, 'bielik': 0.33, 'mistral': 0.32} | seconds {'gemma': 3.0, 'gptoss': 15.3, 'llama': 7.5, 'bielik': 3.4, 'mistral': 8.1}
+   calls for a question, rag: {'gemma': 1, 'gptoss': 1, 'llama': 1, 'bielik': 1, 'mistral': 1}
+   calls for a question, ragplace: {'gemma': 1, 'gptoss': 1, 'llama': 1, 'bielik': 1, 'mistral': 1}
+   calls for a question, agent: {'gemma': 2.31, 'gptoss': 2.39, 'llama': 4.17, 'bielik': 4.2, 'mistral': 3.35}
+   calls for a question, system: {'gemma': 2.1, 'gptoss': 2.34, 'llama': 2.07, 'bielik': 2.24, 'mistral': 2.51}
+   by country: pairs with the same set, right answers lowest to highest, right with all five
+      rag       kenya 169 of 1110 (15%), 14 to 76 of 111, 8 | poland 45 of 480 (9%), 15 to 37 of 48, 14 | uk 94 of 480 (20%), 20 to 41 of 48, 19 | poland+uk 139 of 960 (14%), 35 to 77 of 96, 33
+      ragplace  kenya 233 of 1110 (21%), 92 to 95 of 111, 87 | poland 45 of 480 (9%), 15 to 37 of 48, 14 | uk 83 of 480 (17%), 21 to 41 of 48, 18 | poland+uk 128 of 960 (13%), 36 to 78 of 96, 32
+      agent     kenya 113 of 1110 (10%), 18 to 105 of 111, 4 | poland 14 of 480 (3%), 6 to 46 of 48, 1 | uk 69 of 480 (14%), 1 to 48 of 48, 1 | poland+uk 83 of 960 (9%), 16 to 94 of 96, 2
+      system    kenya 1011 of 1110 (91%), 106 to 110 of 111, 101 | poland 322 of 480 (67%), 45 to 48 of 48, 42 | uk 386 of 480 (80%), 40 to 47 of 48, 37 | poland+uk 708 of 960 (74%), 88 to 93 of 96, 79
+== gain of the named varieties at the harvest of 2026 over the mean of the list, t/ha; a name that is not on the list counts as zero, as in study_tables.py
+   memory     poland -0.006 to +0.013 | {'gemma': 0.0, 'gptoss': 0.0, 'llama': 0.0, 'bielik': 0.013, 'mistral': -0.006}
+   memory     uk     -0.136 to +0.000 | {'gemma': -0.06, 'gptoss': -0.004, 'llama': -0.039, 'bielik': 0.0, 'mistral': -0.136}
+   rag        poland +0.054 to +0.113 | {'gemma': 0.106, 'gptoss': 0.074, 'llama': 0.113, 'bielik': 0.054, 'mistral': 0.065}
+   rag        uk     +0.123 to +0.188 | {'gemma': 0.127, 'gptoss': 0.123, 'llama': 0.188, 'bielik': 0.171, 'mistral': 0.137}
+   ragplace   poland +0.054 to +0.113 | {'gemma': 0.106, 'gptoss': 0.074, 'llama': 0.113, 'bielik': 0.054, 'mistral': 0.065}
+   ragplace   uk     +0.124 to +0.178 | {'gemma': 0.14, 'gptoss': 0.124, 'llama': 0.178, 'bielik': 0.175, 'mistral': 0.144}
+   agent      poland -0.060 to +0.129 | {'gemma': 0.103, 'gptoss': 0.047, 'llama': 0.129, 'bielik': -0.06, 'mistral': 0.027}
+   agent      uk     +0.041 to +0.199 | {'gemma': 0.199, 'gptoss': 0.17, 'llama': 0.041, 'bielik': 0.116, 'mistral': 0.051}
+   agent-none poland +0.113 to +0.113 | {'gemma': 0.113}
+   agent-none uk     +0.168 to +0.168 | {'gemma': 0.168}
+   system     poland +0.075 to +0.165 | {'gemma': 0.157, 'gptoss': 0.165, 'llama': 0.118, 'bielik': 0.1, 'mistral': 0.075}
+   system     uk     +0.188 to +0.214 | {'gemma': 0.214, 'gptoss': 0.2, 'llama': 0.196, 'bielik': 0.202, 'mistral': 0.188}
+== GPT on the 104 questions of both designs: agent right 99, 3.71 USD for 1,000, median 5.5 s | system right 99, 2.36 USD for 1,000, median 4.6 s | same set 65
+   agent with Gemma without long reasoning: 0.53 USD for 1,000, median 3.4 s, nine in ten 5.5 s, calls 2.3, tokens are not stored; with reasoning 1.98 USD, 41.2 s
+   the system on the same 207 questions: {'gemma': (0.33, 3.0), 'gptoss': (0.97, 15.3), 'llama': (0.42, 7.5), 'bielik': (0.31, 3.4), 'mistral': (0.31, 8.1)}
+   the log: 3617 answers for 0.95 USD
+== the first and the revised version on the same 148 new questions
+   first    questions 148: requirements right 145, kind right 148, level right 148, all three 145 | missed 3, added 0 | wrote 140, first text accepted 126, by {'model': 140, 'program': 8}
+   revised  questions 148: requirements right 145, kind right 148, level right 148, all three 145 | missed 3, added 0 | wrote 139, first text accepted 104, by {'model': 135, 'program': 9, 'template': 4}
+   needs: both 143, only the first 2, only the revised 2, neither 1 | p 1.0000
+   all: both 143, only the first 2, only the revised 2, neither 1 | p 1.0000
+   by country (first right, revised right): {('kenya', True, True): 100, ('poland', True, True): 21, ('poland', False, False): 1, ('poland', True, False): 1, ('poland', False, True): 1, ('uk', True, True): 22, ('uk', True, False): 1, ('uk', False, True): 1}
+   the same varieties named in 142 | questions with a place that the revised version reports or corrects: 14
+      poland 1 | Jaka pszenica ozima do lubelskiego, jeśli w tym roku łan leżał od czerwca? Daję 200 kg azotu i pryskam trzy razy. | right [['lodging']] | first [] | revised []
+      poland 7 | Warmińsko-mazurskie. W lutym wypadło mi pół pola przez mróz. Chcę sprzedać do młyna. Jaka pszenica ozima? | right [['bread', 'frost']] | first ['bread', 'frost'] | revised ['bread']
+      poland 16 | Lubelskie, klasa E albo mocna A, pełna ochrona i nawożenie pod wysoki plon. Jaka pszenica ozima? | right [['bread']] | first [] | revised ['bread']
+      uk 1 | Norfolk. I sell to a flour mill. Which winter wheat should I sow? | right [['bread']] | first ['bread'] | revised []
+      uk 10 | Which winter wheat for Dorset? I drill on 10 September. | right [['early_sown']] | first [] | revised ['early_sown']

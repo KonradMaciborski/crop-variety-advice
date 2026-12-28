@@ -1,0 +1,290 @@
+{
+"0": {
+"rest": [
+"waterlog"
+]
+},
+"2": {
+"needs": [
+[
+"drought"
+]
+]
+},
+"8": {
+"needs": [
+[
+"early",
+"feed"
+]
+]
+},
+"9": {
+"needs": [
+[
+"pests"
+]
+]
+},
+"10": {
+"asks": [
+"choice",
+"other"
+]
+},
+"11": {
+"rest": [
+"time to plant"
+]
+},
+"14": {
+"rest": [
+"wet"
+]
+},
+"15": {
+"needs": [
+[
+"early"
+]
+]
+},
+"19": {
+"asks": [
+"choice",
+"variety"
+]
+},
+"20": {
+"rest": [
+"soil"
+]
+},
+"21": {
+"asks": [
+"choice",
+"other"
+]
+},
+"23": {
+"asks": [
+"choice",
+"variety"
+]
+},
+"24": {
+"needs": [
+[
+"pests"
+]
+]
+},
+"25": {
+"asks": [
+"other"
+]
+},
+"29": {
+"needs": [
+[
+"early"
+]
+]
+},
+"30": {
+"rest": [
+"practice"
+]
+},
+"31": {
+"needs": [
+[
+"feed"
+]
+]
+},
+"33": {
+"rest": [
+"time to plant"
+]
+},
+"35": {
+"asks": [
+"other"
+]
+},
+"36": {
+"needs": [
+[
+"early"
+]
+]
+},
+"41": {
+"rest": [
+"soil"
+]
+},
+"42": {
+"rest": [
+"time to plant"
+]
+},
+"43": {
+"asks": [
+"choice",
+"other"
+]
+},
+"44": {
+"asks": [
+"variety",
+"other"
+]
+},
+"45": {
+"needs": [
+[
+"feed"
+]
+]
+},
+"49": {
+"asks": [
+"choice",
+"other"
+]
+},
+"52": {
+"needs": [
+[
+"early",
+"feed"
+],
+[
+"feed"
+]
+]
+},
+"53": {
+"rest": [
+"low yielding"
+]
+},
+"54": {
+"needs": [
+[
+"early"
+]
+]
+},
+"55": {
+"needs": [
+[
+"drought"
+]
+]
+},
+"56": {
+"asks": [
+"choice",
+"variety",
+"other"
+]
+},
+"62": {
+"asks": [
+"choice",
+"other"
+]
+},
+"66": {
+"asks": [
+"other"
+]
+},
+"70": {
+"needs": [
+[
+"early"
+]
+]
+},
+"72": {
+"needs": [
+[
+"early"
+]
+]
+},
+"75": {
+"asks": [
+"other"
+]
+},
+"76": {
+"needs": [
+[
+"feed"
+]
+]
+},
+"78": {
+"needs": [
+[
+"early"
+]
+]
+},
+"79": {
+"needs": [
+[
+"early"
+]
+]
+},
+"82": {
+"needs": [
+[
+"early"
+]
+]
+},
+"85": {
+"asks": [
+"choice",
+"variety"
+],
+"needs": [
+[
+"feed"
+],
+[]
+],
+"rest": [
+"stalk"
+]
+},
+"87": {
+"rest": [
+"time to plant"
+]
+},
+"92": {
+"needs": [
+[
+"drought"
+]
+]
+},
+"96": {
+"rest": [
+"time to plant"
+]
+},
+"97": {
+"rest": [
+"time to plant"
+]
+}
+}

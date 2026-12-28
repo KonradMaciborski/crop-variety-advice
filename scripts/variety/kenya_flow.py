@@ -1,0 +1,31 @@
+# From the log to the counts in the article: how many answers and different questions there are, how many can be checked on either side, and why the rest cannot. Service and system also on the questions that can be checked on both sides, with the first variety only, by the level of the place, with original and widened ranges, and with a limit of 80% in place of 50%.
+# usage: kenya_flow.py [fields]   fields: heights weighted by cropland in place of people. No calls to a model
+import collections, functools, json, re, statistics as st, sys
+from pathlib import Path
+ARG = sys.argv[1:]; sys.argv = ["x"]; sys.path.insert(0, str(Path(__file__).parent)); import duckdb, kenya_wards, study as T; S, kb = T.S, T.kb
+K, R = S.kenyan_list(); Y = {v["name"]: v for v in K}; ALL = kb.kenya(); W = kenya_wards.Reader("fields") if "fields" in ARG else R; share = functools.lru_cache(None)(W.share); plain = lambda q: re.sub(r"\W+", " ", q.lower()).strip()
+db = duckdb.connect(); db.execute("SET memory_limit='2GB'; SET threads=4"); F = "read_parquet('data/raw/farmerchat.parquet')"; MAIZE = r"user_country = 'Kenya' and lower(coalesce(asset_name,'')) in ('corn (maize)','maize') and regexp_matches(lower(query), '\b(variet\w*|varities|varity|hybrids?|seeds?)\b')"
+Z = db.execute(f"select query, user_geo_level2, response, query_year_month from {F} where {MAIZE}").fetchall(); place = functools.lru_cache(None)(R.place); n = collections.Counter(); U, V, N, months = {}, {}, set(), {}
+for q, g, a, ym in Z:
+    p = place(q, g); n["answers"] += 1; n["place known"] += bool(p)
+    if not p: continue
+    k = (plain(q), p); N.add(k); v = kb.named(a, ALL); n["a listed variety"] += bool(v); months.setdefault(k, []).append(ym)
+    if v: U[k] = (p, v, a)      # every different question whose answer names a variety of the list, the last answer is kept
+L = {(plain(r["question"]), place(r["question"], r["known"])): r for r in map(json.loads, open(T.OUT / "log_answers.jsonl", encoding="utf8"))}
+print(dict(n), "| different questions with a known place", len(N), "| with a listed variety in the answer", len(U), "| run through the system", len(L), "in both", len(set(U) & set(L)), "| the same text in more than one place:", sum(c > 1 for c in collections.Counter(k[0] for k in U).values()), "texts | records per kept question", round(sum(len(months[k]) for k in U) / len(U), 2))
+print("months of the kept questions: before February 2025", sum(max(months[k]) < "2025-02" for k in U), "February 2025", sum(max(months[k]) == "2025-02" for k in U), "later", sum(max(months[k]) > "2025-02" for k in U))
+why = collections.Counter()
+for k, (p, v, a) in U.items(): why["service: " + ("range" if any(r["alt"] for r in v) else "names a variety, the list gives no range in metres")] += 1
+for k, r in L.items(): w = [Y[x] for x in r.get("picks") or []] if r["asks"] != "other" else []; why["system: " + ("range" if any(x["alt"] for x in w) else "question not about a choice, no variety named" if r["asks"] == "other" else "no variety on the list suits most of the place" if not w else "names varieties, the list gives no range in metres")] += 1; why["system, by kind: " + r["asks"] + (" with varieties" if w else " without")] += 1
+print("why a question can be checked or not:", dict(why))
+sides = lambda k: ([r for r in U[k][1] if r["alt"]], [Y[x] for x in (L[k].get("picks") or []) if Y[x]["alt"]] if L[k]["asks"] != "other" else []); B = [k for k in U if k in L and all(sides(k))]
+def bad(k, side, limit=.5, t=100, first=False): v = sides(k)[side]; v = v[:1] if first else v; return any(share(k[1], r["alt"][0] - t, r["alt"][1] + t) < limit for r in v)
+one = {side: [k for k in (U if side == 0 else L) if k in U and k in L and sides(k)[side]] for side in (0, 1)}
+def line(lab, X, **o): print(f"{lab:58s} service {sum(bad(k, 0, **o) for k in X):5d} of {len(X)} ({sum(bad(k, 0, **o) for k in X) / len(X):.1%}) | system {sum(bad(k, 1, **o) for k in X):5d} ({sum(bad(k, 1, **o) for k in X) / len(X):.1%})")
+print("questions that can be checked for the service", len(one[0]), "for the system", len(one[1]), "for both", len(B))
+for lab, X in (("both sides", B), ("both, only the county known", [k for k in B if k[1][0] == 1]), ("both, ward or sub-county named", [k for k in B if k[1][0] > 1])):
+    for t in (0, 100): line(f"{lab}, ranges widened by {t} m, limit 50%", X, t=t)
+line("both sides, the first variety with a range only", B, first=True); line("both sides, original ranges, limit 80%", B, limit=.8, t=0); line("both sides, widened by 100 m, limit 80%", B, limit=.8); line("both sides, fails for more than nine in ten", B, limit=.1)
+print("own side, limit 50%, widened:", *(f"{s}: {sum(bad(k, i) for k in one[i])} of {len(one[i])}" for i, s in ((0, "service"), (1, "system"))), "| original ranges:", *(f"{s}: {sum(bad(k, i, t=0) for k in one[i])}" for i, s in ((0, "service"), (1, "system"))))
+print("every named variety fails (service), both sides:", sum(all(share(k[1], r["alt"][0] - 100, r["alt"][1] + 100) < .5 for r in sides(k)[0]) for k in B)); m = [len(sides(k)[0]) for k in B]; print("varieties with a range per question, service", round(st.mean(m), 2), "system", round(st.mean(len(sides(k)[1]) for k in B), 2)); print("share of named varieties that fail: service", sum(share(k[1], r["alt"][0] - 100, r["alt"][1] + 100) < .5 for k in B for r in sides(k)[0]), "of", sum(m))
+low = collections.Counter(); [low.update([("answers that name varieties whose range holds for less than 80%, for at least half", bool(r.get("part")) if False else any((share(k[1], *Y[x]["alt"]) < .8) if Y[x]["alt"] else False for x in r["picks"]))]) for k, r in L.items() if r["asks"] != "other" and r.get("picks")]; print(dict(low)); w = [x for r in L.values() if r["asks"] != "other" for x in r.get("picks") or []]; print("names without a range in metres in the answers of the system:", sum(not Y[x]["alt"] for x in w), "of", len(w)); C = collections.Counter(w); top = [x for x, c in C.most_common(3)]; P = [r for r in L.values() if r["asks"] != "other" and r.get("picks")]; print("the three most named:", C.most_common(3), "at least one of them in", sum(any(x in top for x in r["picks"]) for r in P), "only them in", sum(set(r["picks"]) <= set(top) for r in P), "of", len(P))

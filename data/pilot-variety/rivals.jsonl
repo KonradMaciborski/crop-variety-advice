@@ -1,0 +1,649 @@
+{"model": "llama", "cond": "alone", "q": 6, "text": "Bogatka\nHewo\nTybalt", "usd": 7.039999999999999e-05}
+{"model": "llama", "cond": "alone", "q": 12, "text": "Bogatka\nMieszko\nHewo", "usd": 6.934999999999999e-05}
+{"model": "llama", "cond": "alone", "q": 3, "text": "Bogdan\nHewello\nTybalt", "usd": 6.975e-05}
+{"model": "llama", "cond": "alone", "q": 16, "text": "Bogatka\nHewo\nTybalt", "usd": 7.390000000000001e-05}
+{"model": "llama", "cond": "alone", "q": 19, "text": "Bogatka\nHewale\nSławka", "usd": 6.515e-05}
+{"model": "llama", "cond": "alone", "q": 11, "text": "Bogdan\nKWS Dacanto\nHewel", "usd": 6.929999999999999e-05}
+{"model": "llama", "cond": "alone", "q": 18, "text": "Bogwoda\nHewale\nTybalt", "usd": 7.285e-05}
+{"model": "llama", "cond": "alone", "q": 7, "text": "Bogatka\nHewo\nTybalt", "usd": 6.619999999999998e-05}
+{"model": "llama", "cond": "alone", "q": 14, "text": "Bogatka\nHewo\nTybalt", "usd": 7.075e-05}
+{"model": "llama", "cond": "alone", "q": 15, "text": "Bogatka\nHewo\nTybalt", "usd": 6.969999999999999e-05}
+{"model": "llama", "cond": "alone", "q": 5, "text": "KWS Dawril\nHystrix\nTybalt", "usd": 7.46e-05}
+{"model": "llama", "cond": "alone", "q": 8, "text": "Bogatka\nHewo\nTybalt", "usd": 6.969999999999999e-05}
+{"model": "llama", "cond": "alone", "q": 17, "text": "Bogdan\nKWS Dacota\nHewale", "usd": 6.894999999999998e-05}
+{"model": "llama", "cond": "alone", "q": 0, "text": "Bogatka\nKWS Fidelio\nHewo", "usd": 7.309999999999999e-05}
+{"model": "llama", "cond": "alone", "q": 10, "text": "Bogdan\nKWS Dacanto\nHewel", "usd": 7.489999999999999e-05}
+{"model": "llama", "cond": "alone", "q": 1, "text": "Bogdan\nKWS Dacota\nHewo", "usd": 6.894999999999998e-05}
+{"model": "llama", "cond": "alone", "q": 4, "text": "Bogatka\nKWS Dacota\nHystrix", "usd": 7.240000000000001e-05}
+{"model": "llama", "cond": "alone", "q": 9, "text": "Bogatka\nHewo\nKWS Dacota", "usd": 7.17e-05}
+{"model": "llama", "cond": "alone", "q": 13, "text": "Bogatka\nHewo\nKWS Dacanto", "usd": 7.205e-05}
+{"model": "llama", "cond": "alone", "q": 2, "text": "Maksymus\nHewale\nKWS Dacanto", "usd": 6.75e-05}
+{"model": "llama", "cond": "list", "q": 1, "text": "Euforia\nOpoka\nKnut", "usd": 9.404999999999998e-05}
+{"model": "llama", "cond": "list", "q": 0, "text": "Euforia\nRGT Provision\nLG Keramik", "usd": 0.0001041}
+{"model": "llama", "cond": "list", "q": 9, "text": "Revolver\nEssa\nArevus", "usd": 9.504999999999999e-05}
+{"model": "llama", "cond": "alone", "q": 20, "text": "Bogatka\nKWS Dacota\nTybalt", "usd": 6.505e-05}
+{"model": "llama", "cond": "alone", "q": 22, "text": "Bogatka\nHewale\nTybalt", "usd": 6.445000000000001e-05}
+{"model": "llama", "cond": "list", "q": 4, "text": "Euforia\nKnut\nBosporus", "usd": 0.000102}
+{"model": "llama", "cond": "alone", "q": 21, "text": "Bogatka\nKWS Ozon\nHewo", "usd": 6.825e-05}
+{"model": "llama", "cond": "list", "q": 8, "text": "Euforia\nPallas\nKWS Lirum", "usd": 0.00010264999999999999}
+{"model": "llama", "cond": "alone", "q": 23, "text": "Maverick\nHystrix\nKWS Dacanto", "usd": 6.825e-05}
+{"model": "llama", "cond": "list", "q": 13, "text": "Asory\nRevolver\nBulldozer", "usd": 0.00010719999999999999}
+{"model": "llama", "cond": "list", "q": 11, "text": "RGT Kilimanjaro\nRGT Provision\nKnut", "usd": 9.729999999999998e-05}
+{"model": "llama", "cond": "list", "q": 5, "text": "Euforia\nRGT Bilanz\nBulldozer", "usd": 0.00010849999999999998}
+{"model": "llama", "cond": "list", "q": 6, "text": "RGT Technik\nRevolver\nBulldozer", "usd": 9.834999999999999e-05}
+{"model": "llama", "cond": "list", "q": 12, "text": "RGT Diplom\nKnut\nSymetria", "usd": 9.635e-05}
+{"model": "llama", "cond": "list", "q": 14, "text": "RGT Diplom\nBulldozer\nPlejada", "usd": 0.00010214999999999999}
+{"model": "llama", "cond": "list", "q": 15, "text": "RGT Kilimanjaro\nRGT Specialist\nHyvega", "usd": 0.00010109999999999999}
+{"model": "llama", "cond": "list", "q": 2, "text": "Kariatyda\nRGT Bilanz\nBulldozer", "usd": 9.965000000000001e-05}
+{"model": "llama", "cond": "list", "q": 7, "text": "RGT Kilimanjaro\nKWS Lirum\nEssa", "usd": 0.00010245}
+{"model": "llama", "cond": "list", "q": 3, "text": "RGT Kilimanjaro\nRevolver\nBulldozer", "usd": 0.00010315}
+{"model": "llama", "cond": "list", "q": 10, "text": "RGT Kilimanjaro\nLinus\nBłyskawica", "usd": 9.994999999999999e-05}
+{"model": "mistral", "cond": "alone", "q": 7, "text": "1. **Patras**\n2. **RGT Vokial**\n3. **LG Initial**", "usd": 3.18e-05}
+{"model": "llama", "cond": "list", "q": 16, "text": "Kariatyda\nRGT Bilanz\nVenecja", "usd": 0.00010604999999999999}
+{"model": "llama", "cond": "table", "q": 0, "text": "Alegoria\nEmocja\nKaprun", "usd": 0.0012023499999999998}
+{"model": "llama", "cond": "list", "q": 18, "text": "Euforia\nOpoka\nKnut", "usd": 9.86e-05}
+{"model": "llama", "cond": "list", "q": 23, "text": "Linus\nPallas\nSymetria", "usd": 9.925e-05}
+{"model": "llama", "cond": "table", "q": 5, "text": "Asory\nKaprun\nLinus", "usd": 0.00120385}
+{"model": "llama", "cond": "table", "q": 3, "text": "Alabama\nKWS Donovan\nVanilia", "usd": 0.0011989999999999998}
+{"model": "llama", "cond": "table", "q": 2, "text": "Emocja\nKnut\nSU Marathon", "usd": 0.0011954499999999998}
+{"model": "llama", "cond": "table", "q": 7, "text": "Emocja\nKnut\nRevolver", "usd": 0.0011954499999999998}
+{"model": "llama", "cond": "table", "q": 6, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012002999999999998}
+{"model": "llama", "cond": "list", "q": 17, "text": "RGT Provision\nKWS Lirum\nBulldozer", "usd": 0.00010384999999999999}
+{"model": "llama", "cond": "list", "q": 22, "text": "RGT Kilimanjaro\nRevolver\nKWS Lirum", "usd": 0.00010070000000000001}
+{"model": "llama", "cond": "table", "q": 1, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0011982}
+{"model": "llama", "cond": "table", "q": 9, "text": "Alabama\nEssa\nKWS Lirum", "usd": 0.0012002999999999998}
+{"model": "llama", "cond": "list", "q": 21, "text": "RGT Technik\nBulldozer\nRGT Bilanz", "usd": 9.685e-05}
+{"model": "llama", "cond": "table", "q": 4, "text": "Alabama\nEssa\nKWS Lirum", "usd": 0.001201}
+{"model": "llama", "cond": "list", "q": 20, "text": "Euforia\nRGT Kilimanjaro\nRGT Diplom", "usd": 9.829999999999999e-05}
+{"model": "llama", "cond": "table", "q": 8, "text": "Alegoria\nEmocja\nVanilia", "usd": 0.0011995999999999999}
+{"model": "llama", "cond": "table", "q": 11, "text": "Alabama\nEssa\nKaprun", "usd": 0.0011972499999999997}
+{"model": "llama", "cond": "list", "q": 19, "text": "RGT Kilimanjaro\nRevolver\nPlejada", "usd": 9.659999999999999e-05}
+{"model": "llama", "cond": "table", "q": 10, "text": "Alegoria\nEmocja\nKaprun", "usd": 0.0012048}
+{"model": "mistral", "cond": "alone", "q": 6, "text": "1. **Bamberka**\n2. **RGT Sacramento**\n3. **LG Mondio**", "usd": 3.3400000000000005e-05}
+{"model": "mistral", "cond": "alone", "q": 1, "text": "Bystra\n\nOstka\n\nSzeląg", "usd": 2.76e-05}
+{"model": "mistral", "cond": "alone", "q": 2, "text": "Klaus,\nPatron,\nWileja.", "usd": 2.6600000000000003e-05}
+{"model": "mistral", "cond": "alone", "q": 3, "text": "SY Waluta\nLG Rebell\nKWS Loft", "usd": 2.875e-05}
+{"model": "mistral", "cond": "alone", "q": 0, "text": "Patras\nFilon\nRGT Kilimandjaro", "usd": 2.9e-05}
+{"model": "llama", "cond": "table", "q": 12, "text": "Alabama\nEssa\nKnut", "usd": 0.0011972999999999999}
+{"model": "llama", "cond": "table", "q": 18, "text": "Alabama\nEssa\nKaprun", "usd": 0.0012014499999999997}
+{"model": "llama", "cond": "rule", "q": 2, "text": "Emocja\nVanilia\nQueens", "usd": 0.0012409499999999998}
+{"model": "llama", "cond": "table", "q": 19, "text": "Revolver\nRGT Specialist\nSU Marathon", "usd": 0.0011943999999999998}
+{"model": "llama", "cond": "rule", "q": 7, "text": "Emocja\nVanilia\nQueens", "usd": 0.0012409499999999998}
+{"model": "llama", "cond": "table", "q": 22, "text": "Emocja\nKaprun\nSova", "usd": 0.0011943499999999998}
+{"model": "llama", "cond": "table", "q": 17, "text": "Plejada\nIntuicja\nKaprun", "usd": 0.0011995}
+{"model": "llama", "cond": "table", "q": 16, "text": "Alegoria\nEmocja\nKaprun", "usd": 0.00120445}
+{"model": "llama", "cond": "table", "q": 13, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012006500000000002}
+{"model": "llama", "cond": "table", "q": 15, "text": "Alegoria\nEmocja\nVanilia", "usd": 0.0011995999999999999}
+{"model": "llama", "cond": "table", "q": 23, "text": "Alegoria\nKaprun\nPallas", "usd": 0.0011975}
+{"model": "llama", "cond": "table", "q": 20, "text": "Emocja\nKaprun\nVanilia", "usd": 0.00119365}
+{"model": "llama", "cond": "rule", "q": 3, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012458}
+{"model": "llama", "cond": "rule", "q": 1, "text": "Emocja\nVanilia\nKaprun", "usd": 0.0012437000000000001}
+{"model": "llama", "cond": "rule", "q": 0, "text": "Alegoria\nEmocja\nKaprun", "usd": 0.00124785}
+{"model": "llama", "cond": "rule", "q": 5, "text": "Emocja\nKaprun\nVanilia", "usd": 0.00125}
+{"model": "llama", "cond": "rule", "q": 4, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012465}
+{"model": "llama", "cond": "rule", "q": 6, "text": "Emocja\nVanilia\nKaprun", "usd": 0.0012458}
+{"model": "llama", "cond": "table", "q": 14, "text": "Kaprun\nRGT Kilimanjaro\nVanilia", "usd": 0.0012025999999999998}
+{"model": "llama", "cond": "table", "q": 21, "text": "Plejada\nRiposta\nBulldozer", "usd": 0.00119945}
+{"model": "llama", "cond": "rule", "q": 8, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012450999999999999}
+{"model": "llama", "cond": "rule", "q": 9, "text": "Emocja\nVanilia\nKaprun", "usd": 0.0012458}
+{"model": "llama", "cond": "rule", "q": 10, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012496500000000002}
+{"model": "llama", "cond": "rule", "q": 11, "text": "Emocja\nVanilia\nKaprun", "usd": 0.00124405}
+{"model": "llama", "cond": "rule", "q": 12, "text": "Emocja\nVanilia\nKaprun", "usd": 0.00124475}
+{"model": "llama", "cond": "rule", "q": 15, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012450999999999999}
+{"model": "llama", "cond": "rule", "q": 14, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012461500000000001}
+{"model": "llama", "cond": "rule", "q": 13, "text": "Emocja\nVanilia\nKaprun", "usd": 0.0012461500000000001}
+{"model": "mistral", "cond": "alone", "q": 12, "text": "KWS Zuzanna\nAttraktion\nMandaryna", "usd": 2.94e-05}
+{"model": "mistral", "cond": "alone", "q": 5, "text": "KWS Lochow\nRGT Sacramento\nLG Initialis", "usd": 3.025e-05}
+{"model": "llama", "cond": "rule", "q": 21, "text": "Emocja\nKaprun\nVanilia", "usd": 0.001243}
+{"model": "llama", "cond": "rule", "q": 22, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012398499999999998}
+{"model": "llama", "cond": "rule", "q": 19, "text": "Emocja\nVanilia\nKaprun", "usd": 0.00124055}
+{"model": "mistral", "cond": "alone", "q": 9, "text": "Mulan\nSobra\nPatrikus", "usd": 2.65e-05}
+{"model": "mistral", "cond": "alone", "q": 4, "text": "KWS Rising\nKWS Lumaco\nLG Initial", "usd": 2.775e-05}
+{"model": "llama", "cond": "rule", "q": 23, "text": "Alegoria\nEmocja\nVanilia", "usd": 0.001243}
+{"model": "llama", "cond": "rule", "q": 20, "text": "Emocja\nKaprun\nVanilia", "usd": 0.00123915}
+{"model": "mistral", "cond": "alone", "q": 19, "text": "Bystra\nPlatin\nLG Character", "usd": 2.5e-05}
+{"model": "mistral", "cond": "alone", "q": 10, "text": "SY Galileoo\nLG Dotter\nRGT KWS Reform", "usd": 3.0350000000000002e-05}
+{"model": "llama", "cond": "parse", "q": 7, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"septoria\", \"lodging\"]}", "usd": 0.0001381}
+{"model": "llama", "cond": "parse", "q": 9, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"brown_rust\"]}", "usd": 0.0001423}
+{"model": "llama", "cond": "parse", "q": 1, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"lodging\"]}", "usd": 0.00013890000000000002}
+{"model": "llama", "cond": "parse", "q": 3, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"early\", \"brown_rust\"]}", "usd": 0.00014164999999999997}
+{"model": "llama", "cond": "parse", "q": 2, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"yellow_rust\", \"lodging\"]}", "usd": 0.0001381}
+{"model": "llama", "cond": "parse", "q": 0, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"bread\", \"sprouting\"]}", "usd": 0.000145}
+{"model": "mistral", "cond": "alone", "q": 11, "text": "MHR Kalisto\nHusky\nLG Virgil", "usd": 2.76e-05}
+{"model": "mistral", "cond": "alone", "q": 18, "text": "KWS Lochow\nFormacja\nPatras", "usd": 2.78e-05}
+{"model": "mistral", "cond": "alone", "q": 16, "text": "KWS Alexander\nLG Initial\nRGT Cesario", "usd": 2.9400000000000003e-05}
+{"model": "mistral", "cond": "alone", "q": 13, "text": "• Smuga CL\n• Meldua\n• RGT Kilimanjaro", "usd": 3.045e-05}
+{"model": "mistral", "cond": "alone", "q": 8, "text": "1. Arkadia\n2. Meloman\n3. RGT Kilimanjaro", "usd": 3.175e-05}
+{"model": "llama", "cond": "rule", "q": 18, "text": "Emocja\nKaprun\nVanilia", "usd": 0.00124825}
+{"model": "llama", "cond": "rule", "q": 16, "text": "Emocja\nKaprun\nVanilia", "usd": 0.0012492999999999998}
+{"model": "mistral", "cond": "alone", "q": 17, "text": "1. RGT Depot\n2. SU Midnight\n3. Patras", "usd": 2.9350000000000002e-05}
+{"model": "mistral", "cond": "alone", "q": 15, "text": "Mulan\nAtira\nRGT Reform", "usd": 2.705e-05}
+{"model": "llama", "cond": "parse", "q": 15, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"septoria\"]}", "usd": 0.00014094999999999998}
+{"model": "mistral", "cond": "alone", "q": 14, "text": "Patrycjusz\nBelcanto\nLG Character", "usd": 2.8899999999999998e-05}
+{"model": "mistral", "cond": "alone", "q": 23, "text": "Alibi\nAttraktion\nRGTudio", "usd": 2.6300000000000002e-05}
+{"model": "mistral", "cond": "alone", "q": 21, "text": "KWS Lochow\nRGT Reform\nPatras", "usd": 2.655e-05}
+{"model": "mistral", "cond": "alone", "q": 20, "text": "Tybalt\nLG Character\nSY Glorius", "usd": 2.48e-05}
+{"model": "mistral", "cond": "alone", "q": 22, "text": "LG Character\nPatras\nRGT Reform", "usd": 2.455e-05}
+{"model": "mistral", "cond": "list", "q": 0, "text": "Euforia\nOpoka\nVenecja", "usd": 4.1299999999999994e-05}
+{"model": "mistral", "cond": "list", "q": 1, "text": "Formacja\nRevolver\nSU Banatus", "usd": 3.8900000000000004e-05}
+{"model": "mistral", "cond": "list", "q": 8, "text": "Euforia\nRevolver\nKWS Lirum", "usd": 4.3100000000000004e-05}
+{"model": "mistral", "cond": "list", "q": 21, "text": "Euforia\nRevolver\nBłyskawica", "usd": 3.86e-05}
+{"model": "llama", "cond": "rule", "q": 17, "text": "Emocja\nVanilia\nKaprun", "usd": 0.0012437000000000001}
+{"model": "mistral", "cond": "list", "q": 11, "text": "Euforia\nRGT Kilimanjaro\nApostel", "usd": 4.0799999999999996e-05}
+{"model": "mistral", "cond": "list", "q": 12, "text": "Revolver\nKnut\nMHR Promienna", "usd": 3.8549999999999995e-05}
+{"model": "llama", "cond": "parse", "q": 5, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"acid\", \"early\"]}", "usd": 0.00014455000000000002}
+{"model": "llama", "cond": "parse", "q": 10, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"early\"]}", "usd": 0.00014419999999999998}
+{"model": "llama", "cond": "parse", "q": 6, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"brown_rust\"]}", "usd": 0.00014164999999999997}
+{"model": "llama", "cond": "parse", "q": 23, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"acid\", \"frost\", \"lodging\", \"septoria\"]}", "usd": 0.00014404999999999998}
+{"model": "llama", "cond": "parse", "q": 8, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"yellow_rust\"]}", "usd": 0.00014094999999999998}
+{"model": "llama", "cond": "parse", "q": 4, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"septoria\"]}", "usd": 0.000143}
+{"model": "llama", "cond": "parse", "q": 11, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"brown_rust\", \"septoria\"]}", "usd": 0.0001412}
+{"model": "llama", "cond": "parse", "q": 13, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"frost\"]}", "usd": 0.00014135}
+{"model": "llama", "cond": "parse", "q": 14, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"yellow_rust\", \"early\"]}", "usd": 0.000142}
+{"model": "llama", "cond": "parse", "q": 12, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"lodging\", \"brown_rust\"]}", "usd": 0.00014125}
+{"model": "llama", "cond": "parse", "q": 16, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"fusarium\"]}", "usd": 0.00014514999999999998}
+{"model": "llama", "cond": "parse", "q": 18, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"early\"]}", "usd": 0.00014345000000000002}
+{"model": "llama", "cond": "parse", "q": 17, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"frost\", \"lodging\"]}", "usd": 0.00013954999999999998}
+{"model": "llama", "cond": "parse", "q": 19, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"fusarium\", \"bread\", \"early\"]}", "usd": 0.00013835}
+{"model": "llama", "cond": "parse", "q": 21, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"early\", \"frost\", \"lodging\"]}", "usd": 0.00014079999999999998}
+{"model": "llama", "cond": "parse", "q": 22, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"sprouting\", \"bread\", \"early\"]}", "usd": 0.000137}
+{"model": "llama", "cond": "parse", "q": 20, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"frost\", \"lodging\", \"septoria\", \"fusarium\"]}", "usd": 0.00014345}
+{"model": "mistral", "cond": "list", "q": 13, "text": "SY Orofino\nChevignon\nLG Keramik", "usd": 4.255e-05}
+{"model": "mistral", "cond": "list", "q": 22, "text": "Euforia\nArevus\nRGT Kilimanjaro", "usd": 4.055e-05}
+{"model": "mistral", "cond": "list", "q": 14, "text": "Euforia\n\nRevolver\n\nLiberia", "usd": 4.025e-05}
+{"model": "mistral", "cond": "list", "q": 23, "text": "Euforia\nPallas\nKWS Lirum", "usd": 4.15e-05}
+{"model": "mistral", "cond": "list", "q": 2, "text": "Euforia\nRevolver\nRGT Bilanz", "usd": 4.06e-05}
+{"model": "mistral", "cond": "list", "q": 15, "text": "Opoka\nLiberia\nRGT Specialist", "usd": 3.895e-05}
+{"model": "mistral", "cond": "list", "q": 19, "text": "Chevignon\nRevolver\nSU Banatus", "usd": 3.8549999999999995e-05}
+{"model": "mistral", "cond": "list", "q": 16, "text": "Euforia\nKariatyda\nRevolver", "usd": 4.284999999999999e-05}
+{"model": "mistral", "cond": "list", "q": 3, "text": "Revolver\nSU Banatus\nBulldozer", "usd": 4.175e-05}
+{"model": "mistral", "cond": "list", "q": 7, "text": "Knut\nRevolver\nKWS Lirum", "usd": 4.12e-05}
+{"model": "mistral", "cond": "list", "q": 5, "text": "Syngenta Dubaj\nRevolver\nIskra", "usd": 4.4149999999999996e-05}
+{"model": "mistral", "cond": "table", "q": 1, "text": "Emocja\nRGT Furiosa\nVanilia", "usd": 0.000648}
+{"model": "mistral", "cond": "list", "q": 4, "text": "Intuicja\nKnut\nOpoka", "usd": 4.0400000000000006e-05}
+{"model": "mistral", "cond": "list", "q": 20, "text": "Revolver\nLiberia\nElektra", "usd": 3.8150000000000006e-05}
+{"model": "mistral", "cond": "table", "q": 0, "text": "Formacja\nFuzja\nKWS Donovan", "usd": 0.0006477499999999999}
+{"model": "mistral", "cond": "list", "q": 6, "text": "Revolver\nRGT Bilanz\nBłyskawica", "usd": 4.05e-05}
+{"model": "mistral", "cond": "list", "q": 9, "text": "Euforia\nOpoka\nMedalistka", "usd": 3.84e-05}
+{"model": "mistral", "cond": "list", "q": 10, "text": "RGT Kilimanjaro\nLinus\nRevolver", "usd": 3.965e-05}
+{"model": "mistral", "cond": "table", "q": 2, "text": "Bestia\nKnut\nRevolver", "usd": 0.0006464499999999999}
+{"model": "mistral", "cond": "table", "q": 4, "text": "Oto trzy najlepsze odmiany do uprawy w Twoich warunkach (Warmińsko-mazurskie), z uwzględnieniem oszczędnego nawożenia, braku oprysków przeciwgrzybowych, niskiej zimotrwałości oraz wystąpienia septoriozy:\n\nMaxus\nPallas\nVenecja", "usd": 0.000685}
+{"model": "mistral", "cond": "list", "q": 17, "text": "Euforia\nOpoka\nArevus", "usd": 4e-05}
+{"model": "mistral", "cond": "table", "q": 5, "text": "Alabama\nAdrenalin\nRevolver", "usd": 0.0006495499999999999}
+{"model": "mistral", "cond": "table", "q": 6, "text": "RGT Furiosa\nEmocja\nAlegoria", "usd": 0.0006488499999999999}
+{"model": "mistral", "cond": "list", "q": 18, "text": "Revolver\nFormacja\nArevus", "usd": 3.91e-05}
+{"model": "mistral", "cond": "table", "q": 10, "text": "Alegoria\nEmocja\nEuforia", "usd": 0.00064965}
+{"model": "mistral", "cond": "table", "q": 7, "text": "Bestia\nEmocja\nIndiana", "usd": 0.00064615}
+{"model": "mistral", "cond": "table", "q": 8, "text": "KWS Espinum\nEmocja\nQueens", "usd": 0.0006483}
+{"model": "mistral", "cond": "table", "q": 9, "text": "Bestia\nLG Algebra\nKompetent", "usd": 0.0006469}
+{"model": "mistral", "cond": "table", "q": 3, "text": "Alabama\nBestia\nRGT Furiosa", "usd": 0.00064805}
+{"model": "mistral", "cond": "table", "q": 13, "text": "Alabama\nEuforia\nKnut", "usd": 0.0006464499999999999}
+{"model": "mistral", "cond": "table", "q": 14, "text": "Admont\nBataja\nKWS Donovan", "usd": 0.0006481999999999999}
+{"model": "mistral", "cond": "table", "q": 12, "text": "Alabama\nBig Ben\nPlejada", "usd": 0.0006470499999999999}
+{"model": "mistral", "cond": "table", "q": 11, "text": "Emocja\nSu Marathon\nBig Ben", "usd": 0.0006469}
+{"model": "mistral", "cond": "table", "q": 16, "text": "Alegoria\nEmocja\nKWS Espinum", "usd": 0.00065035}
+{"model": "mistral", "cond": "table", "q": 17, "text": "Alabama\nBestia\nLG Algebra", "usd": 0.0006458999999999999}
+{"model": "mistral", "cond": "table", "q": 15, "text": "Adrenalin\nEmocja\nVanilia", "usd": 0.0006474499999999999}
+{"model": "mistral", "cond": "table", "q": 18, "text": "Bestia\nLG Algebra\nRevolver", "usd": 0.0006476499999999999}
+{"model": "mistral", "cond": "table", "q": 19, "text": "Bestia\nIndiana\nRGT Furiosa", "usd": 0.00064595}
+{"model": "mistral", "cond": "table", "q": 20, "text": "Alegoria\nEmocja\nSyngenta (SU) Joran", "usd": 0.0006485}
+{"model": "mistral", "cond": "table", "q": 23, "text": "Bestia\nBulldozer\nAlabama", "usd": 0.00064725}
+{"model": "mistral", "cond": "table", "q": 22, "text": "Bestia\nEmocja\nVanilia", "usd": 0.0006449499999999999}
+{"model": "mistral", "cond": "rule", "q": 4, "text": "Emocja\nVanilia\nIndiana", "usd": 0.0006646}
+{"model": "mistral", "cond": "rule", "q": 1, "text": "Emocja\nMaxus\nVanilia", "usd": 0.0006644499999999999}
+{"model": "mistral", "cond": "rule", "q": 0, "text": "Emocja\nIntuicja\nMaxus", "usd": 0.0006658500000000001}
+{"model": "mistral", "cond": "rule", "q": 7, "text": "Emocja\nVanilia\nQueens", "usd": 0.0006636999999999999}
+{"model": "mistral", "cond": "table", "q": 21, "text": "Alabama\nEmocja\nVanilia", "usd": 0.00064585}
+{"model": "mistral", "cond": "rule", "q": 8, "text": "Euforia\nEmocja\nJamajka", "usd": 0.0006658500000000001}
+{"model": "mistral", "cond": "rule", "q": 10, "text": "Euforia\nEmocja\nVanilia", "usd": 0.00066665}
+{"model": "mistral", "cond": "rule", "q": 9, "text": "Emocja\nSova\nVanilia", "usd": 0.0006644499999999999}
+{"model": "mistral", "cond": "rule", "q": 3, "text": "Alegoria\nEmocja\nEuforia", "usd": 0.00066615}
+{"model": "mistral", "cond": "rule", "q": 2, "text": "Euforia\nEmocja\nQueens", "usd": 0.00066455}
+{"model": "mistral", "cond": "rule", "q": 11, "text": "Emocja\nIntuicja\nVanilia", "usd": 0.00066555}
+{"model": "mistral", "cond": "rule", "q": 6, "text": "Euforia\nVanilia\nEmocja", "usd": 0.0006653}
+{"model": "mistral", "cond": "rule", "q": 13, "text": "Emocja\nIntuicja\nVanilia", "usd": 0.0006651000000000001}
+{"model": "mistral", "cond": "rule", "q": 14, "text": "Euforia\nEmocja\nVanilia", "usd": 0.0006657499999999999}
+{"model": "mistral", "cond": "rule", "q": 5, "text": "Euforia\nEmocja\nVanilia", "usd": 0.0006670999999999999}
+{"model": "mistral", "cond": "rule", "q": 12, "text": "Euforia\nVanilia\nEmocja", "usd": 0.00066515}
+{"model": "mistral", "cond": "rule", "q": 15, "text": "Euforia\nVanilia\nEmocja", "usd": 0.0006649999999999999}
+{"model": "mistral", "cond": "rule", "q": 18, "text": "Euforia\nEmocja\nVanilia", "usd": 0.0006657499999999999}
+{"model": "mistral", "cond": "rule", "q": 17, "text": "Emocja\nMaxus\nVanilia", "usd": 0.000664}
+{"model": "mistral", "cond": "rule", "q": 21, "text": "Emocja\nMaxus\nVanilia", "usd": 0.0006634}
+{"model": "mistral", "cond": "rule", "q": 16, "text": "Vanilia\nEmocja\nRGT Furiosa", "usd": 0.00066735}
+{"model": "mistral", "cond": "rule", "q": 20, "text": "Emocja\nMaxus\nVanilia", "usd": 0.0006621999999999999}
+{"model": "mistral", "cond": "rule", "q": 19, "text": "Vanilia\nEmocja\nRGT Furiosa", "usd": 0.0006640499999999999}
+{"model": "mistral", "cond": "rule", "q": 22, "text": "Emocja\nMaxus\nVanilia", "usd": 0.0006625}
+{"model": "mistral", "cond": "rule", "q": 23, "text": "Euforia\nEmocja\nVanilia", "usd": 0.0006642499999999999}
+{"model": "mistral", "cond": "parse", "q": 2, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"yellow_rust\", \"lodging\"]\n}\n```", "usd": 6.47e-05}
+{"model": "mistral", "cond": "parse", "q": 3, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"brown_rust\", \"early\"]\n}\n```", "usd": 6.575e-05}
+{"model": "mistral", "cond": "parse", "q": 1, "text": "```json\n{\n  \"potrzeby\": [\"bread\", \"lodging\", \"frost\"],\n  \"poziom\": \"a2\"\n}\n```", "usd": 6.625e-05}
+{"model": "mistral", "cond": "parse", "q": 0, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"acid\", \"frost\", \"bread\"]\n}\n```", "usd": 6.655e-05}
+{"model": "mistral", "cond": "parse", "q": 5, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"acid\", \"early\"]\n}\n```", "usd": 6.615000000000001e-05}
+{"model": "mistral", "cond": "parse", "q": 8, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"bread\", \"yellow_rust\"]\n}\n```", "usd": 6.49e-05}
+{"model": "mistral", "cond": "parse", "q": 7, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"septoria\", \"lodging\"]\n}\n```", "usd": 6.385e-05}
+{"model": "mistral", "cond": "parse", "q": 9, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"frost\", \"brown_rust\"]\n}\n```", "usd": 6.57e-05}
+{"model": "mistral", "cond": "parse", "q": 13, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"bread\", \"frost\"]\n}\n```", "usd": 6.36e-05}
+{"model": "mistral", "cond": "parse", "q": 4, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"frost\", \"septoria\"]\n}\n```", "usd": 6.475e-05}
+{"model": "mistral", "cond": "parse", "q": 6, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"bread\", \"brown_rust\"]\n}\n```", "usd": 6.545e-05}
+{"model": "mistral", "cond": "parse", "q": 12, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"lodging\", \"brown_rust\"]\n}\n```", "usd": 6.584999999999999e-05}
+{"model": "mistral", "cond": "parse", "q": 14, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"yellow_rust\", \"early\"]\n}\n```", "usd": 6.534999999999999e-05}
+{"model": "mistral", "cond": "parse", "q": 16, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"bread\", \"fusarium\"]\n}\n```", "usd": 6.584999999999999e-05}
+{"model": "mistral", "cond": "parse", "q": 17, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"frost\", \"lodging\"]\n}\n```", "usd": 6.415e-05}
+{"model": "mistral", "cond": "parse", "q": 19, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"fusarium\"]\n}\n```", "usd": 6.0899999999999996e-05}
+{"model": "mistral", "cond": "parse", "q": 10, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"bread\", \"early\", \"acid\"]\n}\n```", "usd": 6.735e-05}
+{"model": "mistral", "cond": "parse", "q": 18, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"frost\", \"early\"]\n}\n```", "usd": 6.48e-05}
+{"model": "mistral", "cond": "parse", "q": 11, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"brown_rust\", \"septoria\"]\n}\n```", "usd": 6.57e-05}
+{"model": "mistral", "cond": "parse", "q": 22, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"sprouting\"]\n}\n```", "usd": 6.1e-05}
+{"model": "mistral", "cond": "parse", "q": 23, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"acid\"]\n}\n```", "usd": 6.165e-05}
+{"model": "mistral", "cond": "parse", "q": 21, "text": "```json\n{\n  \"poziom\": \"a1\",\n  \"potrzeby\": [\"early\", \"acid\"]\n}\n```", "usd": 6.3e-05}
+{"model": "mistral", "cond": "parse", "q": 20, "text": "```json\n{\n  \"odpowiedź\": [\n    {\n      \"odmiana\": \"Bogatka\",\n      \"kod_potrzeb\": [\"bread\"]\n    },\n    {\n      \"odmiana\": \"Boryna\",\n      \"kod_potrzeb\": [\"bread\"]\n    },\n    {\n      \"odmiana\": \"Mulan\",\n      \"kod_potrzeb\": [\"bread\"]\n    }\n  ],\n  \"kod_gospodarowania\": \"a2\"\n}\n```", "usd": 0.00010140000000000001}
+{"model": "mistral", "cond": "parse", "q": 15, "text": "```json\n{\n  \"poziom\": \"a2\",\n  \"potrzeby\": [\"bread\", \"septoria\"]\n}\n```", "usd": 6.405e-05}
+{"model": "gptoss", "cond": "alone", "q": 18, "text": "KWS Laris ☕️\nRGT Arka\nCapstan\n\n", "usd": 0.00011594999999999999}
+{"model": "bielik", "cond": "alone", "q": 3, "text": "LG Optimist\nLG Scan\nLG Zorro", "usd": 3.98e-05}
+{"model": "bielik", "cond": "alone", "q": 7, "text": "Levant\nAmbrosini\nBilbao", "usd": 3.58e-05}
+{"model": "bielik", "cond": "alone", "q": 0, "text": "LG Optimist\nLG Scan\nLG Solei", "usd": 3.92e-05}
+{"model": "bielik", "cond": "alone", "q": 4, "text": "Levant\nRGT Diplom\nLG Command", "usd": 3.77e-05}
+{"model": "bielik", "cond": "alone", "q": 13, "text": "LG Optimist\nKWS Emil\nRGT Diplom", "usd": 3.83e-05}
+{"model": "bielik", "cond": "alone", "q": 19, "text": "LG Optimist\nKWS Emil\nInventor", "usd": 3.540000000000001e-05}
+{"model": "bielik", "cond": "alone", "q": 6, "text": "LG Optimist\nLG Scout\nLG Svalina", "usd": 3.92e-05}
+{"model": "bielik", "cond": "alone", "q": 10, "text": "LG Optimist\nLG Scan\nLG Scan", "usd": 4.09e-05}
+{"model": "bielik", "cond": "alone", "q": 17, "text": "Bilkonia\nLG Kerim\nLG Anabelle", "usd": 3.76e-05}
+{"model": "bielik", "cond": "alone", "q": 14, "text": "LG Optimist\nLG Scout\nLG Belisso", "usd": 3.9399999999999995e-05}
+{"model": "bielik", "cond": "alone", "q": 11, "text": "LG Optimist\nLG Scout\nLG Scandic", "usd": 3.8e-05}
+{"model": "bielik", "cond": "alone", "q": 12, "text": "LG Optimist\nLG Scout\nLG Scandic", "usd": 3.84e-05}
+{"model": "bielik", "cond": "alone", "q": 18, "text": "LG Anabelle\nLG Scan\nLG Optimist", "usd": 4.0199999999999995e-05}
+{"model": "bielik", "cond": "alone", "q": 16, "text": "LG Optimist\nLG Minerva\nLG Scandinavia", "usd": 4.18e-05}
+{"model": "bielik", "cond": "alone", "q": 2, "text": "LG Optimist\nLG Anabelle\nLG Scandic", "usd": 3.7300000000000005e-05}
+{"model": "bielik", "cond": "alone", "q": 1, "text": "LG Optimist\nLG Scandinavia\nLG Optimist", "usd": 3.8100000000000005e-05}
+{"model": "bielik", "cond": "alone", "q": 5, "text": "LG Optimist\nLG Scatty\nLG Scatty", "usd": 4.25e-05}
+{"model": "bielik", "cond": "list", "q": 0, "text": "Euforia\nOpoka\nSU Banatus", "usd": 5.99e-05}
+{"model": "bielik", "cond": "alone", "q": 20, "text": "LG Optimist\nRGT Diplom\nInventor", "usd": 3.4200000000000005e-05}
+{"model": "bielik", "cond": "alone", "q": 23, "text": "LG Optimist\nLG Optimist\nLG Optimist", "usd": 3.71e-05}
+{"model": "bielik", "cond": "list", "q": 4, "text": "Euforia\nOpoka\nPallas", "usd": 5.72e-05}
+{"model": "bielik", "cond": "alone", "q": 21, "text": "LG Optimist\nLG Anabelle\nLG Scandic", "usd": 3.71e-05}
+{"model": "bielik", "cond": "list", "q": 2, "text": "Kariatyda\nRevolver\nKnut", "usd": 5.5299999999999996e-05}
+{"model": "bielik", "cond": "list", "q": 1, "text": "Euforia\nOpoka\nKnut", "usd": 5.4e-05}
+{"model": "bielik", "cond": "list", "q": 9, "text": "Euforia\nOpoka\nMedalistka", "usd": 5.4800000000000004e-05}
+{"model": "bielik", "cond": "list", "q": 8, "text": "Euforia\nLG Optimist\nPallas", "usd": 5.9000000000000004e-05}
+{"model": "bielik", "cond": "alone", "q": 15, "text": "LG Optimist\nAmbrosini\nRGT Diplom\n\nDodatkowo warto rozważyć odmianę LG Scandic, która dobrze radzi sobie z septoriozą.", "usd": 4.92e-05}
+{"model": "bielik", "cond": "list", "q": 12, "text": "RGT Diplom\nLG Optimist\nRevolver", "usd": 5.45e-05}
+{"model": "bielik", "cond": "list", "q": 6, "text": "Euforia\nRGT Bilanz\nLG Mondial", "usd": 5.6000000000000006e-05}
+{"model": "bielik", "cond": "list", "q": 11, "text": "Euforia\nRGT Kilimanjaro\nKnut", "usd": 5.5400000000000005e-05}
+{"model": "bielik", "cond": "list", "q": 7, "text": "Euforia\nRGT Kilimanjaro\nAlegoria", "usd": 5.7300000000000004e-05}
+{"model": "bielik", "cond": "list", "q": 10, "text": "RGT Kilimanjaro\nLinus\nBłyskawica", "usd": 5.54e-05}
+{"model": "bielik", "cond": "list", "q": 3, "text": "LG Keramik\nLG Mondial\nPlejada", "usd": 5.96e-05}
+{"model": "bielik", "cond": "list", "q": 5, "text": "Euforia\nRGT Kilimanjaro\nRGT Diplom", "usd": 6.3e-05}
+{"model": "bielik", "cond": "alone", "q": 8, "text": "LG Optimist\nLG Scandic\nRGT Diplom\n\nWarto też rozważyć odmiany z wyższą odpornością na rdzę żółtą, np. LG Scandic i RGT Diplom.", "usd": 5.259999999999999e-05}
+{"model": "bielik", "cond": "alone", "q": 9, "text": "LG Optimist\nKWS Emil\nRGT Diplom\n\nWarto też rozważyć odporność na wymarzanie i rdzę brunatną, a także zwrócić uwagę na zalecenia regionalne dla województwa łódzkiego.", "usd": 5.6599999999999993e-05}
+{"model": "gptoss", "cond": "alone", "q": 17, "text": "KWS Lira  \nBucan  \nAlnova", "usd": 0.00018209999999999998}
+{"model": "gptoss", "cond": "alone", "q": 1, "text": "KWS Irina  \nBralirwa  \nPrimus", "usd": 0.00018314999999999998}
+{"model": "gptoss", "cond": "alone", "q": 19, "text": "KWS Lili  \nMilmax  \nRondo", "usd": 0.00018419999999999998}
+{"model": "bielik", "cond": "list", "q": 18, "text": "Euforia\nOpoka\nSymetria", "usd": 5.67e-05}
+{"model": "bielik", "cond": "list", "q": 17, "text": "Euforia\nOpoka\nLG Mondial", "usd": 5.86e-05}
+{"model": "bielik", "cond": "list", "q": 13, "text": "Asory\nChevignon\nLG Mondial", "usd": 6.13e-05}
+{"model": "bielik", "cond": "list", "q": 15, "text": "RGT Kilimanjaro\nOpoka\nSova", "usd": 5.65e-05}
+{"model": "bielik", "cond": "list", "q": 16, "text": "Euforia\nKariatyda\nBulldozer", "usd": 6.0400000000000004e-05}
+{"model": "bielik", "cond": "list", "q": 23, "text": "Euforia\nLG Optimist\nPallas", "usd": 5.7600000000000004e-05}
+{"model": "bielik", "cond": "list", "q": 14, "text": "Błyskawica\nPlejada\nEuforia", "usd": 5.81e-05}
+{"model": "bielik", "cond": "table", "q": 1, "text": "SU Marathon\nLG Optimist\nVanilia", "usd": 0.0008833000000000001}
+{"model": "bielik", "cond": "list", "q": 19, "text": "LG Keramik\nLG Mondial\nPlejada", "usd": 5.5799999999999994e-05}
+{"model": "bielik", "cond": "table", "q": 2, "text": "SU Marathon\nLG Algebra\nSU Banatus", "usd": 0.0008825}
+{"model": "bielik", "cond": "table", "q": 5, "text": "LG Mondial\nVistula\nKWS Spencer", "usd": 0.0008877000000000001}
+{"model": "bielik", "cond": "list", "q": 20, "text": "Euforia\nRGT Kilimanjaro\nComandor", "usd": 5.53e-05}
+{"model": "bielik", "cond": "table", "q": 6, "text": "LG Mondial\nSU Marathon\nRGT Provision", "usd": 0.0008850000000000002}
+{"model": "bielik", "cond": "list", "q": 21, "text": "Euforia\nRGT Technik\nBłyskawica", "usd": 5.39e-05}
+{"model": "bielik", "cond": "table", "q": 3, "text": "SU Marathon\nLG Algebra\nKWS Lirum", "usd": 0.0008859000000000001}
+{"model": "bielik", "cond": "table", "q": 4, "text": "KWS Spencer\nLG Optimist\nRGT Kilimanjaro", "usd": 0.000885}
+{"model": "bielik", "cond": "list", "q": 22, "text": "Euforia\nRGT Kilimanjaro\nLG Optimist", "usd": 5.6399999999999995e-05}
+{"model": "bielik", "cond": "table", "q": 0, "text": "RGT Kilimanjaro\nLG Optimist\nSU Marathon", "usd": 0.0008856000000000001}
+{"model": "bielik", "cond": "table", "q": 7, "text": "SU Marathon\nLG Mondial\nRGT Kilimanjaro", "usd": 0.0008828}
+{"model": "bielik", "cond": "table", "q": 11, "text": "LG Algebra\nBig Ben\nKWS Spencer", "usd": 0.0008832}
+{"model": "bielik", "cond": "alone", "q": 22, "text": "Levant\nRGT Diplom\nLG Kerim\n\nWybór odmian: Levant i RGT Diplom mają wysoką odporność na porastanie ziarna, co jest istotne przy częstych opadach w czasie żniw. LG Kerim również dobrze znosi takie warunki.", "usd": 5.6200000000000004e-05}
+{"model": "bielik", "cond": "table", "q": 9, "text": "SU Banatus\nKWS Spencer\nLG Keramik", "usd": 0.0008850000000000002}
+{"model": "bielik", "cond": "table", "q": 10, "text": "Euforia\nKWS Espinum\nVanilia", "usd": 0.0008870000000000001}
+{"model": "bielik", "cond": "table", "q": 8, "text": "LG Optimist\nKWS Espinum\nRGT Kilimanjaro", "usd": 0.0008858000000000001}
+{"model": "bielik", "cond": "table", "q": 12, "text": "Alabama\nFabian\nLG Mondial", "usd": 0.0008836}
+{"model": "bielik", "cond": "table", "q": 22, "text": "SU Marathon\nLG Mondial\nKWS Spencer", "usd": 0.0008807}
+{"model": "bielik", "cond": "table", "q": 13, "text": "LG Keramik\nLG Optimist\nSU Marathon", "usd": 0.0008847000000000001}
+{"model": "bielik", "cond": "table", "q": 17, "text": "LG Mondial\nSU Marathon\nVanilia", "usd": 0.0008831}
+{"model": "bielik", "cond": "table", "q": 16, "text": "SU Marathon\nLG Optimist\nRGT Furiosa", "usd": 0.0008873}
+{"model": "bielik", "cond": "table", "q": 14, "text": "LG Nida\nLG Optimist\nRGT Kilimanjaro", "usd": 0.0008861}
+{"model": "bielik", "cond": "table", "q": 18, "text": "LG Optimist\nRGT Kilimanjaro\nKWS Spencer", "usd": 0.0008866}
+{"model": "bielik", "cond": "table", "q": 15, "text": "KWS Espinum\nLG Keramik\nRGT Kilimanjaro", "usd": 0.0008857}
+{"model": "bielik", "cond": "rule", "q": 0, "text": "KWS Spencer\nSU Marathon\nLG Optimist", "usd": 0.0009161}
+{"model": "bielik", "cond": "table", "q": 21, "text": "LG Keramik\nLG Nida\nVenecja", "usd": 0.0008832}
+{"model": "bielik", "cond": "rule", "q": 2, "text": "SU Marathon\nLG Algebra\nKWS Spencer", "usd": 0.0009138999999999999}
+{"model": "bielik", "cond": "table", "q": 19, "text": "SU Marathon\nKWS Espinum\nRGT Kilimanjaro", "usd": 0.0008827}
+{"model": "bielik", "cond": "table", "q": 20, "text": "KWS Espinum\nLG Optimist\nRGT Kilimanjaro", "usd": 0.0008818000000000001}
+{"model": "bielik", "cond": "table", "q": 23, "text": "LG Bronka\nMHR Promienna\nRGT Kilimanjaro", "usd": 0.0008844}
+{"model": "bielik", "cond": "rule", "q": 1, "text": "SU Marathon\nRGT Kilimanjaro\nKWS Espinum", "usd": 0.0009159000000000001}
+{"model": "bielik", "cond": "rule", "q": 7, "text": "SU Marathon\nLG Mondial\nKWS Lirum", "usd": 0.0009139}
+{"model": "bielik", "cond": "rule", "q": 11, "text": "LG Optimist\nRGT Kilimanjaro\nKWS Spencer", "usd": 0.0009157999999999999}
+{"model": "bielik", "cond": "rule", "q": 9, "text": "SU Joran\nKWS Spencer\nRGT Kilimanjaro", "usd": 0.000917}
+{"model": "bielik", "cond": "rule", "q": 18, "text": "KWS Spencer\nLG Optimist\nRGT Technik", "usd": 0.0009174000000000001}
+{"model": "bielik", "cond": "rule", "q": 14, "text": "SU Banatus\nVanilia\nKWS Lirum", "usd": 0.0009166000000000002}
+{"model": "bielik", "cond": "rule", "q": 13, "text": "KWS Espinum\nSU Marathon\nRGT Kilimanjaro", "usd": 0.0009167}
+{"model": "bielik", "cond": "rule", "q": 10, "text": "SU Quiz\nRGT Kilimanjaro\nMHR Empatia", "usd": 0.0009193000000000001}
+{"model": "bielik", "cond": "rule", "q": 12, "text": "LG Keramik\nLG Mondial\nRGT Kilimanjaro", "usd": 0.0009168000000000001}
+{"model": "bielik", "cond": "rule", "q": 20, "text": "LG Algebra\nLG Mondial\nLG Optimist", "usd": 0.0009123000000000001}
+{"model": "bielik", "cond": "rule", "q": 19, "text": "KWS Spencer\nLG Optimist\nRGT Kilimanjaro", "usd": 0.0009138}
+{"model": "bielik", "cond": "rule", "q": 17, "text": "SU Marathon\nRGT Kilimanjaro\nLG Nida", "usd": 0.0009154}
+{"model": "bielik", "cond": "rule", "q": 22, "text": "KWS Spencer\nLG Optimist\nRGT Kilimanjaro", "usd": 0.000913}
+{"model": "bielik", "cond": "rule", "q": 16, "text": "KWS Espinum\nRGT Kilimanjaro\nSU Quiz", "usd": 0.0009193000000000001}
+{"model": "bielik", "cond": "rule", "q": 21, "text": "KWS Espinum\nRGT Kilimanjaro\nVanilia", "usd": 0.0009149000000000001}
+{"model": "bielik", "cond": "rule", "q": 15, "text": "KWS Espinum\nLG Keramik\nRGT Kilimanjaro", "usd": 0.0009171000000000001}
+{"model": "gptoss", "cond": "alone", "q": 20, "text": "Jocib  \nKWS Lira  \nBronte", "usd": 0.00015285}
+{"model": "gptoss", "cond": "alone", "q": 8, "text": "Bounty  \nHarvesta  \nKumulus", "usd": 0.0002514}
+{"model": "bielik", "cond": "rule", "q": 23, "text": "RGT Bilanz\nLG Optimist\nKWS Spencer", "usd": 0.0009146000000000001}
+{"model": "gptoss", "cond": "alone", "q": 14, "text": "KWS Lira  \nBeka  \nKWS Dacian", "usd": 0.00026234999999999995}
+{"model": "bielik", "cond": "parse", "q": 0, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"frost\"]}", "usd": 8.380000000000002e-05}
+{"model": "bielik", "cond": "parse", "q": 3, "text": "{\"potrzeby\": [\"early\", \"brown_rust\"], \"poziom\": \"a2\"}", "usd": 8.5e-05}
+{"model": "bielik", "cond": "parse", "q": 4, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"septoria\"]}", "usd": 8.379999999999999e-05}
+{"model": "bielik", "cond": "parse", "q": 1, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"lodging\"]}", "usd": 8.27e-05}
+{"model": "gptoss", "cond": "alone", "q": 10, "text": "Harmonia  \nInvictus  \nPlatin", "usd": 0.00026759999999999995}
+{"model": "bielik", "cond": "parse", "q": 2, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"lodging\", \"yellow_rust\"]}", "usd": 8.280000000000001e-05}
+{"model": "bielik", "cond": "parse", "q": 11, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"brown_rust\", \"septoria\"]}", "usd": 8.380000000000002e-05}
+{"model": "gptoss", "cond": "alone", "q": 15, "text": "Jagiellonia  \nRondo  \nBona", "usd": 0.0002703}
+{"model": "bielik", "cond": "parse", "q": 10, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"early\", \"fusarium\", \"septoria\", \"sprouting\"]}", "usd": 9.000000000000002e-05}
+{"model": "bielik", "cond": "parse", "q": 16, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"fusarium\"]}", "usd": 8.61e-05}
+{"model": "gpt-low", "cond": "alone", "q": 0, "text": "Arkadia\n\nEuforia\n\nHondia", "usd": 0.000861}
+{"model": "gpt-low", "cond": "alone", "q": 1, "text": "Euforia\n\nKWS Donovan\n\nRGT Kilimanjaro", "usd": 0.000863}
+{"model": "gpt-low", "cond": "alone", "q": 17, "text": "Arkadia  \nHondia  \nEuforia", "usd": 0.00082}
+{"model": "bielik", "cond": "parse", "q": 18, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"early\"]}", "usd": 8.510000000000001e-05}
+{"model": "bielik", "cond": "parse", "q": 19, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"fusarium\"]}", "usd": 8e-05}
+{"model": "gpt-low", "cond": "alone", "q": 12, "text": "Chevignon\n\nKWS Emil\n\nRGT Kilimanjaro", "usd": 0.0009}
+{"model": "gptoss", "cond": "alone", "q": 2, "text": "KWS Lira  \nBogatka O2  \nSwan", "usd": 0.0002895}
+{"model": "gptoss", "cond": "alone", "q": 13, "text": "KWS Sila  \nBuczek  \nDerby", "usd": 0.00028905}
+{"model": "gptoss", "cond": "alone", "q": 12, "text": "Szaruna  \nOrlica  \nZuzanna", "usd": 0.00029685000000000003}
+{"model": "gptoss", "cond": "alone", "q": 11, "text": "KWS Scepter  \nPulsar  \nKWS Cadenza", "usd": 0.00029895}
+{"model": "gptoss", "cond": "alone", "q": 7, "text": "Bologna  \nSaturn  \nRostock", "usd": 0.0003012}
+{"model": "gptoss", "cond": "alone", "q": 6, "text": "KWS Dacatra  \nHusaria  \nNovosibirsk", "usd": 0.000318}
+{"model": "gptoss", "cond": "alone", "q": 16, "text": "Szanita  \nJuturna  \nBastion", "usd": 0.00032189999999999996}
+{"model": "gptoss", "cond": "alone", "q": 5, "text": "Mika  \nHarmony  \nVulcan", "usd": 0.00032535}
+{"model": "gptoss", "cond": "alone", "q": 22, "text": "Alen  \nBuczek  \nKWS Roberto", "usd": 0.00017415}
+{"model": "gpt-low", "cond": "alone", "q": 3, "text": "Euforia\n\nRGT Kilimanjaro\n\nKWS Donovan", "usd": 0.000946}
+{"model": "gpt-low", "cond": "alone", "q": 7, "text": "KWS Donovan\n\nRGT Kilimanjaro\n\nLG Jutta", "usd": 0.000943}
+{"model": "gpt-low", "cond": "alone", "q": 18, "text": "Ostroga\n\nHondia\n\nKWS Ozon", "usd": 0.000842}
+{"model": "gpt-low", "cond": "alone", "q": 15, "text": "Euforia\n\nRGT Kilimanjaro\n\nKWS Donovan", "usd": 0.001009}
+{"model": "gpt-low", "cond": "alone", "q": 13, "text": "Arkadia  \nHondia  \nEuforia", "usd": 0.000926}
+{"model": "gpt-low", "cond": "alone", "q": 6, "text": "RGT Kilimanjaro\n\nKWS Donovan\n\nSU Mangold", "usd": 0.001011}
+{"model": "gpt-low", "cond": "alone", "q": 2, "text": "SU Habanero\n\nKWS Donovan\n\nRGT Sacramento", "usd": 0.000925}
+{"model": "gpt-low", "cond": "alone", "q": 5, "text": "Ostroga\n\nHondia\n\nArkadia", "usd": 0.00091}
+{"model": "gpt-low", "cond": "alone", "q": 11, "text": "RGT Kilimanjaro\n\nSU Tarroca\n\nHondia", "usd": 0.000898}
+{"model": "gpt-low", "cond": "alone", "q": 9, "text": "Ostroga\n\nHondia\n\nArkadia", "usd": 0.001084}
+{"model": "gpt-low", "cond": "alone", "q": 10, "text": "RGT Kilimanjaro\n\nEuforia\n\nHondia", "usd": 0.001089}
+{"model": "gpt-low", "cond": "alone", "q": 16, "text": "Euforia\n\nHondia\n\nKWS Donovan", "usd": 0.001216}
+{"model": "gpt-low", "cond": "alone", "q": 8, "text": "KWS Extase\n\nKWS Donovan\n\nRGT Kilimanjaro", "usd": 0.001091}
+{"model": "gpt-low", "cond": "alone", "q": 4, "text": "Hondia\n\nOstroga\n\nArkadia", "usd": 0.001195}
+{"model": "gptoss", "cond": "alone", "q": 9, "text": "KWS Lira  \nBarta  \nKWS Orya", "usd": 0.0003585}
+{"model": "gpt-low", "cond": "alone", "q": 14, "text": "RGT Bilanz\n\nSU Mangold\n\nKWS Emil", "usd": 0.001217}
+{"model": "gptoss", "cond": "alone", "q": 3, "text": "Bona  \nBeka  \nSowa", "usd": 0.00037259999999999995}
+{"model": "gptoss", "cond": "list", "q": 5, "text": "RGT Kilimanjaro  \nRevolver  \nElektra", "usd": 0.00012525}
+{"model": "gptoss", "cond": "alone", "q": 0, "text": "Christa  \nJantar  \nMika", "usd": 0.0003852}
+{"model": "gpt-low", "cond": "alone", "q": 19, "text": "KWS Donovan\n\nRGT Kilimanjaro\n\nEuforia", "usd": 0.001474}
+{"model": "gptoss", "cond": "list", "q": 6, "text": "RGT Bilanz  \nRevolver  \nBłyskawica", "usd": 0.00020474999999999996}
+{"model": "gptoss", "cond": "alone", "q": 4, "text": "Bocian  \nTytan  \nMirek", "usd": 0.00046905}
+{"model": "gpt-low", "cond": "alone", "q": 22, "text": "Hondia\n\nKWS Donovan\n\nRGT Bilanz", "usd": 0.000646}
+{"model": "gptoss", "cond": "alone", "q": 23, "text": "Bohater  \nHoryzont  \nSzarotka", "usd": 0.0003408}
+{"model": "gpt-low", "cond": "alone", "q": 20, "text": "Euforia\n\nRGT Kilimanjaro\n\nArkadia", "usd": 0.000839}
+{"model": "gpt-low", "cond": "alone", "q": 21, "text": "Euforia\n\nRGT Kilimanjaro\n\nSU Tarroca", "usd": 0.000805}
+{"model": "gptoss", "cond": "list", "q": 0, "text": "Euforia  \nOpoka  \nVenecja", "usd": 0.000117}
+{"model": "gptoss", "cond": "alone", "q": 21, "text": "KWS Ozon  \nKWS Lira  \nKWS Atoll", "usd": 0.00038415000000000004}
+{"model": "gpt-low", "cond": "list", "q": 7, "text": "LG Optimist  \nRGT Kreuzer  \nKWS Lirum", "usd": 0.000773}
+{"model": "gpt-low", "cond": "list", "q": 12, "text": "LG Optimist\n\nRGT Diplom\n\nMHR Promienna", "usd": 0.000747}
+{"model": "gpt-low", "cond": "list", "q": 9, "text": "Euforia\n\nOpoka\n\nRevolver", "usd": 0.000979}
+{"model": "gpt-low", "cond": "list", "q": 11, "text": "RGT Kilimanjaro\n\nChevignon\n\nRGT Provision", "usd": 0.001009}
+{"model": "gpt-low", "cond": "list", "q": 5, "text": "Euforia\n\nRGT Kilimanjaro\n\nIskra", "usd": 0.00098}
+{"model": "gpt-low", "cond": "list", "q": 14, "text": "RGT Provision\n\nRGT Bilanz\n\nVenecja", "usd": 0.000857}
+{"model": "gpt-low", "cond": "list", "q": 13, "text": "Asory\nRevolver\nVenecja", "usd": 0.001031}
+{"model": "gpt-low", "cond": "list", "q": 2, "text": "SU Banatus\n\nRGT Bilanz\n\nRGT Provision", "usd": 0.000975}
+{"model": "gpt-low", "cond": "list", "q": 3, "text": "Chevignon\n\nLG Mondial\n\nRGT Kilimanjaro", "usd": 0.001104}
+{"model": "gpt-low", "cond": "list", "q": 8, "text": "LG Optimist  \nLG Keramik  \nKWS Lirum", "usd": 0.001186}
+{"model": "gpt-low", "cond": "list", "q": 0, "text": "Opoka\n\nEuforia\n\nSU Mangold", "usd": 0.001153}
+{"model": "gpt-low", "cond": "list", "q": 6, "text": "RGT Bilanz\n\nSymetria\n\nLG Mondial", "usd": 0.001284}
+{"model": "gpt-low", "cond": "list", "q": 1, "text": "RGT Bilanz\n\nRevolver\n\nSU Banatus", "usd": 0.00119}
+{"model": "gpt-low", "cond": "list", "q": 10, "text": "RGT Kilimanjaro\n\nKnut\n\nBłyskawica", "usd": 0.001291}
+{"model": "gpt-low", "cond": "list", "q": 4, "text": "Euforia\n\nOpoka\n\nSU Banatus", "usd": 0.001328}
+{"model": "gpt-low", "cond": "alone", "q": 23, "text": "Ostroga\n\nArkadia\n\nKWS Ozon", "usd": 0.000923}
+{"model": "gpt-low", "cond": "table", "q": 6, "text": "Emocja\n\nLG Optimist\n\nVanilia", "usd": 0.003651}
+{"model": "gpt-low", "cond": "list", "q": 17, "text": "Opoka\n\nEuforia\n\nSU Mangold", "usd": 0.000942}
+{"model": "gpt-low", "cond": "table", "q": 1, "text": "Emocja\n\nVanilia\n\nKaprun", "usd": 0.003818}
+{"model": "gpt-low", "cond": "table", "q": 2, "text": "Emocja\n\nIndiana\n\nVanilia", "usd": 0.003715}
+{"model": "gpt-low", "cond": "list", "q": 15, "text": "RGT Kilimanjaro\n\nRGT Bilanz\n\nOpoka", "usd": 0.001097}
+{"model": "gpt-low", "cond": "table", "q": 0, "text": "Euforia\nImpresja\nVanilia", "usd": 0.003886}
+{"model": "gpt-low", "cond": "list", "q": 21, "text": "Euforia  \nRGT Bilanz  \nChevignon", "usd": 0.000763}
+{"model": "gpt-low", "cond": "table", "q": 7, "text": "Emocja\n\nIndiana\n\nVanilia", "usd": 0.003788}
+{"model": "gpt-low", "cond": "list", "q": 19, "text": "LG Keramik\nSU Banatus\nRGT Kilimanjaro", "usd": 0.001092}
+{"model": "gpt-low", "cond": "table", "q": 3, "text": "Bulldozer\nLG Optimist\nLG Algebra", "usd": 0.003906}
+{"model": "gpt-low", "cond": "table", "q": 4, "text": "Alabama\n\nIndiana\n\nVanilia", "usd": 0.003965}
+{"model": "gpt-low", "cond": "table", "q": 8, "text": "Emocja\n\nVanilia\n\nQueens", "usd": 0.003656}
+{"model": "gpt-low", "cond": "table", "q": 9, "text": "Alabama\n\nIndiana\n\nPlejada", "usd": 0.003769}
+{"model": "gpt-low", "cond": "list", "q": 18, "text": "Euforia\n\nOpoka\n\nFormacja", "usd": 0.001154}
+{"model": "gpt-low", "cond": "list", "q": 20, "text": "Euforia\n\nRGT Kilimanjaro\n\nRGT Diplom", "usd": 0.001104}
+{"model": "gpt-low", "cond": "list", "q": 22, "text": "RGT Kilimanjaro\n\nLG Optimist\n\nKWS Lirum", "usd": 0.000856}
+{"model": "gpt-low", "cond": "list", "q": 16, "text": "Euforia\n\nKariatyda\n\nSU Banatus", "usd": 0.001401}
+{"model": "gpt-low", "cond": "list", "q": 23, "text": "Euforia\n\nSU Banatus\n\nSymetria", "usd": 0.001268}
+{"model": "gpt-low", "cond": "table", "q": 10, "text": "LG Optimist\nMHR Empatia\nSU Quiz", "usd": 0.003999}
+{"model": "gpt-low", "cond": "table", "q": 5, "text": "RGT Kreuzer\n\nBulldozer\n\nBestia", "usd": 0.00429}
+{"model": "gpt-low", "cond": "table", "q": 12, "text": "Emocja\nIndiana\nVanilia", "usd": 0.00387}
+{"model": "gpt-low", "cond": "table", "q": 17, "text": "Euforia\nPlejada\nIndiana", "usd": 0.00381}
+{"model": "gpt-low", "cond": "table", "q": 11, "text": "Indiana\n\nEmocja\n\nAlabama", "usd": 0.003933}
+{"model": "gpt-low", "cond": "table", "q": 22, "text": "Emocja\n\nIndiana\n\nVanilia", "usd": 0.003621}
+{"model": "gpt-low", "cond": "table", "q": 19, "text": "RGT Kreuzer\n\nVanilia\n\nLG Bronka", "usd": 0.003944}
+{"model": "gpt-low", "cond": "table", "q": 23, "text": "Knut\n\nRGT Kreuzer\n\nKaprun", "usd": 0.003828}
+{"model": "gpt-low", "cond": "table", "q": 13, "text": "Euforia\n\nVanilia\n\nSova", "usd": 0.004101}
+{"model": "gpt-low", "cond": "table", "q": 16, "text": "Vanilia\n\nLG Bronka\n\nComandor", "usd": 0.004016}
+{"model": "gpt-low", "cond": "rule", "q": 1, "text": "Vanilia\n\nPallas\n\nEuforia", "usd": 0.003996}
+{"model": "gpt-low", "cond": "table", "q": 20, "text": "Emocja\n\nLG Optimist\n\nVanilia", "usd": 0.004029}
+{"model": "gpt-low", "cond": "table", "q": 14, "text": "Bestia\nLG Algebra\nSU Quiz", "usd": 0.004037}
+{"model": "gpt-low", "cond": "table", "q": 21, "text": "Bestia\n\nBulldozer\n\nLG Algebra", "usd": 0.004}
+{"model": "gpt-low", "cond": "rule", "q": 2, "text": "Indiana\n\nVanilia", "usd": 0.004073}
+{"model": "gpt-low", "cond": "table", "q": 15, "text": "Emocja\n\nVanilia\n\nLG Bronka", "usd": 0.004249}
+{"model": "gpt-low", "cond": "rule", "q": 0, "text": "Vanilia\n\nSova\n\nComandor", "usd": 0.004559}
+{"model": "gpt-low", "cond": "rule", "q": 6, "text": "Vanilia\nImpresja\nSY Dubaj", "usd": 0.004044}
+{"model": "gpt-low", "cond": "table", "q": 18, "text": "Alabama\n\nPersona\n\nPlejada", "usd": 0.004472}
+{"model": "gpt-low", "cond": "rule", "q": 5, "text": "KWS Spencer", "usd": 0.004053}
+{"model": "gptoss", "cond": "list", "q": 16, "text": "RGT Bilanz  \nArevus  \nSymetria", "usd": 0.00023265000000000002}
+{"model": "gpt-low", "cond": "rule", "q": 3, "text": "KWS Lirum\n\nIntuicja\n\nBrak trzeciej odmiany spełniającej kryteria.", "usd": 0.004599}
+{"model": "gpt-low", "cond": "rule", "q": 7, "text": "Vanilia", "usd": 0.004006}
+{"model": "gpt-low", "cond": "rule", "q": 8, "text": "Vanilia\n\nMaxus", "usd": 0.004239}
+{"model": "gpt-low", "cond": "rule", "q": 4, "text": "Indiana\n\nAlabama\n\nSU Banatus", "usd": 0.004173}
+{"model": "gptoss", "cond": "list", "q": 17, "text": "Opoka  \nSU Banatus  \nArevus", "usd": 0.0002379}
+{"model": "gpt-low", "cond": "rule", "q": 9, "text": "Indiana\n\nAlabama\n\nKWS Lirum", "usd": 0.004287}
+{"model": "gpt-low", "cond": "parse", "q": 0, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"frost\",\"bread\"]}", "usd": 0.000419}
+{"model": "gpt-low", "cond": "parse", "q": 1, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\",\"lodging\"]}", "usd": 0.000416}
+{"model": "gpt-low", "cond": "rule", "q": 11, "text": "Indiana\n\nAlabama\n\nVanilia", "usd": 0.004046}
+{"model": "gpt-low", "cond": "parse", "q": 3, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"early\",\"brown_rust\"]}", "usd": 0.000424}
+{"model": "gpt-low", "cond": "rule", "q": 14, "text": "Żadna odmiana nie spełnia wszystkich podanych kryteriów.", "usd": 0.004265}
+{"model": "gpt-low", "cond": "rule", "q": 13, "text": "Sova\n\nVanilia\n\nPallas", "usd": 0.004439}
+{"model": "gpt-low", "cond": "parse", "q": 2, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"yellow_rust\",\"lodging\"]}", "usd": 0.000423}
+{"model": "gpt-low", "cond": "parse", "q": 4, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"frost\",\"septoria\"]}", "usd": 0.000423}
+{"model": "gpt-low", "cond": "parse", "q": 5, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"acid\",\"early\"]}", "usd": 0.000423}
+{"model": "gpt-low", "cond": "rule", "q": 12, "text": "Indiana\n\nVanilia\n\nPlejada", "usd": 0.004068}
+{"model": "gpt-low", "cond": "rule", "q": 10, "text": "Kariatyda\nPallas\nMaxus", "usd": 0.004342}
+{"model": "gptoss", "cond": "list", "q": 19, "text": "Linus\nRevolver\nArevus", "usd": 0.00020385}
+{"model": "gpt-low", "cond": "rule", "q": 15, "text": "Sova\n\nVanilia", "usd": 0.003902}
+{"model": "gpt-low", "cond": "rule", "q": 16, "text": "Vanilia\n\nComandor\n\nIntuicja", "usd": 0.004004}
+{"model": "gpt-low", "cond": "rule", "q": 17, "text": "Indiana\n\nVanilia\n\nPersona", "usd": 0.004368}
+{"model": "gpt-low", "cond": "rule", "q": 18, "text": "KWS Lirum\n\nPersona\n\nPallas", "usd": 0.004525}
+{"model": "gpt-low", "cond": "rule", "q": 20, "text": "Vanilia\n\nSova\n\nPallas", "usd": 0.004432}
+{"model": "gpt-low", "cond": "parse", "q": 6, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\",\"brown_rust\"]}", "usd": 0.000424}
+{"model": "gpt-low", "cond": "rule", "q": 19, "text": "Vanilia\n\nPlejada\n\nComandor", "usd": 0.004247}
+{"model": "gpt-low", "cond": "parse", "q": 11, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"brown_rust\",\"septoria\"]}", "usd": 0.000426}
+{"model": "gpt-low", "cond": "parse", "q": 13, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\",\"frost\"]}", "usd": 0.000414}
+{"model": "gpt-low", "cond": "parse", "q": 8, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\",\"yellow_rust\"]}", "usd": 0.000424}
+{"model": "gpt-low", "cond": "parse", "q": 7, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"septoria\",\"lodging\"]}", "usd": 0.000416}
+{"model": "gpt-low", "cond": "rule", "q": 22, "text": "Indiana\nSova\nVanilia", "usd": 0.004369}
+{"model": "gpt-low", "cond": "parse", "q": 16, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"bread\",\"fusarium\"]}", "usd": 0.000429}
+{"model": "gpt-low", "cond": "parse", "q": 17, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"frost\",\"lodging\"]}", "usd": 0.000418}
+{"model": "gpt-low", "cond": "parse", "q": 15, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\",\"septoria\"]}", "usd": 0.000417}
+{"model": "gpt-low", "cond": "parse", "q": 14, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"early\",\"yellow_rust\"]}", "usd": 0.000425}
+{"model": "gpt-low", "cond": "parse", "q": 18, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"frost\",\"early\"]}", "usd": 0.00042}
+{"model": "gpt-low", "cond": "parse", "q": 12, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"lodging\",\"brown_rust\"]}", "usd": 0.000428}
+{"model": "gpt-low", "cond": "parse", "q": 20, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\"]}", "usd": 0.000387}
+{"model": "gpt-low", "cond": "parse", "q": 19, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"fusarium\"]}", "usd": 0.000397}
+{"model": "gpt-low", "cond": "parse", "q": 21, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"early\"]}", "usd": 0.000393}
+{"model": "gpt-low", "cond": "parse", "q": 22, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"sprouting\"]}", "usd": 0.000394}
+{"model": "gpt-low", "cond": "parse", "q": 23, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"acid\"]}", "usd": 0.000396}
+{"model": "gptoss", "cond": "list", "q": 21, "text": "Revolver  \nBłyskawica  \nRGT Bilanz", "usd": 0.0001905}
+{"model": "gptoss", "cond": "list", "q": 22, "text": "RGT Kilimanjaro  \nKnut  \nAlegoria", "usd": 0.00020565}
+{"model": "gptoss", "cond": "list", "q": 18, "text": "Opoka\nRGT Provision\nSU Banatus", "usd": 0.0002757}
+{"model": "gptoss", "cond": "list", "q": 20, "text": "Euforia  \nRGT Kilimanjaro  \nRevolver", "usd": 0.00024674999999999995}
+{"model": "gpt-low", "cond": "parse", "q": 9, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"frost\",\"brown_rust\"]}", "usd": 0.000427}
+{"model": "gpt-low", "cond": "rule", "q": 21, "text": "KWS Lirum\n\nPersona\n\nPallas", "usd": 0.004673}
+{"model": "bielik", "cond": "rule", "q": 3, "text": "LG Optimist\nSU Marathon\nKWS Spencer", "usd": 0.0009167}
+{"model": "gptoss", "cond": "list", "q": 23, "text": "LG Optimist  \nLinus  \nPallas", "usd": 0.0002781}
+{"model": "bielik", "cond": "rule", "q": 4, "text": "KWS Espinum\nRGT Kilimanjaro\nKWS Spencer", "usd": 0.0009167}
+{"model": "bielik", "cond": "rule", "q": 5, "text": "SU Marathon\nRGT Kilimanjaro\nLG Optimist", "usd": 0.00092}
+{"model": "bielik", "cond": "rule", "q": 8, "text": "KWS Espinum\nRGT Kilimanjaro\nVanilia", "usd": 0.0009169000000000001}
+{"model": "bielik", "cond": "rule", "q": 6, "text": "KWS Espinum\nLG Keramik\nRGT Furiosa", "usd": 0.0009176}
+{"model": "bielik", "cond": "parse", "q": 6, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"brown_rust\"]}", "usd": 8.44e-05}
+{"model": "bielik", "cond": "parse", "q": 5, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"acid\", \"early\"]}", "usd": 8.71e-05}
+{"model": "bielik", "cond": "parse", "q": 8, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"yellow_rust\"]}", "usd": 8.4e-05}
+{"model": "bielik", "cond": "parse", "q": 9, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"brown_rust\"]}", "usd": 8.47e-05}
+{"model": "bielik", "cond": "parse", "q": 7, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"lodging\", \"septoria\"]}", "usd": 8.189999999999998e-05}
+{"model": "bielik", "cond": "parse", "q": 13, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"frost\"]}", "usd": 8.32e-05}
+{"model": "bielik", "cond": "parse", "q": 12, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"lodging\", \"brown_rust\"]}", "usd": 8.42e-05}
+{"model": "bielik", "cond": "parse", "q": 14, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"early\", \"yellow_rust\"]}", "usd": 8.49e-05}
+{"model": "bielik", "cond": "parse", "q": 15, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"septoria\"]}", "usd": 8.329999999999999e-05}
+{"model": "bielik", "cond": "parse", "q": 17, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"frost\", \"lodging\"]}", "usd": 8.28e-05}
+{"model": "bielik", "cond": "parse", "q": 20, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\"]}", "usd": 7.82e-05}
+{"model": "bielik", "cond": "parse", "q": 21, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"early\", \"fusarium\", \"septoria\"]}", "usd": 8.35e-05}
+{"model": "bielik", "cond": "parse", "q": 22, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"sprouting\"]}", "usd": 7.890000000000001e-05}
+{"model": "bielik", "cond": "parse", "q": 23, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"acid\"]}", "usd": 8.109999999999999e-05}
+{"model": "gpt-low", "cond": "rule", "q": 23, "text": "KWS Spencer\n\nTylko ta odmiana spełnia podane kryteria zimotrwałości i tolerancji zakwaszenia.", "usd": 0.005736}
+{"model": "gptoss", "cond": "list", "q": 1, "text": "Euforia\nOpoka\nFormacja", "usd": 0.00011669999999999999}
+{"model": "gpt-low", "cond": "parse", "q": 10, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"bread\",\"early\"]}", "usd": 0.000422}
+{"model": "gptoss", "cond": "list", "q": 3, "text": "RGT Kilimanjaro  \nRevolver  \nArevus", "usd": 0.00011085}
+{"model": "gptoss", "cond": "list", "q": 2, "text": "RGT Bilanz\nSymetria\nChevignon", "usd": 0.00016485}
+{"model": "gptoss", "cond": "list", "q": 11, "text": "RGT Kilimanjaro  \nRGT Diplom  \nChevignon", "usd": 0.00015795}
+{"model": "gptoss", "cond": "list", "q": 4, "text": "Opoka  \nPallas  \nSU Banatus", "usd": 0.00021164999999999997}
+{"model": "gptoss", "cond": "list", "q": 7, "text": "RGT Kilimanjaro  \nLG Optimist  \nKWS Lirum", "usd": 0.00019109999999999996}
+{"model": "gptoss", "cond": "list", "q": 8, "text": "LG Optimist\nPallas\nRevolver", "usd": 0.0002037}
+{"model": "gptoss", "cond": "list", "q": 10, "text": "Linus\nSU Banatus\nBłyskawica", "usd": 0.00019590000000000002}
+{"model": "gptoss", "cond": "list", "q": 15, "text": "Sova  \nRGT Bilanz  \nHyvega", "usd": 0.00016215}
+{"model": "gptoss", "cond": "list", "q": 13, "text": "Revolver  \nArevus  \nBright", "usd": 0.00020745}
+{"model": "gptoss", "cond": "list", "q": 14, "text": "Błyskawica  \nAsory  \nRGT Provision", "usd": 0.00022275}
+{"model": "gptoss", "cond": "list", "q": 12, "text": "RGT Diplom  \nKnut  \nSymetria", "usd": 0.00027104999999999995}
+{"model": "gptoss", "cond": "list", "q": 9, "text": "Opoka  \nSU Banatus  \nSY Orofino", "usd": 0.00030779999999999995}
+{"model": "gptoss", "cond": "table", "q": 1, "text": "Emocja  \nLG Optimist  \nRGT Furiosa", "usd": 0.0014217}
+{"model": "gptoss", "cond": "table", "q": 2, "text": "Vanilia  \nEmocja  \nIndiana", "usd": 0.00157905}
+{"model": "gptoss", "cond": "table", "q": 7, "text": "Bestia\nEmocja\nIndiana", "usd": 0.0015901499999999998}
+{"model": "gptoss", "cond": "table", "q": 0, "text": "Emocja\nVanilia\nLG Optimist", "usd": 0.00194655}
+{"model": "gptoss", "cond": "table", "q": 17, "text": "Indiana  \nVanilia  \nEmocja", "usd": 0.0014206499999999999}
+{"model": "gptoss", "cond": "table", "q": 4, "text": "Bestia  \nIndiana  \nVanilia", "usd": 0.0017669999999999997}
+{"model": "gptoss", "cond": "table", "q": 13, "text": "RGT Furiosa  \nEmocja  \nLG Optimist", "usd": 0.001536}
+{"model": "gptoss", "cond": "table", "q": 3, "text": "Bulldozer  \nLG Optimist  \nAtlantyda", "usd": 0.0017959500000000002}
+{"model": "gptoss", "cond": "table", "q": 8, "text": "Jamajka\nQueens\nVanilia", "usd": 0.00176655}
+{"model": "gptoss", "cond": "table", "q": 19, "text": "Bestia\nIndiana\nEmocja", "usd": 0.00156735}
+{"model": "gptoss", "cond": "table", "q": 6, "text": "LG Optimist  \nQueens  \nKaprun", "usd": 0.00191475}
+{"model": "gptoss", "cond": "table", "q": 10, "text": "LG Optimist  \nMHR Empatia  \nIntuicja", "usd": 0.00172875}
+{"model": "gptoss", "cond": "table", "q": 12, "text": "Alabama  \nEmocja  \nKaprun", "usd": 0.002097}
+{"model": "gptoss", "cond": "table", "q": 11, "text": "Alabama  \nIndiana  \nVanilia", "usd": 0.0021123}
+{"model": "gptoss", "cond": "table", "q": 16, "text": "Emocja  \nJamajka  \nVanilia", "usd": 0.00212025}
+{"model": "gptoss", "cond": "table", "q": 20, "text": "RGT Furiosa  \nEmocja  \nKWS Donovan", "usd": 0.001668}
+{"model": "gptoss", "cond": "table", "q": 9, "text": "Emocja  \nLG Optimist  \nLG Bronka", "usd": 0.00230505}
+{"model": "gptoss", "cond": "table", "q": 22, "text": "Emocja  \nVanilia  \nKaprun", "usd": 0.0013916999999999998}
+{"model": "gptoss", "cond": "table", "q": 15, "text": "Emocja\nKaprun\nSova", "usd": 0.00239145}
+{"model": "gptoss", "cond": "table", "q": 14, "text": "Bestia\nLG Algebra\nSU Quiz", "usd": 0.0025755}
+{"model": "gptoss", "cond": "table", "q": 5, "text": "RGT Kreuzer  \nLG Algebra  \nBulldozer", "usd": 0.0028455}
+{"model": "gptoss", "cond": "table", "q": 18, "text": "LG Optimist  \nMaxus  \nSU Joran", "usd": 0.0025011}
+{"model": "gptoss", "cond": "table", "q": 21, "text": "LG Optimist\nMHR Empatia\nMaxus", "usd": 0.0021375}
+{"model": "gptoss", "cond": "table", "q": 18, "text": "LG Algebra  \nIntuicja  \nLG Optimist", "usd": 0.0017036999999999998}
+{"model": "gptoss", "cond": "table", "q": 14, "text": "Maxus  \nBestia  \nLG Algebra", "usd": 0.0017985}
+{"model": "gptoss", "cond": "table", "q": 23, "text": "Opoka  \nSanseo  \nElektra", "usd": 0.0028705500000000004}
+{"model": "gptoss", "cond": "table", "q": 21, "text": "Bestia  \nLG Optimist  \nLG Kreuzer", "usd": 0.0019551}
+{"model": "gptoss", "cond": "rule", "q": 6, "text": "Vanilia\nComandor\nIntuicja", "usd": 0.0027901499999999995}
+{"model": "gptoss", "cond": "rule", "q": 1, "text": "Pallas\nMaxus\nFormacja", "usd": 0.0029966999999999997}
+{"model": "gptoss", "cond": "table", "q": 5, "text": "LG Algebra  \nRGT Kreuzer  \nBulldozer", "usd": 0.0020715}
+{"model": "gptoss", "cond": "rule", "q": 0, "text": "Kariatyda  \nPallas  \nMaxus", "usd": 0.0023179499999999996}
+{"model": "gptoss", "cond": "table", "q": 23, "text": "Emocja  \nVanilia  \nLG Bronka", "usd": 0.0027133499999999994}
+{"model": "gptoss", "cond": "rule", "q": 8, "text": "Vanilia\nMaxus\nIntuicja", "usd": 0.00335595}
+{"model": "gptoss", "cond": "rule", "q": 12, "text": "Vanilia\nComandor\nSY Dubaj", "usd": 0.003444}
+{"model": "gptoss", "cond": "rule", "q": 1, "text": "Vanilia  \nQueens  \nPallas", "usd": 0.0035601}
+{"model": "gptoss", "cond": "rule", "q": 11, "text": "Vanilia\nSY Dubaj\nIntuicja", "usd": 0.0035619000000000002}
+{"model": "gptoss", "cond": "rule", "q": 10, "text": "Kariatyda\nPallas\nMaxus", "usd": 0.0037069499999999997}
+{"model": "gptoss", "cond": "parse", "q": 0, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"bread\"]}", "usd": 0.00023055}
+{"model": "gptoss", "cond": "rule", "q": 5, "text": "Kariatyda\nKWS Spencer\nPallas", "usd": 0.0038433}
+{"model": "gptoss", "cond": "rule", "q": 13, "text": "Pallas  \nMaxus  \nKWS Spencer", "usd": 0.0038975999999999998}
+{"model": "gptoss", "cond": "parse", "q": 1, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\",\"lodging\"]}", "usd": 0.0002565}
+{"model": "gptoss", "cond": "parse", "q": 2, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"yellow_rust\",\"lodging\"]}", "usd": 0.00024464999999999996}
+{"model": "gptoss", "cond": "parse", "q": 3, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"early\",\"brown_rust\"]}", "usd": 0.00019635}
+{"model": "gptoss", "cond": "parse", "q": 4, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"frost\",\"septoria\"]}", "usd": 0.000165}
+{"model": "gptoss", "cond": "parse", "q": 5, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"acid\",\"early\"]}", "usd": 0.0001815}
+{"model": "gptoss", "cond": "parse", "q": 6, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\",\"brown_rust\"]}", "usd": 0.00019814999999999996}
+{"model": "gptoss", "cond": "rule", "q": 4, "text": "Vanilia  \n", "usd": 0.0041238}
+{"model": "gptoss", "cond": "rule", "q": 3, "text": "", "usd": 0.0041239499999999995}
+{"model": "gptoss", "cond": "rule", "q": 9, "text": "", "usd": 0.0041236499999999995}
+{"model": "gptoss", "cond": "rule", "q": 2, "text": "", "usd": 0.0041230500000000005}
+{"model": "gptoss", "cond": "parse", "q": 8, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"yellow_rust\"]}", "usd": 0.00015255}
+{"model": "gptoss", "cond": "rule", "q": 14, "text": "", "usd": 0.0041241}
+{"model": "gptoss", "cond": "rule", "q": 6, "text": "", "usd": 0.0041239499999999995}
+{"model": "gptoss", "cond": "rule", "q": 7, "text": "", "usd": 0.00412275}
+{"model": "gptoss", "cond": "parse", "q": 7, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"septoria\",\"lodging\"]}", "usd": 0.00020654999999999998}
+{"model": "gptoss", "cond": "parse", "q": 9, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"frost\",\"brown_rust\"]}", "usd": 0.00021105}
+{"model": "gptoss", "cond": "parse", "q": 18, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"frost\",\"early\"]}", "usd": 0.0001683}
+{"model": "gptoss", "cond": "parse", "q": 10, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"early\"]}", "usd": 0.00021915000000000001}
+{"model": "gptoss", "cond": "parse", "q": 16, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"bread\",\"fusarium\"]}", "usd": 0.00018824999999999997}
+{"model": "gptoss", "cond": "parse", "q": 12, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"lodging\",\"brown_rust\"]}", "usd": 0.000198}
+{"model": "gptoss", "cond": "parse", "q": 11, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"brown_rust\",\"septoria\"]}", "usd": 0.0002013}
+{"model": "gptoss", "cond": "parse", "q": 15, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\",\"septoria\"]}", "usd": 0.00022425}
+{"model": "gptoss", "cond": "parse", "q": 14, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"early\",\"yellow_rust\"]}", "usd": 0.0002355}
+{"model": "gptoss", "cond": "parse", "q": 17, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"frost\", \"lodging\"]}", "usd": 0.00023505000000000002}
+{"model": "gptoss", "cond": "parse", "q": 20, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\"]}", "usd": 0.000177}
+{"model": "gptoss", "cond": "parse", "q": 19, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"fusarium\"]}", "usd": 0.00027075}
+{"model": "gptoss", "cond": "parse", "q": 23, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"acid\"]}", "usd": 0.00015495}
+{"model": "gptoss", "cond": "parse", "q": 21, "text": "{\"poziom\":\"a1\",\"potrzeby\":[\"early\"]}", "usd": 0.0001755}
+{"model": "gptoss", "cond": "rule", "q": 15, "text": "Vanilia\nComandor\nImpresja", "usd": 0.0032044499999999997}
+{"model": "gptoss", "cond": "parse", "q": 13, "text": "{\"poziom\":\"a2\",\"potrzeby\":[\"bread\",\"frost\"]}", "usd": 0.000336}
+{"model": "gptoss", "cond": "parse", "q": 22, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"sprouting\"]}", "usd": 0.00022949999999999997}
+{"model": "gptoss", "cond": "rule", "q": 20, "text": "Pallas\nFormacja\nKariatyda", "usd": 0.0022806}
+{"model": "gptoss", "cond": "rule", "q": 18, "text": "Kariatyda\nPallas\nMaxus", "usd": 0.0029421}
+{"model": "gemma", "cond": "parse", "q": 15, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"septoria\"]}\n```", "usd": 0.00021625}
+{"model": "gemma", "cond": "parse", "q": 2, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"yellow_rust\", \"lodging\"]}\n```", "usd": 0.00022725}
+{"model": "gemma", "cond": "parse", "q": 19, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"fusarium\"]}\n```", "usd": 0.00023525}
+{"model": "gemma", "cond": "parse", "q": 17, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"frost\", \"lodging\"]}\n```", "usd": 0.0002395}
+{"model": "gemma", "cond": "parse", "q": 14, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"early\", \"yellow_rust\"]}\n```", "usd": 0.00025525}
+{"model": "gemma", "cond": "parse", "q": 4, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"septoria\"]}\n```", "usd": 0.000272}
+{"model": "gemma", "cond": "parse", "q": 10, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"early\"]}\n```", "usd": 0.000276}
+{"model": "gemma", "cond": "parse", "q": 9, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"brown_rust\"]}\n```", "usd": 0.00027425}
+{"model": "gemma", "cond": "parse", "q": 5, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"acid\", \"early\"]}\n```", "usd": 0.0002815}
+{"model": "gemma", "cond": "parse", "q": 1, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"lodging\"]}\n```", "usd": 0.00027775}
+{"model": "gemma", "cond": "parse", "q": 11, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"brown_rust\", \"septoria\"]}\n```", "usd": 0.00028}
+{"model": "gemma", "cond": "parse", "q": 16, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"fusarium\"]}\n```", "usd": 0.00028425}
+{"model": "gemma", "cond": "parse", "q": 3, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"early\", \"brown_rust\"]}\n```", "usd": 0.00029325}
+{"model": "gemma", "cond": "parse", "q": 13, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"frost\"]}\n```", "usd": 0.000295}
+{"model": "gemma", "cond": "parse", "q": 0, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"bread\"]}\n```", "usd": 0.000298}
+{"model": "gemma", "cond": "parse", "q": 6, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"brown_rust\"]}\n```", "usd": 0.00030125}
+{"model": "gemma", "cond": "parse", "q": 18, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"early\"]}\n```", "usd": 0.000303}
+{"model": "gemma", "cond": "parse", "q": 8, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"yellow_rust\"]}\n```", "usd": 0.0003025}
+{"model": "gemma", "cond": "parse", "q": 12, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"lodging\", \"brown_rust\"]}\n```", "usd": 0.00030325}
+{"model": "gemma", "cond": "parse", "q": 7, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"septoria\", \"lodging\"]}\n```", "usd": 0.0003065}
+{"model": "gemini", "cond": "parse", "q": 4, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"septoria\"]}", "usd": 0.00168375}
+{"model": "gemini", "cond": "parse", "q": 2, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"yellow_rust\", \"lodging\"]}", "usd": 0.001836}
+{"model": "gemini", "cond": "parse", "q": 0, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"frost\"]}", "usd": 0.00242625}
+{"model": "gemini", "cond": "parse", "q": 7, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"septoria\", \"lodging\"]}", "usd": 0.00200025}
+{"model": "gemini", "cond": "parse", "q": 5, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"acid\", \"early\"]}", "usd": 0.00203775}
+{"model": "gemini", "cond": "parse", "q": 12, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"lodging\", \"brown_rust\"]}", "usd": 0.001773}
+{"model": "gemini", "cond": "parse", "q": 8, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"yellow_rust\"]}", "usd": 0.00244125}
+{"model": "gemini", "cond": "parse", "q": 3, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"early\", \"brown_rust\"]}", "usd": 0.0024135}
+{"model": "gemini", "cond": "parse", "q": 13, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"frost\"]}", "usd": 0.001932}
+{"model": "gemini", "cond": "parse", "q": 9, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"brown_rust\"]}", "usd": 0.0023055}
+{"model": "gemini", "cond": "parse", "q": 6, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"brown_rust\"]}", "usd": 0.00237825}
+{"model": "gemini", "cond": "parse", "q": 11, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"brown_rust\", \"septoria\"]}", "usd": 0.00255975}
+{"model": "gemini", "cond": "parse", "q": 10, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"early\"]}", "usd": 0.00264375}
+{"model": "gemini", "cond": "parse", "q": 1, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"lodging\"]}", "usd": 0.00304275}
+{"model": "gemma", "cond": "parse", "q": 21, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"early\"]}\n```", "usd": 0.0002395}
+{"model": "gemini", "cond": "parse", "q": 14, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"early\", \"yellow_rust\"]}", "usd": 0.002631}
+{"model": "gemini", "cond": "parse", "q": 16, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"bread\", \"fusarium\"]}", "usd": 0.0016695}
+{"model": "gemini", "cond": "parse", "q": 15, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\", \"septoria\"]}", "usd": 0.00289425}
+{"model": "gemini", "cond": "parse", "q": 17, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"frost\", \"lodging\"]}", "usd": 0.0017955}
+{"model": "gemma", "cond": "parse", "q": 22, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"sprouting\"]}\n```", "usd": 0.00026425}
+{"model": "gemini", "cond": "parse", "q": 19, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"fusarium\"]}", "usd": 0.00200175}
+{"model": "gemini", "cond": "parse", "q": 18, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"frost\", \"early\"]}", "usd": 0.0021705}
+{"model": "gemini", "cond": "parse", "q": 20, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"bread\"]}", "usd": 0.002208}
+{"model": "gemma", "cond": "parse", "q": 20, "text": "```json\n{\"poziom\": \"a2\", \"potrzeby\": [\"bread\"]}\n```", "usd": 0.000296}
+{"model": "gemini", "cond": "parse", "q": 22, "text": "{\"poziom\": \"a2\", \"potrzeby\": [\"sprouting\"]}", "usd": 0.00227625}
+{"model": "gemma", "cond": "parse", "q": 23, "text": "```json\n{\"poziom\": \"a1\", \"potrzeby\": [\"acid\"]}\n```", "usd": 0.00029725}
+{"model": "gemini", "cond": "parse", "q": 21, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"early\"]}", "usd": 0.00260025}
+{"model": "gemini", "cond": "parse", "q": 23, "text": "{\"poziom\": \"a1\", \"potrzeby\": [\"acid\"]}", "usd": 0.00230475}

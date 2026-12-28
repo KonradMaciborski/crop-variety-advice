@@ -1,0 +1,42 @@
+as the system states it (200 similar cases)                held 7973 of 9974 = 79.9%, mean over harvests 80.8% (lowest 51%, highest 100%) | mean absolute error 0.13722, found minus stated -0.03547, stated error 0.22727 t/ha
+   earlier cases to learn from, by last harvest of the list: {2008: 1186, 2009: 1338, 2010: 1602, 2011: 1834, 2012: 2013, 2013: 2111, 2014: 2443, 2015: 2545, 2016: 2692, 2017: 2924, 2018: 3086, 2019: 3376, 2020: 3636, 2021: 3886, 2022: 4260, 2023: 4515, 2024: 4835, 2025: 5052}
+   harvest 2009: held 72 of 72 = 100% | mean absolute error 0.12097, found minus stated +0.06393, stated error 0.30556 t/ha
+   harvest 2010: held 527 of 564 = 93% | mean absolute error 0.12452, found minus stated +0.00635, stated error 0.29319 t/ha
+   harvest 2011: held 473 of 594 = 80% | mean absolute error 0.16580, found minus stated +0.01807, stated error 0.27007 t/ha
+   harvest 2012: held 424 of 630 = 67% | mean absolute error 0.18459, found minus stated -0.06810, stated error 0.22619 t/ha
+   harvest 2013: held 526 of 650 = 81% | mean absolute error 0.16631, found minus stated -0.13371, stated error 0.25289 t/ha
+   harvest 2014: held 437 of 594 = 74% | mean absolute error 0.19508, found minus stated -0.09525, stated error 0.26343 t/ha
+   harvest 2015: held 502 of 588 = 85% | mean absolute error 0.14987, found minus stated -0.06858, stated error 0.26151 t/ha
+   harvest 2016: held 480 of 545 = 88% | mean absolute error 0.11659, found minus stated -0.04307, stated error 0.24246 t/ha
+   harvest 2017: held 466 of 588 = 79% | mean absolute error 0.12148, found minus stated -0.03687, stated error 0.20100 t/ha
+   harvest 2018: held 500 of 574 = 87% | mean absolute error 0.10498, found minus stated -0.07220, stated error 0.18645 t/ha
+   harvest 2019: held 485 of 623 = 78% | mean absolute error 0.12009, found minus stated -0.00142, stated error 0.22448 t/ha
+   harvest 2020: held 593 of 629 = 94% | mean absolute error 0.08285, found minus stated -0.00776, stated error 0.21273 t/ha
+   harvest 2021: held 543 of 659 = 82% | mean absolute error 0.11586, found minus stated -0.02115, stated error 0.21363 t/ha
+   harvest 2022: held 363 of 590 = 62% | mean absolute error 0.16077, found minus stated +0.00509, stated error 0.19139 t/ha
+   harvest 2023: held 443 of 561 = 79% | mean absolute error 0.10625, found minus stated +0.06437, stated error 0.18804 t/ha
+   harvest 2024: held 255 of 497 = 51% | mean absolute error 0.21772, found minus stated -0.02232, stated error 0.20002 t/ha
+   harvest 2025: held 429 of 486 = 88% | mean absolute error 0.10015, found minus stated -0.07616, stated error 0.20597 t/ha
+   harvest 2026: held 455 of 530 = 86% | mean absolute error 0.09988, found minus stated -0.05784, stated error 0.21162 t/ha
+100 similar cases                                          held 7968 of 9974 = 79.9%, mean over harvests 80.8% (lowest 50%, highest 100%) | mean absolute error 0.13722, found minus stated -0.03547, stated error 0.22789 t/ha
+400 similar cases                                          held 7847 of 9974 = 78.7%, mean over harvests 79.7% (lowest 51%, highest 100%) | mean absolute error 0.13722, found minus stated -0.03547, stated error 0.21867 t/ha
+all earlier cases with as many names                       held 7815 of 9974 = 78.4%, mean over harvests 79.4% (lowest 47%, highest 100%) | mean absolute error 0.13722, found minus stated -0.03547, stated error 0.22459 t/ha
+all earlier cases                                          held 8703 of 9974 = 87.3%, mean over harvests 87.5% (lowest 62%, highest 97%) | mean absolute error 0.13722, found minus stated -0.03547, stated error 0.27259 t/ha
+price without the correction, 200 similar cases            held 7205 of 9974 = 72.2%, mean over harvests 73.6% (lowest 48%, highest 100%) | mean absolute error 0.16494, found minus stated -0.10200, stated error 0.22736 t/ha
+only winter_wheat                                          held 5631 of 7217 = 78.0%, mean over harvests 78.3% (lowest 46%, highest 93%) | mean absolute error 0.14442, found minus stated -0.04940, stated error 0.22158 t/ha
+only winter_barley                                         held 1623 of 1966 = 82.6%, mean over harvests 81.0% (lowest 47%, highest 100%) | mean absolute error 0.11868, found minus stated +0.01331, stated error 0.22499 t/ha
+only spring_barley                                         held 719 of 791 = 90.9%, mean over harvests 91.6% (lowest 63%, highest 100%) | mean absolute error 0.11756, found minus stated -0.02960, stated error 0.28480 t/ha
+   2012 winter_wheat                                       held 227 of 428 = 53.0%, mean over harvests 53.0% (lowest 53%, highest 53%) | mean absolute error 0.21970, found minus stated -0.08469, stated error 0.21301 t/ha
+   2012 winter_barley                                      held 146 of 146 = 100.0%, mean over harvests 100.0% (lowest 100%, highest 100%) | mean absolute error 0.09381, found minus stated -0.01565, stated error 0.21993 t/ha
+   2012 spring_barley                                      held 51 of 56 = 91.1%, mean over harvests 91.1% (lowest 91%, highest 91%) | mean absolute error 0.15291, found minus stated -0.07795, stated error 0.34321 t/ha
+   2020 winter_wheat                                       held 416 of 450 = 92.4%, mean over harvests 92.4% (lowest 92%, highest 92%) | mean absolute error 0.08560, found minus stated -0.01913, stated error 0.21851 t/ha
+   2020 winter_barley                                      held 150 of 152 = 98.7%, mean over harvests 98.7% (lowest 99%, highest 99%) | mean absolute error 0.06547, found minus stated +0.04763, stated error 0.16474 t/ha
+   2020 spring_barley                                      held 27 of 27 = 100.0%, mean over harvests 100.0% (lowest 100%, highest 100%) | mean absolute error 0.13486, found minus stated -0.13011, stated error 0.38667 t/ha
+   2023 winter_wheat                                       held 356 of 463 = 76.9%, mean over harvests 76.9% (lowest 77%, highest 77%) | mean absolute error 0.11101, found minus stated +0.07013, stated error 0.17933 t/ha
+   2023 winter_barley                                      held 56 of 67 = 83.6%, mean over harvests 83.6% (lowest 84%, highest 84%) | mean absolute error 0.08274, found minus stated +0.04861, stated error 0.22642 t/ha
+   2023 spring_barley                                      held 31 of 31 = 100.0%, mean over harvests 100.0% (lowest 100%, highest 100%) | mean absolute error 0.08604, found minus stated +0.01244, stated error 0.23516 t/ha
+   2024 winter_wheat                                       held 205 of 447 = 45.9%, mean over harvests 45.9% (lowest 46%, highest 46%) | mean absolute error 0.23075, found minus stated -0.02452, stated error 0.19447 t/ha
+   2024 winter_barley                                      held 43 of 43 = 100.0%, mean over harvests 100.0% (lowest 100%, highest 100%) | mean absolute error 0.07159, found minus stated -0.04924, stated error 0.19256 t/ha
+   2024 spring_barley                                      held 7 of 7 = 100.0%, mean over harvests 100.0% (lowest 100%, highest 100%) | mean absolute error 0.28376, found minus stated +0.28376, stated error 0.60000 t/ha
+cases by number of names and whether fewer than 200 earlier cases existed: {(3, False): 6788, (2, False): 1802, (1, False): 1384}
+ratio by last harvest of the list: {2008: 0.679, 2009: 0.748, 2010: 0.761, 2011: 0.791, 2012: 0.796, 2013: 0.797, 2014: 0.788, 2015: 0.775, 2016: 0.768, 2017: 0.778, 2018: 0.778, 2019: 0.789, 2020: 0.794, 2021: 0.796, 2022: 0.802, 2023: 0.819, 2024: 0.814, 2025: 0.803}

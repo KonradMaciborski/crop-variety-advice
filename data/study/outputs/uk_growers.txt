@@ -1,0 +1,23 @@
+== winter_wheat: harvest, share of the area covered, sown varieties and system over the mean of the list (dt/ha), difference
+   2019   49%  sown +0.6  system, same end use -0.0  difference -0.6
+   2020   31%  sown -1.3  system, same end use -1.4  difference -0.1
+   2021   56%  sown +0.5  system, same end use +0.2  difference -0.2
+   2022   51%  sown +2.2  system, same end use +1.6  difference -0.6
+   2023   65%  sown +0.5  system, same end use +1.4  difference +0.9
+   2024   57%  sown +0.1  system, same end use +2.1  difference +2.0
+   2025   60%  sown +0.9  system, same end use +1.6  difference +0.6
+   2026   57%  sown -0.0  system, same end use +1.2  difference +1.2
+   mean difference +0.40, better in 4 of 8; not judged {('Mulika', 2020): 5}
+   by end use: {'group 1': (0.9, 17), 'hard feed': (0.9, 18), 'group 2': (-0.5, 8), 'soft': (-0.5, 6)}
+   harvests since the variety was first listed: sown 5.9, system 4.9
+== oilseed_rape: harvest, share of the area covered, sown varieties and system over the mean of the list (dt/ha), difference
+   2019   10%  sown +0.1  system, same end use -0.2  difference -0.3
+   2020    7%  sown -0.6  system, same end use -0.0  difference +0.5
+   2021   28%  sown +1.4  system, same end use +2.0  difference +0.6
+   2022   41%  sown +1.5  system, same end use +2.6  difference +1.1
+   2023   47%  sown +0.9  system, same end use +1.9  difference +1.0
+   2024   30%  sown -0.6  system, same end use +1.2  difference +1.7
+   2025   11%  sown -3.3  system, same end use +1.9  difference +5.2
+   mean difference +1.42, better in 6 of 7; not judged {('Campus', 2019): 10, ('DK Exalte', 2019): 5, ('Campus', 2020): 11, ('Elgar', 2020): 7, ('Campus', 2021): 6, ('Campus', 2022): 5, ('Campus', 2023): 5, ('Aurelia', 2025): 10, ('Ramses', 2025): 8, ('Ambassador', 2025): 7, ('Acacia', 2025): 6, ('Attica', 2025): 6}
+   by end use: {None: (1.3, 19)}
+   harvests since the variety was first listed: sown 3.7, system 2.6

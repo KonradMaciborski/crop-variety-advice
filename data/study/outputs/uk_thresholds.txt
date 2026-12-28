@@ -1,0 +1,63 @@
+thresholds -1, 1 need(s): 501 questions, fewer than three varieties fit in 1%, none in 0%
+      whole system: 100%, where three fit 100%, +2.3823 dt/ha
+      SAW, equal weights: 98%, where three fit 99%, +1.8148 dt/ha
+      TOPSIS, equal weights: 99%, where three fit 99%, +1.7597 dt/ha
+      list 2 years out of date: 73%, where three fit 73%, +1.0276 dt/ha
+      price, all cases: 1.4 promised, 1.0 found, cost yield in 179 of 258, from 2 dt/ha on in 51 of 56
+      price, every named variety judged: 1.3 promised, 1.0 found, cost yield in 85 of 115, from 2 dt/ha on in 22 of 23
+thresholds -1, 2 need(s): 1737 questions, fewer than three varieties fit in 4%, none in 1%
+      whole system: 99%, where three fit 100%, +1.9183 dt/ha
+      SAW, equal weights: 91%, where three fit 94%, +1.3568 dt/ha
+      TOPSIS, equal weights: 93%, where three fit 96%, +1.3302 dt/ha
+      list 2 years out of date: 66%, where three fit 68%, +0.7388 dt/ha
+      price, all cases: 1.6 promised, 1.2 found, cost yield in 1358 of 1785, from 2 dt/ha on in 428 of 459
+      price, every named variety judged: 1.4 promised, 1.3 found, cost yield in 569 of 720, from 2 dt/ha on in 152 of 159
+thresholds -1, 3 need(s): 3735 questions, fewer than three varieties fit in 12%, none in 5%
+      whole system: 95%, where three fit 100%, +1.4645 dt/ha
+      SAW, equal weights: 78%, where three fit 86%, +1.1821 dt/ha
+      TOPSIS, equal weights: 81%, where three fit 89%, +1.1307 dt/ha
+      list 2 years out of date: 59%, where three fit 65%, +0.4761 dt/ha
+      price, all cases: 1.8 promised, 1.3 found, cost yield in 4309 of 5495, from 2 dt/ha on in 1621 of 1784
+      price, every named variety judged: 1.8 promised, 1.6 found, cost yield in 1755 of 2132, from 2 dt/ha on in 578 of 613
+thresholds +0, 1 need(s): 501 questions, fewer than three varieties fit in 8%, none in 2%
+      whole system: 98%, where three fit 100%, +1.7169 dt/ha
+      SAW, equal weights: 87%, where three fit 92%, +1.8148 dt/ha
+      TOPSIS, equal weights: 88%, where three fit 93%, +1.7597 dt/ha
+      list 2 years out of date: 62%, where three fit 65%, +0.5567 dt/ha
+      price, all cases: 2.2 promised, 1.7 found, cost yield in 296 of 369, from 2 dt/ha on in 144 of 155
+      price, every named variety judged: 2.0 promised, 1.7 found, cost yield in 124 of 156, from 2 dt/ha on in 52 of 55
+thresholds +0, 2 need(s): 1737 questions, fewer than three varieties fit in 26%, none in 8%
+      whole system: 92%, where three fit 100%, +0.8927 dt/ha
+      SAW, equal weights: 67%, where three fit 82%, +1.3568 dt/ha
+      TOPSIS, equal weights: 68%, where three fit 84%, +1.3302 dt/ha
+      list 2 years out of date: 49%, where three fit 59%, +0.0148 dt/ha
+      price, all cases: 2.4 promised, 1.5 found, cost yield in 1897 of 2356, from 2 dt/ha on in 976 of 1090
+      price, every named variety judged: 2.3 promised, 1.8 found, cost yield in 757 of 912, from 2 dt/ha on in 362 of 401
+thresholds +0, 3 need(s): 3735 questions, fewer than three varieties fit in 57%, none in 23%
+      whole system: 77%, where three fit 100%, +0.4297 dt/ha
+      SAW, equal weights: 44%, where three fit 74%, +1.1821 dt/ha
+      TOPSIS, equal weights: 45%, where three fit 77%, +1.1307 dt/ha
+      list 2 years out of date: 37%, where three fit 56%, -0.2881 dt/ha
+      price, all cases: 2.6 promised, 1.5 found, cost yield in 4355 of 5600, from 2 dt/ha on in 2437 of 2885
+      price, every named variety judged: 2.6 promised, 2.0 found, cost yield in 1976 of 2379, from 2 dt/ha on in 1082 of 1235
+thresholds +1, 1 need(s): 501 questions, fewer than three varieties fit in 41%, none in 19%
+      whole system: 81%, where three fit 100%, +1.2637 dt/ha
+      SAW, equal weights: 55%, where three fit 82%, +1.8148 dt/ha
+      TOPSIS, equal weights: 54%, where three fit 82%, +1.7597 dt/ha
+      list 2 years out of date: 42%, where three fit 60%, +0.2839 dt/ha
+      price, all cases: 3.6 promised, 2.7 found, cost yield in 313 of 357, from 2 dt/ha on in 224 of 240
+      price, every named variety judged: 3.5 promised, 3.0 found, cost yield in 133 of 148, from 2 dt/ha on in 91 of 95
+thresholds +1, 2 need(s): 1737 questions, fewer than three varieties fit in 84%, none in 56%
+      whole system: 44%, where three fit 100%, +0.9177 dt/ha
+      SAW, equal weights: 22%, where three fit 75%, +1.3568 dt/ha
+      TOPSIS, equal weights: 21%, where three fit 73%, +1.3302 dt/ha
+      list 2 years out of date: 16%, where three fit 57%, +0.1148 dt/ha
+      price, all cases: 3.2 promised, 1.9 found, cost yield in 860 of 1084, from 2 dt/ha on in 576 of 657
+      price, every named variety judged: 3.1 promised, 2.4 found, cost yield in 408 of 500, from 2 dt/ha on in 267 of 297
+thresholds +1, 3 need(s): 3735 questions, fewer than three varieties fit in 98%, none in 85%
+      whole system: 15%, where three fit 100%, +0.8519 dt/ha
+      SAW, equal weights: 6%, where three fit 74%, +1.1821 dt/ha
+      TOPSIS, equal weights: 6%, where three fit 75%, +1.1307 dt/ha
+      list 2 years out of date: 4%, where three fit 55%, +0.1170 dt/ha
+      price, all cases: 3.0 promised, 1.7 found, cost yield in 525 of 692, from 2 dt/ha on in 351 of 419
+      price, every named variety judged: 2.8 promised, 2.1 found, cost yield in 296 of 366, from 2 dt/ha on in 194 of 211

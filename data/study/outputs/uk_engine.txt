@@ -1,0 +1,13 @@
+gain over the mean of the list in force, dt/ha, by rule; last column: harvests that every rule can serve, 70
+  mean of 1                winter_wheat: +2.6802 winter_barley: +3.3638 spring_barley: +1.7561 oilseed_rape: +0.9264 | all +2.2056, better in 79 of 87 | +2.3309
+  mean of 2                winter_wheat: +3.1279 winter_barley: +3.6063 spring_barley: +1.8202 oilseed_rape: +1.0236 | all +2.4194, better in 81 of 87 | +2.4947
+  mean of 3                winter_wheat: +3.1151 winter_barley: +3.6275 spring_barley: +1.7804 oilseed_rape: +1.0728 | all +2.4224, better in 82 of 87 | +2.4389
+  mean of 4                winter_wheat: +3.3245 winter_barley: +3.7269 spring_barley: +1.8496 oilseed_rape: +1.1008 | all +2.5252, better in 84 of 87 | +2.5402
+  mean of 5                winter_wheat: +3.1952 winter_barley: +3.7131 spring_barley: +1.8814 oilseed_rape: +1.1008 | all +2.4974, better in 84 of 87 | +2.5278
+  three, weights 3-2-1     winter_wheat: +3.0816 winter_barley: +3.6775 spring_barley: +1.8096 oilseed_rape: +0.9706 | all +2.4107, better in 80 of 87 | +2.4702
+  five, weights 5-4-3-2-1  winter_wheat: +3.1932 winter_barley: +3.6627 spring_barley: +1.8629 oilseed_rape: +1.0705 | all +2.4723, better in 82 of 87 | +2.5212
+  three, shrunk            winter_wheat: +3.1151 winter_barley: +3.6275 spring_barley: +1.8224 oilseed_rape: +1.0728 | all +2.4335, better in 82 of 87 | +2.4527
+  five, shrunk             winter_wheat: +3.1749 winter_barley: +3.6949 spring_barley: +1.8881 oilseed_rape: +1.0717 | all +2.4827, better in 83 of 87 | +2.5124
+  ridge                    winter_wheat: +3.0385 winter_barley: +3.6197 spring_barley: +1.7859 oilseed_rape: +1.1158 | all +2.4097, better in 67 of 70 | +2.4097
+  forest                   winter_wheat: +2.6613 winter_barley: +3.9263 spring_barley: +1.7120 oilseed_rape: +1.1694 | all +2.3776, better in 67 of 70 | +2.3776
+number of varieties named (mean of three harvests): 1: +4.0098 +5.1002 +2.2564 +1.1973, better in 74 of 87 | 2: +3.4458 +3.9065 +1.8677 +1.2183, better in 81 of 87 | 3: +3.1151 +3.6275 +1.7804 +1.0728, better in 82 of 87 | 5: +2.6973 +3.0112 +1.5604 +0.7232, better in 82 of 87

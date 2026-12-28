@@ -1,0 +1,29 @@
+Licences of the data
+
+The code is under the MIT licence (LICENSE). The files in data/ come from different sources and keep their terms:
+
+data/raw/coboru/     Trial results, descriptive lists, recommended lists and register of varieties, Research Centre for
+                     Cultivar Testing (COBORU), Slupia Wielka. Passed on with the source named. https://coboru.gov.pl
+                     wheat2025*.json and wheat_names.json in data/pilot-variety/ hold values from these files.
+data/pilot-variety/kenya_maize_2024.json
+                     Names, years, altitudes and descriptions of maize varieties read from the National Crop Variety List,
+                     2024 edition, Kenya Plant Health Inspectorate Service (KEPHIS). The list states no licence.
+                     https://www.kephis.go.ke
+data/pilot-variety/kenya_wards*.json, kenya_counties.json, kenya_fields.json
+                     Numbers computed from geoBoundaries (Kenya; sub-counties IEBC and OCHA, CC BY 3.0 IGO; wards Omare,
+                     CC BY 4.0), WorldPop 2020 (CC BY 4.0), SRTM heights and ESA WorldCover (CC BY 4.0) from geodata, and the
+                     crop type masks of GEOGLAM (CC BY 4.0).
+data/pilot-variety/uk_regions.json
+                     Regions computed from the boundaries of geoBoundaries (Office for National Statistics, Open Government
+                     Licence) and the borders of the regions in the handbook of AHDB.
+Questions from Kenya and answers of the service (kenya_*.json, claims_kenya.json, service_mentions_sample.json,
+log_answers.jsonl, advise*, revised_kenya*)
+                     farmerchat-queries-large, Digital Green, CC BY 4.0.
+                     https://huggingface.co/datasets/DigiGreen/farmerchat-queries-large
+
+The Recommended Lists of AHDB are not included. Answers about the United Kingdom name single varieties and values of these lists,
+(c) Agriculture and Horticulture Development Board.
+
+Everything else in data/, that is the questions written for the study, the readings, the answers of the models, the verdicts and
+the printed results, is under the Creative Commons Attribution 4.0 International licence (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/legalcode. Please name the sources above as well.

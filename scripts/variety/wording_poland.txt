@@ -1,0 +1,25 @@
+# 24 new Polish questions for the judgement of the present wording, written before any of the tested models saw them. Marks as in study_poland.txt.
+Lubuskie. {lodging|Pszenica kładzie mi się przy każdej burzy}. Jaką ozimą odmianę wziąć na jesień?
+Jaka pszenica ozima do podlaskiego, {frost|żeby przetrwała mroźną zimę}? {a1|Nawożę skromnie, na grzyby nie pryskam}.
+Kujawsko-pomorskie, {bread|umowa z młynem na pszenicę klasy A}, {a2|azotu daję 190 kg i robię trzy zabiegi fungicydem}. Co zasiać z ozimych?
+Mazowieckie, {brown_rust|na liściach co roku mam rdzę brunatną}. Jaka odmiana pszenicy ozimej będzie zdrowsza?
+Pszenica ozima w śląskim, {late_sowing|wejdę w pole najwcześniej 20 listopada}. {a2|Potem prowadzę ją intensywnie, z pełną ochroną}. Co wybrać?
+Opolskie, {septoria|septorioza niszczy mi liście}, {lodging|a zboże często wylega}. Którą pszenicę ozimą polecacie?
+Świętokrzyskie, {acid|pH gleby 4,9}. {bread|Ziarno chcę oddać do piekarni}. Jaka pszenica ozima?
+Zachodniopomorskie. {yellow_rust|Boję się rdzy żółtej, dwa lata temu zniszczyła mi łan}. {a2|Nawożenie wysokie, fungicydy według programu}. Jaką pszenicę ozimą siać?
+Łódzkie, {early|kombajn mogę mieć tylko na początku żniw}. Szukam wczesnej pszenicy ozimej.
+Dolnośląskie, {fusarium|odrzucili mi partię ziarna za fuzariozę kłosów}. {a2|Uprawa intensywna, trzy fungicydy}. Jaka pszenica ozima na ten rok?
+Małopolskie, {sprouting|ziarno porasta mi w kłosach, bo lato jest mokre}. {a1|Fungicydów nie używam, azotu daję mało}. Jaką ozimą pszenicę posiać?
+Lubelskie. Która pszenica ozima plonuje najlepiej, jeśli {a1|sypię mało nawozu i nie robię oprysków na grzyby}?
+Podkarpackie, {?kamien/górk/skłon/stok|pole kamieniste na stoku}. Jaką odmianę pszenicy ozimej posiać?
+Wielkopolskie, {?susz/desz/such|od kwietnia nie ma u nas deszczu}. {a2|Nawożę wysoko i chronię przed grzybami}. Która pszenica ozima?
+Pomorskie. {?gołęb/żuraw/ptak/gęs|Żurawie wydziobują mi zasiewy}. Jaka pszenica ozima?
+Warmińsko-mazurskie, {?rzepak/po rz|sieję po rzepaku}. Jaką pszenicę ozimą wybrać, {bread|jeśli ma iść na mąkę}?
+Mazowieckie. {frost|Zimą często wymarza mi pszenica}, {early|a zbierać chcę wcześnie}. Jaka odmiana ozimej?
+Podlaskie, {acid|zakwaszone pole}, {lodging|słoma musi być sztywna}, {frost|a mrozy bywają duże}. Jaka pszenica ozima?
+Śląskie, {yellow_rust|rdza żółta} i {septoria|septorioza liści}, {a1|a oprysków na grzyby nie planuję}. Którą pszenicę ozimą zasiać?
+Kujawsko-pomorskie. {?nasion/cen/tani|Szukam taniego materiału siewnego} pszenicy ozimej. Jaka odmiana?
+Opolskie, {late_sowing|siew pszenicy ozimej wypadnie mi po 15 listopada}, {frost|boję się mrozów}. Jaka odmiana?
+Zachodniopomorskie, {bread|pszenica na chleb}, {fusarium|mało podatna na fuzariozę kłosów} i {brown_rust|odporna na rdzę brunatną}. {a2|Daję dużo azotu i pryskam trzy razy}. Co z ozimych?
+Lubelskie, {?mieszan/hybryd|zastanawiam się nad pszenicą hybrydową}. Jaką pszenicę ozimą radzicie?
+Łódzkie, {sprouting|ziarno nie może porastać}, {bread|bo sprzedaję je do młyna}. Jaka pszenica ozima?

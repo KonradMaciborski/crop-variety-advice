@@ -1,0 +1,287 @@
+{
+"2": {
+"needs": [
+[
+"early"
+]
+]
+},
+"3": {
+"rest": [
+"weather"
+]
+},
+"7": {
+"rest": [
+"time to plant"
+]
+},
+"8": {
+"rest": [
+"soil"
+]
+},
+"9": {
+"needs": [
+[
+"early"
+]
+]
+},
+"14": {
+"needs": [
+[
+"early"
+]
+]
+},
+"15": {
+"rest": [
+"time to plant"
+]
+},
+"17": {
+"rest": [
+"time to plant"
+]
+},
+"20": {
+"rest": [
+"fertili"
+]
+},
+"22": {
+"asks": [
+"choice",
+"other"
+]
+},
+"23": {
+"needs": [
+[
+"drought"
+]
+]
+},
+"24": {
+"needs": [
+[
+"early"
+]
+]
+},
+"25": {
+"needs": [
+[
+"pests"
+]
+]
+},
+"28": {
+"asks": [
+"variety"
+]
+},
+"29": {
+"asks": [
+"choice",
+"variety"
+],
+"needs": [
+[
+"disease"
+]
+],
+"rest": [
+"maintenance"
+]
+},
+"32": {
+"needs": [
+[
+"disease"
+]
+],
+"rest": [
+"crowd"
+]
+},
+"34": {
+"needs": [
+[
+"drought"
+]
+]
+},
+"36": {
+"rest": [
+"time to plant"
+]
+},
+"43": {
+"needs": [
+[
+"early"
+]
+],
+"rest": [
+"beans"
+]
+},
+"44": {
+"asks": [
+"other"
+]
+},
+"45": {
+"asks": [
+"choice",
+"other"
+],
+"rest": [
+"rainfall"
+]
+},
+"49": {
+"rest": [
+"time to plant"
+]
+},
+"50": {
+"rest": [
+"time to plant"
+]
+},
+"51": {
+"needs": [
+[
+"drought"
+]
+]
+},
+"54": {
+"rest": [
+"advice|farming"
+]
+},
+"57": {
+"needs": [
+[
+"drought"
+]
+]
+},
+"59": {
+"asks": [
+"variety"
+]
+},
+"61": {
+"asks": [
+"variety"
+]
+},
+"63": {
+"asks": [
+"choice",
+"variety"
+]
+},
+"65": {
+"needs": [
+[
+"early"
+]
+]
+},
+"67": {
+"rest": [
+"humid"
+]
+},
+"69": {
+"needs": [
+[
+"early"
+]
+]
+},
+"73": {
+"needs": [
+[
+"borers"
+],
+[
+"borers",
+"disease"
+]
+],
+"rest": [
+"yellow"
+]
+},
+"75": {
+"rest": [
+"cowpea|green gram"
+]
+},
+"76": {
+"rest": [
+"time to plant"
+]
+},
+"78": {
+"rest": [
+"waterlog"
+]
+},
+"79": {
+"asks": [
+"other"
+]
+},
+"80": {
+"asks": [
+"other"
+]
+},
+"81": {
+"rest": [
+"time to plant"
+]
+},
+"83": {
+"rest": [
+"heavy rain"
+]
+},
+"88": {
+"rest": [
+"humid"
+]
+},
+"89": {
+"needs": [
+[
+"pests"
+]
+]
+},
+"91": {
+"needs": [
+[
+"pests"
+]
+],
+"rest": [
+"integrat|practice"
+]
+},
+"96": {
+"needs": [
+[
+"early"
+]
+]
+}
+}

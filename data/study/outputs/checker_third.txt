@@ -1,0 +1,13 @@
+accepted answers that the program now rejects: 3 [('I have a farm in Derbyshire. I save my own seed. What winter wheat should I plant?', ['a yield in per cent of the control varieties is no cost']), ('Prowadzę gospodarstwo w województwie świętokrzyskim. Ziarno bierze ode mnie piekarnia, więc musi się nadawać na chleb. Myszy i norniki robią szkody. Jaką pszenicę ozimą posiać?', ['Emocja is not the variety with the najwyższy yield', 'LG Optimist is not the variety with the najwyższy yield']), ('Prowadzę gospodarstwo w województwie podlaskim. Nawożę skromnie, a na grzyby nie pryskam wcale. Ostatniej zimy wymarzło mi pół pola. Co polecicie z pszenicy ozimej?', ['Alabama is not the variety with the najwyższy yield', 'KWS Lirum is not the variety with the najwyższy yield'])]
+a number with one digit changed                    caught 1128 of 1128 (100%)
+a name replaced by another variety of the list     caught 1868 of 1868 (100%)
+a name left out                                    caught 467 of 467 (100%)
+a false claim that there are no others             caught 137 of 137 (100%)
+the yield of a variety praised, although the list cannot compare yields caught 173 of 173 (100%)
+a variety said to be the best or the newest, although the facts do not say so caught 346 of 346 (100%)
+the range of a variety given as the height of the farm caught 172 of 172 (100%)
+the number of another variety                      caught 268 of 268 (100%)
+two names exchanged                                caught 134 of 134 (100%)
+a variety wrongly said to have the highest yield   caught 182 of 182 (100%)
+a height given to a variety for which the list has none caught 1 of 1 (100%)
+two prices exchanged                               caught 106 of 106 (100%)

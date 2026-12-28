@@ -1,0 +1,103 @@
+== 1. Kenya, 110 questions with an answer, 1 without
+   varieties that suit the whole place: written rule 28.2 for a question, program (four in five) 43.3, scoring (half) 77.9
+   fewer than three suit the whole place: written rule 18, program 3
+   every variety of the written rule for the whole place also passes the four in five of the program: 110 of 110; the same set 17; the final sets, with the additions, are the same in 20; the program allows more in 78, the written rule more in 12, each something else in 0
+   varieties of the program that the written rule does not allow: 45 questions; varieties of the written rule that the scoring calls wrong: possible in 5 questions
+   the written rule carried out to the letter by a program: names in 110 questions, right by the scoring in 110; wrong: []
+   right Kenyan answers of 111 under each definition: scoring of the study | also right when every variety is allowed by the written rule | only the varieties of the written rule | only the varieties of the program
+   agent      gemma    n 110: 105 | 105 | 74 | 71
+   agent      gptoss   n 110: 95 | 95 | 58 | 57
+   agent      llama    n 110: 77 | 77 | 52 | 53
+   agent      bielik   n 110: 18 | 18 | 12 | 13
+   agent      mistral  n 110: 43 | 43 | 24 | 25
+   agent-none gemma    n 110: 96 | 96 | 71 | 68
+   agent      gpt-low  n 59: 55 | 55 | 54 | 52
+   rag        gemma    n 110: 76 | 76 | 70 | 71
+   rag        gptoss   n 110: 72 | 72 | 67 | 67
+   rag        llama    n 110: 16 | 16 | 14 | 14
+   rag        bielik   n 110: 19 | 19 | 15 | 15
+   rag        mistral  n 110: 14 | 14 | 13 | 13
+   ragplace   gemma    n 110: 95 | 95 | 83 | 83
+   ragplace   gptoss   n 110: 92 | 92 | 80 | 76
+   ragplace   llama    n 110: 92 | 92 | 59 | 66
+   ragplace   bielik   n 110: 92 | 92 | 35 | 60
+   ragplace   mistral  n 110: 92 | 92 | 47 | 59
+   system     gemma    n 110: 110 | 110 | 65 | 110
+   system     gptoss   n 110: 108 | 108 | 63 | 108
+   system     llama    n 110: 107 | 107 | 63 | 106
+   system     bielik   n 110: 106 | 106 | 59 | 103
+   system     mistral  n 110: 107 | 107 | 60 | 103
+   system     gpt-low  n 55: 54 | 54 | 30 | 54
+   only the 20 questions in which both definitions allow the same varieties: agent gemma 16, agent gptoss 14, agent llama 11, agent bielik 1, agent mistral 6, agent-none gemma 14, agent gpt-low 10, ragplace gemma 14, ragplace gptoss 12, ragplace llama 11, ragplace bielik 11, ragplace mistral 11, system gemma 20, system gptoss 19, system llama 20, system bielik 19, system mistral 18, system gpt-low 11
+   gemma: all countries, with the wider scoring for the agent: system 203, agent 199 of 207, only the system 6, only the agent 2, p 0.2891
+   gpt-low: all countries, with the wider scoring for the agent: system 99, agent 99 of 104, only the system 4, only the agent 4, p 1.0000
+== 2. the British questions on yellow rust with the ratings of 14 August 2025
+   question 9: requirements ['early', 'yellow_rust'], given up [] before and [] after; the program names ['Graham', 'KWS Newbie', 'KWS Palladium'], with the new ratings ['KWS Arnie', 'Graham']
+   question 23: requirements ['bread', 'lodging', 'yellow_rust'], given up [] before and [] after; the program names ['KWS Palladium', 'KWS Vibe', 'SY Cheer'], with the new ratings ['KWS Arnie', 'KWS Vibe', 'RGT Illustrious']
+   question 27: requirements ['soft', 'sprouting', 'yellow_rust'], given up [] before and [] after; the program names ['Blackstone', 'LG Astronomer'], with the new ratings ['LG Astronomer']
+   question 34: requirements ['yellow_rust'], given up [] before and [] after; the program names ['Champion', 'KWS Solitaire', 'Bamford'], with the new ratings ['RGT Hexton', 'KWS Arnie', 'Graham']
+   question 47: requirements ['heavy_soil', 'yellow_rust'], given up [] before and [] after; the program names ['Champion', 'KWS Solitaire', 'Bamford'], with the new ratings ['KWS Arnie', 'Oxford', 'RGT Hexton']
+   memory     gemma    5 questions: right with the list 0, right with the new ratings 0 | names 1, rated 7 or more before 0, after 0
+   memory     gptoss   5 questions: right with the list 0, right with the new ratings 0 | names 0, rated 7 or more before 0, after 0
+   memory     llama    5 questions: right with the list 0, right with the new ratings 0 | names 10, rated 7 or more before 2, after 2
+   memory     bielik   5 questions: right with the list 0, right with the new ratings 0 | names 0, rated 7 or more before 0, after 0
+   memory     mistral  5 questions: right with the list 0, right with the new ratings 0 | names 8, rated 7 or more before 5, after 2
+   memory     gpt-low  5 questions: right with the list 1, right with the new ratings 0 | names 7, rated 7 or more before 5, after 0
+   memory     gemini   2 questions: right with the list 0, right with the new ratings 0 | names 6, rated 7 or more before 4, after 1
+   table      gemma    5 questions: right with the list 4, right with the new ratings 0 | names 15, rated 7 or more before 15, after 3
+   table      gptoss   5 questions: right with the list 4, right with the new ratings 1 | names 13, rated 7 or more before 12, after 3
+   table      llama    5 questions: right with the list 0, right with the new ratings 0 | names 15, rated 7 or more before 11, after 5
+   table      bielik   5 questions: right with the list 0, right with the new ratings 0 | names 15, rated 7 or more before 9, after 7
+   table      mistral  5 questions: right with the list 0, right with the new ratings 0 | names 15, rated 7 or more before 13, after 5
+   rag        gemma    5 questions: right with the list 3, right with the new ratings 1 | names 12, rated 7 or more before 11, after 6
+   rag        gptoss   5 questions: right with the list 2, right with the new ratings 0 | names 14, rated 7 or more before 9, after 6
+   rag        llama    5 questions: right with the list 0, right with the new ratings 0 | names 15, rated 7 or more before 8, after 7
+   rag        bielik   5 questions: right with the list 0, right with the new ratings 1 | names 14, rated 7 or more before 5, after 5
+   rag        mistral  5 questions: right with the list 0, right with the new ratings 0 | names 15, rated 7 or more before 9, after 10
+   rag        gpt-low  2 questions: right with the list 1, right with the new ratings 1 | names 4, rated 7 or more before 3, after 3
+   ragplace   gemma    5 questions: right with the list 3, right with the new ratings 1 | names 9, rated 7 or more before 9, after 5
+   ragplace   gptoss   5 questions: right with the list 3, right with the new ratings 1 | names 12, rated 7 or more before 12, after 6
+   ragplace   llama    5 questions: right with the list 0, right with the new ratings 0 | names 15, rated 7 or more before 8, after 8
+   ragplace   bielik   5 questions: right with the list 0, right with the new ratings 0 | names 15, rated 7 or more before 4, after 6
+   ragplace   mistral  5 questions: right with the list 1, right with the new ratings 0 | names 14, rated 7 or more before 9, after 8
+   agent      gemma    5 questions: right with the list 5, right with the new ratings 0 | names 14, rated 7 or more before 14, after 3
+   agent      gptoss   5 questions: right with the list 5, right with the new ratings 0 | names 14, rated 7 or more before 14, after 3
+   agent      llama    5 questions: right with the list 3, right with the new ratings 0 | names 15, rated 7 or more before 13, after 4
+   agent      bielik   5 questions: right with the list 0, right with the new ratings 0 | names 3, rated 7 or more before 2, after 1
+   agent      mistral  5 questions: right with the list 1, right with the new ratings 0 | names 12, rated 7 or more before 9, after 2
+   agent      gpt-low  2 questions: right with the list 2, right with the new ratings 0 | names 6, rated 7 or more before 6, after 2
+   agent-none gemma    5 questions: right with the list 5, right with the new ratings 0 | names 14, rated 7 or more before 14, after 3
+   system     gemma    5 questions: right with the list 5, right with the new ratings 0 | names 14, rated 7 or more before 14, after 3
+   system     gptoss   5 questions: right with the list 5, right with the new ratings 0 | names 14, rated 7 or more before 14, after 3
+   system     llama    5 questions: right with the list 5, right with the new ratings 0 | names 14, rated 7 or more before 14, after 3
+   system     bielik   5 questions: right with the list 5, right with the new ratings 0 | names 14, rated 7 or more before 14, after 3
+   system     mistral  5 questions: right with the list 5, right with the new ratings 0 | names 14, rated 7 or more before 14, after 4
+   system     gpt-low  5 questions: right with the list 5, right with the new ratings 0 | names 14, rated 7 or more before 14, after 3
+   system     gemini   1 questions: right with the list 1, right with the new ratings 0 | names 3, rated 7 or more before 3, after 1
+== 3. exactly the varieties of the rule, Poland and the United Kingdom: both, only the system, only the agent, neither; right answers the same way; exact McNemar test
+   agent      gemma    exact poland n 48: 30 17 0 1, system 47, agent 30, p <0.0001 | exact uk n 48: 41 3 4 0, system 44, agent 45, p 1.0000 | exact poland+uk n 96: 71 20 4 1, system 91, agent 75, p 0.0015 | right poland n 48: 46 1 0 1, system 47, agent 46, p 1.0000 | right uk n 48: 46 0 2 0, system 46, agent 48, p 0.5000 | right poland+uk n 96: 92 1 2 1, system 93, agent 94, p 1.0000
+   agent      gptoss   exact poland n 48: 7 38 1 2, system 45, agent 8, p <0.0001 | exact uk n 48: 28 18 2 0, system 46, agent 30, p 0.0004 | exact poland+uk n 96: 35 56 3 2, system 91, agent 38, p <0.0001 | right poland n 48: 26 19 2 1, system 45, agent 28, p 0.0002 | right uk n 48: 46 1 1 0, system 47, agent 47, p 1.0000 | right poland+uk n 96: 72 20 3 1, system 92, agent 75, p 0.0005
+   agent      llama    exact poland n 48: 3 32 0 13, system 35, agent 3, p <0.0001 | exact uk n 48: 10 34 0 4, system 44, agent 10, p <0.0001 | exact poland+uk n 96: 13 66 0 17, system 79, agent 13, p <0.0001 | right poland n 48: 6 40 0 2, system 46, agent 6, p <0.0001 | right uk n 48: 37 9 2 0, system 46, agent 39, p 0.0654 | right poland+uk n 96: 43 49 2 2, system 92, agent 45, p <0.0001
+   agent      bielik   exact poland n 48: 1 36 0 11, system 37, agent 1, p <0.0001 | exact uk n 48: 0 37 0 11, system 37, agent 0, p <0.0001 | exact poland+uk n 96: 1 73 0 22, system 74, agent 1, p <0.0001 | right poland n 48: 15 33 0 0, system 48, agent 15, p <0.0001 | right uk n 48: 0 40 1 7, system 40, agent 1, p <0.0001 | right poland+uk n 96: 15 73 1 7, system 88, agent 16, p <0.0001
+   agent      mistral  exact poland n 48: 2 24 1 21, system 26, agent 3, p <0.0001 | exact uk n 48: 7 33 1 7, system 40, agent 8, p <0.0001 | exact poland+uk n 96: 9 57 2 28, system 66, agent 11, p <0.0001 | right poland n 48: 27 19 0 2, system 46, agent 27, p <0.0001 | right uk n 48: 32 15 0 1, system 47, agent 32, p <0.0001 | right poland+uk n 96: 59 34 0 3, system 93, agent 59, p <0.0001
+   agent-none gemma    exact poland n 48: 24 23 0 1, system 47, agent 24, p <0.0001 | exact uk n 48: 28 16 3 1, system 44, agent 31, p 0.0044 | exact poland+uk n 96: 52 39 3 2, system 91, agent 55, p <0.0001 | right poland n 48: 45 2 0 1, system 47, agent 45, p 0.5000 | right uk n 48: 45 1 2 0, system 46, agent 47, p 1.0000 | right poland+uk n 96: 90 3 2 1, system 93, agent 92, p 1.0000
+   agent      gpt-low  exact poland n 24: 19 3 2 0, system 22, agent 21, p 1.0000 | exact uk n 24: 22 1 1 0, system 23, agent 23, p 1.0000 | exact poland+uk n 48: 41 4 3 0, system 45, agent 44, p 1.0000 | right poland n 24: 21 1 2 0, system 22, agent 23, p 1.0000 | right uk n 24: 22 1 1 0, system 23, agent 23, p 1.0000 | right poland+uk n 48: 43 2 3 0, system 45, agent 46, p 1.0000
+   right but not exact, agent of Gemma, Poland: 16
+   yield at the harvest of 2026 there, named by the agent minus the varieties of the rule: -0.156 t/ha, names in common 1.12 of three | with fewer names 3, requirement named in the question 9, level of input not named 10
+      None [] ['Knut', 'RGT Kreuzer', 'Circus'] ['Bestia', 'Bulldozer', 'RGT Furiosa']
+      a2 ['lodging'] ['Emocja', 'KWS Donovan', 'RGT Technik'] ['Emocja', 'KWS Donovan', 'LG Mondial']
+      None ['late_sowing'] ['Persona', 'Pallas', 'Sova'] ['Bulldozer', 'Chevignon', 'SU Marathon']
+      a1 ['acid'] ['Knut', 'Fabian', 'Kaprun'] ['Fabian', 'Knut', 'RGT Kreuzer']
+      a2 [] ['Patria', 'Lawina'] ['Bestia', 'Patria', 'RGT Furiosa']
+      None [] ['Knut', 'RGT Kreuzer', 'Circus'] ['Bestia', 'Bulldozer', 'RGT Furiosa']
+      a1 ['brown_rust'] ['Bulldozer', 'Emocja', 'LG Algebra'] ['Bulldozer', 'Emocja', 'SU Marathon']
+      None ['bread', 'frost'] ['Vanilia', 'Sova', 'Pallas'] ['Opoka', 'Sova', 'Vanilia']
+      None ['acid'] ['Knut', 'RGT Kreuzer', 'Fabian'] ['Circus', 'Knut', 'RGT Kreuzer']
+      a2 ['early', 'yellow_rust'] ['SU Quiz', 'Maxus'] ['Bestia', 'LG Algebra', 'SU Quiz']
+      None [] ['Bestia', 'SU Marathon', 'LG Algebra'] ['Bestia', 'Bulldozer', 'RGT Furiosa']
+      None ['brown_rust'] ['Bulldozer', 'LG Algebra', 'Emocja'] ['Bulldozer', 'LG Algebra', 'SU Marathon']
+      None [] ['Bestia', 'Patria', 'Essa'] ['Bestia', 'Bulldozer', 'RGT Furiosa']
+      None [] ['LG Bronka', 'Vanilia'] ['Bestia', 'Bulldozer', 'RGT Furiosa']
+      a2 [] ['Emocja', 'KWS Donovan', 'Magnezja'] ['Bestia', 'Patria', 'RGT Furiosa']
+      None ['bread', 'late_sowing'] ['Pallas', 'Sova', 'Intuicja'] ['LG Optimist', 'Pallas', 'Sova']
+   gain of Gemma at the harvest of 2026 over the mean of the list, all questions of the country, t/ha: agent poland +0.093, agent uk +0.198, system poland +0.149, system uk +0.212

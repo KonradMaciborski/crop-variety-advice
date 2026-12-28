@@ -1,0 +1,24 @@
+== British harvests up to H-1; ratios [0.814, 0.803]
+  all: held 1149 of 1671 = 68.8% | stated 0.36709, found 0.19370, found minus stated -0.17339, mean absolute error 0.21739, stated error 0.26248 t/ha | offered in 360 of 531, more yield in 314
+  harvest 2025: held 343 of 647 = 53.0% | stated 0.48102, found 0.20747, found minus stated -0.27355, mean absolute error 0.32263, stated error 0.29090 t/ha | offered in 172 of 204, more yield in 150
+  harvest 2026: held 806 of 1024 = 78.7% | stated 0.29510, found 0.18500, found minus stated -0.11011, mean absolute error 0.15090, stated error 0.24453 t/ha | offered in 188 of 327, more yield in 164
+    1 need(s), one of them: n 37, stated 0.17020, found 0.15992 | 13 of 13 | held 30 of 37 = 81.1% | stated 0.17020, found 0.15992, found minus stated -0.01028, mean absolute error 0.08608, stated error 0.17000 t/ha
+    2 need(s), one of them: n 300, stated 0.27078, found 0.14495 | 139 of 157 | held 205 of 300 = 68.3% | stated 0.27078, found 0.14495, found minus stated -0.12583, mean absolute error 0.17538, stated error 0.20570 t/ha
+    2 need(s), together: n 160, stated 0.42035, found 0.28896 | 137 of 137 | held 131 of 160 = 81.9% | stated 0.42035, found 0.28896, found minus stated -0.13139, mean absolute error 0.17218, stated error 0.24069 t/ha
+    3 need(s), one of them: n 836, stated 0.30002, found 0.11526 | 362 of 466 | held 559 of 836 = 66.9% | stated 0.30002, found 0.11526, found minus stated -0.18476, mean absolute error 0.22803, stated error 0.26691 t/ha
+    3 need(s), together: n 338, stated 0.61481, found 0.38957 | 325 of 326 | held 224 of 338 = 66.3% | stated 0.61481, found 0.38957, found minus stated -0.22524, mean absolute error 0.26413, stated error 0.32237 t/ha
+  level a1: held 601 of 827 = 72.7% | stated 0.33682, found 0.18526, found minus stated -0.15155, mean absolute error 0.20045, stated error 0.25793 t/ha
+  level a2: held 548 of 844 = 64.9% | stated 0.39675, found 0.20196, found minus stated -0.19479, mean absolute error 0.23399, stated error 0.26694 t/ha
+== British harvests up to H-2; ratios [0.819, 0.814]
+  all: held 1144 of 1671 = 68.5% | stated 0.37071, found 0.19370, found minus stated -0.17701, mean absolute error 0.21973, stated error 0.26434 t/ha | offered in 360 of 531, more yield in 314
+  harvest 2025: held 323 of 647 = 49.9% | stated 0.48398, found 0.20747, found minus stated -0.27650, mean absolute error 0.32484, stated error 0.28550 t/ha | offered in 174 of 204, more yield in 151
+  harvest 2026: held 821 of 1024 = 80.2% | stated 0.29915, found 0.18500, found minus stated -0.11415, mean absolute error 0.15331, stated error 0.25097 t/ha | offered in 186 of 327, more yield in 163
+    1 need(s), one of them: n 37, stated 0.17194, found 0.15992 | 13 of 13 | held 31 of 37 = 83.8% | stated 0.17194, found 0.15992, found minus stated -0.01202, mean absolute error 0.08639, stated error 0.16595 t/ha
+    2 need(s), one of them: n 300, stated 0.27326, found 0.14495 | 141 of 159 | held 205 of 300 = 68.3% | stated 0.27326, found 0.14495, found minus stated -0.12830, mean absolute error 0.17711, stated error 0.20053 t/ha
+    2 need(s), together: n 160, stated 0.42442, found 0.28896 | 137 of 137 | held 130 of 160 = 81.2% | stated 0.42442, found 0.28896, found minus stated -0.13546, mean absolute error 0.17493, stated error 0.24137 t/ha
+    3 need(s), one of them: n 836, stated 0.30298, found 0.11526 | 364 of 469 | held 548 of 836 = 65.6% | stated 0.30298, found 0.11526, found minus stated -0.18771, mean absolute error 0.23011, stated error 0.26811 t/ha
+    3 need(s), together: n 338, stated 0.62108, found 0.38957 | 325 of 326 | held 230 of 338 = 68.0% | stated 0.62108, found 0.38957, found minus stated -0.23151, mean absolute error 0.26768, stated error 0.33328 t/ha
+  level a1: held 595 of 827 = 71.9% | stated 0.34013, found 0.18526, found minus stated -0.15487, mean absolute error 0.20236, stated error 0.25816 t/ha
+  level a2: held 549 of 844 = 65.0% | stated 0.40067, found 0.20196, found minus stated -0.19871, mean absolute error 0.23674, stated error 0.27039 t/ha
+   harvest 2025 with the error of the other Polish harvest (0.24 t/ha): held 344 of 647
+   harvest 2026 with the error of the other Polish harvest (0.55 t/ha): held 995 of 1024

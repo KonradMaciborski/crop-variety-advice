@@ -1,0 +1,13 @@
+needs | reading | cases | names that meet every need of the farmer | answers in which every name does | dt/ha over the list at the next harvest, mean over crops and harvests
+1 | read rightly                |    463 | 100% | 100% | +1.8651 (67)
+1 | one need missed             |    463 |  49% |  26% | +2.8252 (67)
+1 | one need added              |   3239 |  99% |  99% | +0.9533 (67)
+1 | one need taken for another  |   3239 |  50% |  24% | +1.6916 (67)
+2 | read rightly                |   1284 | 100% | 100% | +1.2282 (67)
+2 | one need missed             |   2568 |  55% |  27% | +1.9971 (67)
+2 | one need added              |   8288 |  97% |  97% | +0.5145 (67)
+2 | one need taken for another  |  16576 |  55% |  27% | +0.9742 (67)
+3 | read rightly                |   1611 | 100% | 100% | +0.8279 (62)
+3 | one need missed             |   4833 |  65% |  34% | +1.4720 (62)
+3 | one need added              |   9136 |  96% |  96% | +0.3497 (62)
+3 | one need taken for another  |  27408 |  64% |  37% | +0.5719 (62)

@@ -1,0 +1,10 @@
+Kenya, from memory                            60 questions, 5 models | two models name the same varieties in 5 of 600 pairs (1%), names in common 8% | different names for one question 5.7
+Kenya, the model reads, the program picks     60 questions, 5 models | two models name the same varieties in 561 of 600 pairs (94%), names in common 94% | different names for one question 3.2
+United Kingdom, from memory                   24 questions, 7 models | two models name the same varieties in 0 of 504 pairs (0%), names in common 4% | different names for one question 17.5
+United Kingdom, the program picks             24 questions, 7 models | two models name the same varieties in 407 of 504 pairs (81%), names in common 86% | different names for one question 3.7
+Poland, from memory                           24 questions, 5 models | two models name the same varieties in 0 of 240 pairs (0%), names in common 0% | different names for one question 14.7
+Poland, the program picks                     24 questions, 5 models | two models name the same varieties in 190 of 240 pairs (79%), names in common 81% | different names for one question 3.5
+whole system, kenya                           36 questions, 5 models | two models name the same varieties in 340 of 360 pairs (94%), names in common 96% | different names for one question 3.0
+whole system, poland                          36 questions, 5 models | two models name the same varieties in 276 of 360 pairs (77%), names in common 79% | different names for one question 3.9
+whole system, uk                              36 questions, 5 models | two models name the same varieties in 303 of 360 pairs (84%), names in common 86% | different names for one question 3.9
+whole system, all three                      108 questions, 5 models | two models name the same varieties in 919 of 1080 pairs (85%), names in common 87% | different names for one question 3.6

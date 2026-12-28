@@ -1,0 +1,500 @@
+{"model": "gemma:none", "i": 3, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001035}
+{"model": "gemma:none", "i": 1, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010275}
+{"model": "gemma:none", "i": 9, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001025}
+{"model": "gemma:none", "i": 2, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyandarua\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 7, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010625}
+{"model": "gemma:none", "i": 4, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisumu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010725}
+{"model": "gemma:none", "i": 10, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\n    \"DK\"\n  ]\n}\n```", "usd": 0.00010975}
+{"model": "gemma:none", "i": 0, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Mombasa\",\n  \"needs\": [],\n  \"else\": [\n    \"East African Seeds Company\"\n  ]\n}\n```", "usd": 0.00011625}
+{"model": "gemma:none", "i": 11, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kericho\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.000115}
+{"model": "gemma:none", "i": 6, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\n    \"recommended seed rate for maize per acre\"\n  ]\n}\n```", "usd": 0.0001165}
+{"model": "gemma:none", "i": 5, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyandarua\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.00011625}
+{"model": "gemma:none", "i": 8, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"green\"\n  ],\n  \"else\": [\n    \"for sale\"\n  ]\n}\n```", "usd": 0.0001125}
+{"model": "gemma:none", "i": 12, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001055}
+{"model": "gemma:none", "i": 14, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 16, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010675}
+{"model": "gemma:none", "i": 13, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": [\n    \"hybrid\"\n  ]\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 15, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"perform better with certain types of fertilizers\"\n  ]\n}\n```", "usd": 0.00011125}
+{"model": "gemma:none", "i": 20, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 22, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001045}
+{"model": "gemma:none", "i": 21, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001095}
+{"model": "gemma:none", "i": 17, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\n    \"When is the best time to plant maize\"\n  ]\n}\n```", "usd": 0.00011875}
+{"model": "gemma:none", "i": 18, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyamira\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010575}
+{"model": "gemma:none", "i": 19, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Meru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010925}
+{"model": "gemma:none", "i": 23, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Busia\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.00011425}
+{"model": "gemma:none", "i": 24, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Siaya\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010875}
+{"model": "gemma:none", "i": 25, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kitui\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010475}
+{"model": "gemma:none", "i": 26, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\n    \"current humidity levels\"\n  ]\n}\n```", "usd": 0.0001155}
+{"model": "gemma:none", "i": 28, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010225}
+{"model": "gemma:none", "i": 31, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000105}
+{"model": "gemma:none", "i": 29, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Bomet\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001065}
+{"model": "gemma:none", "i": 30, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Migori\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000107}
+{"model": "gemma:none", "i": 27, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"pests\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001095}
+{"model": "gemma:none", "i": 34, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001045}
+{"model": "gemma:none", "i": 32, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001085}
+{"model": "gemma:none", "i": 33, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [\n    \"feed\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011}
+{"model": "gemma:none", "i": 37, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010325}
+{"model": "gemma:none", "i": 35, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisumu\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": [\n    \"bean varieties\"\n  ]\n}\n```", "usd": 0.00011375}
+{"model": "gemma:none", "i": 36, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [\n    \"drought\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011125}
+{"model": "gemma:none", "i": 38, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010575}
+{"model": "gemma:none", "i": 39, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001025}
+{"model": "gemma:none", "i": 41, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010825}
+{"model": "gemma:none", "i": 42, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Migori\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000105}
+{"model": "gemma:none", "i": 40, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"recommended maize number\"\n  ]\n}\n```", "usd": 0.00011075}
+{"model": "gemma:none", "i": 44, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001095}
+{"model": "gemma:none", "i": 46, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"resistant to lodging\"\n  ]\n}\n```", "usd": 0.0001085}
+{"model": "gemma:none", "i": 43, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"disappointment with variety 6213 last year\"\n  ]\n}\n```", "usd": 0.000116}
+{"model": "gemma:none", "i": 45, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Narok\",\n  \"needs\": [],\n  \"else\": [\n    \"identify healthy maize seed\"\n  ]\n}\n```", "usd": 0.000111}
+{"model": "gemma:none", "i": 47, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Tana River\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000105}
+{"model": "gemma:none", "i": 49, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Bomet\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010625}
+{"model": "gemma:none", "i": 52, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kitui\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001095}
+{"model": "gemma:none", "i": 51, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00010725}
+{"model": "gemma:none", "i": 48, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Kajiado\",\n  \"needs\": [],\n  \"else\": [\n    \"identify healthy maize seed\"\n  ]\n}\n```", "usd": 0.00011175}
+{"model": "gemma:none", "i": 50, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Kakamega\",\n  \"needs\": [],\n  \"else\": [\n    \"identify healthy maize seed\"\n  ]\n}\n```", "usd": 0.00011125}
+{"model": "gemma:none", "i": 55, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001055}
+{"model": "gemma:none", "i": 53, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\n    \"high quality\"\n  ]\n}\n```", "usd": 0.0001105}
+{"model": "gemma:none", "i": 56, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Muranga\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010775}
+{"model": "gemma:none", "i": 57, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kwale\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010875}
+{"model": "gemma:none", "i": 58, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010325}
+{"model": "gemma:none", "i": 54, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"How many kilograms of maize seeds are required for planting one acre?\"\n  ]\n}\n```", "usd": 0.00011325}
+{"model": "gemma:none", "i": 60, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kilgoris\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001055}
+{"model": "gemma:none", "i": 61, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000107}
+{"model": "gemma:none", "i": 59, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Murang'a\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.000111}
+{"model": "gemma:none", "i": 62, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010925}
+{"model": "gemma:none", "i": 63, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010225}
+{"model": "gemma:none", "i": 66, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000102}
+{"model": "gemma:none", "i": 64, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Laikipia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000108}
+{"model": "gemma:none", "i": 68, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010325}
+{"model": "gemma:none", "i": 65, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.0001155}
+{"model": "gemma:none", "i": 67, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\n    \"Golf Course\"\n  ]\n}\n```", "usd": 0.00011}
+{"model": "gemma:none", "i": 70, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.00011425}
+{"model": "gemma:none", "i": 69, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.00011425}
+{"model": "gemma:none", "i": 71, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001055}
+{"model": "gemma:none", "i": 73, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 77, "text": "```json\n{\n  \"asks\": \"asks\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001025}
+{"model": "gemma:none", "i": 76, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisii\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000105}
+{"model": "gemma:none", "i": 72, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.0001115}
+{"model": "gemma:none", "i": 78, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010375}
+{"model": "gemma:none", "i": 75, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kirinyaga\",\n  \"needs\": [\n    \"feed\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00010975}
+{"model": "gemma:none", "i": 74, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisii\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.0001135}
+{"model": "gemma:none", "i": 79, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Busia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001065}
+{"model": "gemma:none", "i": 80, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001055}
+{"model": "gemma:none", "i": 81, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": [\n    \"sheep season\"\n  ]\n}\n```", "usd": 0.00011}
+{"model": "gemma:none", "i": 82, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010675}
+{"model": "gemma:none", "i": 84, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000102}
+{"model": "gemma:none", "i": 86, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010425}
+{"model": "gemma:none", "i": 83, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Tharaka-Nithi\",\n  \"needs\": [],\n  \"else\": [\n    \"price\",\n    \"availability\"\n  ]\n}\n```", "usd": 0.00011625}
+{"model": "gemma:none", "i": 90, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kericho\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010725}
+{"model": "gemma:none", "i": 85, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"pests\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011025}
+{"model": "gemma:none", "i": 87, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Uasin Gishu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001105}
+{"model": "gemma:none", "i": 89, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.000109}
+{"model": "gemma:none", "i": 92, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001065}
+{"model": "gemma:none", "i": 88, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [\n    \"pests\",\n    \"disease\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011075}
+{"model": "gemma:none", "i": 91, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\n    \"drought\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00011025}
+{"model": "gemma:none", "i": 94, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010225}
+{"model": "gemma:none", "i": 93, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00010675}
+{"model": "gemma:none", "i": 95, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\n    \"early\"\n  ],\n  \"else\": []\n}\n```", "usd": 0.00010675}
+{"model": "gemma:none", "i": 96, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": [\n    \"current price of a 2kg packet of maize seeds\"\n  ]\n}\n```", "usd": 0.000117}
+{"model": "gemma:none", "i": 97, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000102}
+{"model": "gemma:none", "i": 98, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\n    \"local suppliers\"\n  ]\n}\n```", "usd": 0.0001105}
+{"model": "gemma:none", "i": 99, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": [\n    \"best time to plant maize\"\n  ]\n}\n```", "usd": 0.00011675}
+{"model": "llama", "i": 9, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000141}
+{"model": "llama", "i": 4, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisumu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014925}
+{"model": "llama", "i": 2, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyandarua\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00015164999999999997}
+{"model": "llama", "i": 8, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"green\"],\n  \"else\": [\"for sale\"]\n}\n```", "usd": 0.00014635}
+{"model": "llama", "i": 0, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Mombasa\",\n  \"needs\": [],\n  \"else\": [\"from East African Seeds Company\"]\n}\n```", "usd": 0.00015874999999999998}
+{"model": "llama", "i": 5, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyandarua\",\n  \"needs\": [],\n  \"else\": [\"the best time to plant\"]\n}\n```", "usd": 0.00015759999999999998}
+{"model": "llama", "i": 3, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Vihiga\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014434999999999999}
+{"model": "llama", "i": 11, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kericho\",\n  \"needs\": [],\n  \"else\": [\"the best time to plant\"]\n}\n```", "usd": 0.00015489999999999997}
+{"model": "llama", "i": 1, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Laikipia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014365}
+{"model": "llama", "i": 10, "text": "```\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014744999999999998}
+{"model": "llama", "i": 6, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\"recommended seed rate for maize per acre\"]\n}\n```", "usd": 0.00015759999999999998}
+{"model": "llama", "i": 7, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014715}
+{"model": "bielik", "i": 1, "text": "{\"asks\": \"variety\", \"county\": \"Chinga\", \"needs\": [], \"else\": [\"best maize variety\"]}", "usd": 8.030000000000001e-05}
+{"model": "bielik", "i": 4, "text": "{\"asks\": \"asks\", \"county\": \"Kisumu\", \"needs\": [], \"else\": [\"Uyoma Rarieda Constituency\"]}", "usd": 8.620000000000001e-05}
+{"model": "bielik", "i": 2, "text": "{\"asks\": \"choice\", \"county\": \"Nyandarua\", \"needs\": [], \"else\": [\"[REDACTED]\", \"[REDACTED]\"]}", "usd": 8.74e-05}
+{"model": "bielik", "i": 3, "text": "{\"asks\": \"variety\", \"county\": \"Kavengero\", \"needs\": [], \"else\": [\"best maize varieties\", \"grow at kavengero\"]}", "usd": 8.36e-05}
+{"model": "bielik", "i": 0, "text": "{\"asks\": \"variety\", \"county\": \"Mombasa\", \"needs\": [], \"else\": [\"East African Seeds Company\", \"[REDACTED]\", \"[REDACTED]\", \"[REDACTED]\"]}", "usd": 9.340000000000001e-05}
+{"model": "mistral", "i": 1, "text": "{\"asks\": \"choice\", \"county\": \"Chinga\", \"needs\": [], \"else\": []}", "usd": 6.415e-05}
+{"model": "gptoss", "i": 7, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00022019999999999999}
+{"model": "bielik", "i": 12, "text": "{\"asks\": \"variety\", \"county\": \"Nairobi\", \"needs\": [], \"else\": [\"REDACTED\"]}", "usd": 8.21e-05}
+{"model": "bielik", "i": 10, "text": "{\"asks\": \"variety\", \"county\": \"Nyeri\", \"needs\": [], \"else\": [\"DK maize varieties\"]}", "usd": 8.26e-05}
+{"model": "bielik", "i": 9, "text": "{\"asks\": \"choice\", \"county\": null, \"needs\": [], \"else\": [\"best maize seeds to plant\"]}", "usd": 7.93e-05}
+{"model": "bielik", "i": 16, "text": "{\"asks\": \"choice\", \"county\": \"Nyeri\", \"needs\": [], \"else\": [\"REDACTED\"]}", "usd": 8.259999999999999e-05}
+{"model": "bielik", "i": 8, "text": "{\"asks\": \"asks\", \"county\": null, \"needs\": [\"green\"], \"else\": [\"best\", \"producing\", \"maize seed\", \"sale\"]}", "usd": 8.4e-05}
+{"model": "bielik", "i": 7, "text": "{\"asks\": \"choice\", \"county\": \"Nakuru\", \"needs\": [], \"else\": [\"best\", \"planting\", \"seed\", \"REDACTED\"]}", "usd": 8.52e-05}
+{"model": "bielik", "i": 15, "text": "{\"asks\": \"other\", \"county\": null, \"needs\": [], \"else\": [\"specific maize varieties\", \"perform better\", \"certain types of fertilizers\"]}", "usd": 8.439999999999999e-05}
+{"model": "gptoss", "i": 2, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyandarua\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0002535}
+{"model": "bielik", "i": 13, "text": "{\"asks\": \"asks\", \"county\": \"Kiambu\", \"needs\": [], \"else\": [\"hybrid maize varieties\", \"ideal\", \"plant\", \"this season\"]}", "usd": 8.52e-05}
+{"model": "bielik", "i": 5, "text": "{\"asks\": \"choice\", \"county\": \"Nyandarua\", \"needs\": [], \"else\": [\"best time to plant maize\", \"highest yield this season\"]}", "usd": 8.860000000000001e-05}
+{"model": "bielik", "i": 11, "text": "{\"asks\": \"choice\", \"county\": \"Kericho\", \"needs\": [], \"else\": [\"best time to plant maize\", \"highest yield this season\"]}", "usd": 8.77e-05}
+{"model": "bielik", "i": 6, "text": "{\"asks\": \"other\", \"county\": \"Nakuru\", \"needs\": [], \"else\": [\"seed rate\", \"maize\", \"per acre\", \"[REDACTED]\", \"[REDACTED]\", \"[REDACTED]\"]}", "usd": 9.3e-05}
+{"model": "bielik", "i": 14, "text": "{\"asks\": \"asks\", \"county\": \"Nandi\", \"needs\": [], \"else\": [\"best\", \"region\", \"REDACTED\", \"REDACTED\", \"REDACTED\"]}", "usd": 9.05e-05}
+{"model": "mistral", "i": 10, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\"What DK maize varieties can I plant in Nyeri County?\"]\n}\n```", "usd": 7.94e-05}
+{"model": "mistral", "i": 11, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kericho\",\n  \"needs\": [\"early\"],\n  \"else\": [\"the best time to plant maize\", \"which variety will give me the highest yield\"]\n}\n```", "usd": 8.285e-05}
+{"model": "mistral", "i": 9, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.785e-05}
+{"model": "mistral", "i": 3, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kavengero\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.065000000000001e-05}
+{"model": "mistral", "i": 6, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\"What is the recommended seed rate for maize per acre\"]\n}\n```", "usd": 7.96e-05}
+{"model": "mistral", "i": 0, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Mombasa\",\n  \"needs\": [],\n  \"else\": [\"suitable for planting in [REDACTED], [REDACTED], [REDACTED], Mombasa County, Kenya\"]\n}\n```", "usd": 9.180000000000001e-05}
+{"model": "mistral", "i": 2, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nyandarua\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.335e-05}
+{"model": "mistral", "i": 7, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.185e-05}
+{"model": "mistral", "i": 5, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyandarua\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.340000000000001e-05}
+{"model": "mistral", "i": 4, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisumu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.19e-05}
+{"model": "mistral", "i": 8, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"green\"],\n  \"else\": [\"for sale\"]\n}\n```", "usd": 7.15e-05}
+{"model": "mistral", "i": 12, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.085e-05}
+{"model": "gptoss", "i": 4, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kisumu\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00027435000000000003}
+{"model": "gptoss", "i": 9, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.000306}
+{"model": "bielik", "i": 18, "text": "{\"asks\": \"asks\", \"county\": \"Nyamira North\", \"needs\": [], \"else\": []}", "usd": 8.060000000000001e-05}
+{"model": "bielik", "i": 22, "text": "{\"asks\": \"variety\", \"county\": \"Kapsabet\", \"needs\": [], \"else\": [\"maize\", \"grown\", \"kapsabet\"]}", "usd": 8.3e-05}
+{"model": "bielik", "i": 21, "text": "{\"asks\": \"variety\", \"county\": \"Nyeri\", \"needs\": [], \"else\": [\"best\", \"seed variety\", \"plant\", \"Nyeri\", \"Kenya\"]}", "usd": 8.97e-05}
+{"model": "bielik", "i": 25, "text": "{\"asks\": \"best\", \"county\": \"Kitui\", \"needs\": [], \"else\": []}", "usd": 7.879999999999999e-05}
+{"model": "bielik", "i": 20, "text": "{\"asks\": \"choice\", \"county\": \"Nandi\", \"needs\": [], \"else\": [\"REDACTED\", \"REDACTED\", \"REDACTED\"]}", "usd": 8.860000000000001e-05}
+{"model": "bielik", "i": 23, "text": "{\"asks\": \"choice\", \"county\": \"Busia\", \"needs\": [], \"else\": [\"best time\", \"highest yield\"]}", "usd": 8.43e-05}
+{"model": "bielik", "i": 24, "text": "{\"asks\": \"variety\", \"county\": \"Siaya\", \"needs\": [], \"else\": [\"now\", \"[REDACTED]\", \"[REDACTED]\", \"[REDACTED]\"]}", "usd": 8.919999999999999e-05}
+{"model": "bielik", "i": 19, "text": "{\"asks\": \"choice\", \"county\": \"Meru\", \"needs\": [], \"else\": [\"REDACTED\", \"REDACTED\", \"REDACTED\"]}", "usd": 8.83e-05}
+{"model": "bielik", "i": 17, "text": "{\"asks\": \"choice\", \"county\": \"Nairobi County\", \"needs\": [], \"else\": [\"best time to plant maize\", \"highest yield this season\"]}", "usd": 9.010000000000001e-05}
+{"model": "bielik", "i": 28, "text": "{\"asks\": \"variety\", \"county\": null, \"needs\": [], \"else\": [\"here\"]}", "usd": 7.79e-05}
+{"model": "bielik", "i": 26, "text": "{\"asks\": \"variety\", \"county\": \"Nyeri\", \"needs\": [], \"else\": [\"current humidity levels\", \"REDACTED\", \"REDACTED\", \"REDACTED\"]}", "usd": 9.190000000000001e-05}
+{"model": "bielik", "i": 27, "text": "{\"asks\": \"variety\", \"county\": \"Nandi County\", \"needs\": [\"pests\"], \"else\": []}", "usd": 8.139999999999999e-05}
+{"model": "gptoss", "i": 1, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kitui\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00033554999999999994}
+{"model": "llama", "i": 19, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Meru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001514}
+{"model": "llama", "i": 20, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi County\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00015170000000000003}
+{"model": "llama", "i": 18, "text": "```\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nyamira\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014604999999999997}
+{"model": "llama", "i": 13, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001454}
+{"model": "llama", "i": 12, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014544999999999998}
+{"model": "llama", "i": 22, "text": "```\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014434999999999999}
+{"model": "llama", "i": 16, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014884999999999999}
+{"model": "llama", "i": 15, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"perform better with certain types of fertilizers\"]\n}\n```", "usd": 0.00014964999999999998}
+{"model": "llama", "i": 14, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00015105}
+{"model": "llama", "i": 17, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\"the best time to plant\"]\n}\n```", "usd": 0.0001581}
+{"model": "llama", "i": 21, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00015275}
+{"model": "llama", "i": 23, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Busia\",\n  \"needs\": [],\n  \"else\": [\"the best time to plant\"]\n}\n```", "usd": 0.00015285}
+{"model": "gptoss", "i": 3, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0003672}
+{"model": "gptoss", "i": 11, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kericho\",\n  \"needs\": [],\n  \"else\": [\"best time to plant maize\"]\n}", "usd": 0.00038204999999999994}
+{"model": "mistral", "i": 14, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.325e-05}
+{"model": "bielik", "i": 40, "text": "{\"asks\": \"variety\", \"county\": \"Maragwa Ridge\", \"needs\": [], \"else\": [\"recommended maize number\"]}", "usd": 8.4e-05}
+{"model": "bielik", "i": 30, "text": "{\"asks\": \"variety\", \"county\": \"Migori\", \"needs\": [], \"else\": [\"West Kanyamkago\"]}", "usd": 8.35e-05}
+{"model": "bielik", "i": 37, "text": "{\"asks\": \"variety\", \"county\": \"Nandi\", \"needs\": [], \"else\": []}", "usd": 7.840000000000001e-05}
+{"model": "bielik", "i": 34, "text": "{\"asks\": \"choice\", \"county\": \"REDACTED\", \"needs\": [], \"else\": []}", "usd": 8.02e-05}
+{"model": "bielik", "i": 35, "text": "{\"asks\": \"variety\", \"county\": \"Kisumu\", \"needs\": [\"early\"], \"else\": [\"maize and bean varieties\"]}", "usd": 8.340000000000001e-05}
+{"model": "bielik", "i": 33, "text": "{\"asks\": \"best\", \"county\": \"Kiambu\", \"needs\": [\"feed\"], \"else\": [\"silage\"]}", "usd": 8.250000000000001e-05}
+{"model": "bielik", "i": 29, "text": "{\"asks\": \"choice\", \"county\": \"Bomet\", \"needs\": [], \"else\": [\"best maize hybrids\", \"sowing\", \"REDACTED\"]}", "usd": 8.61e-05}
+{"model": "bielik", "i": 31, "text": "{\"asks\": \"best\", \"county\": null, \"needs\": [], \"else\": [\"best maize seeds\", \"plant right now\", \"[REDACTED]\", \"Kenya\"]}", "usd": 8.570000000000001e-05}
+{"model": "bielik", "i": 39, "text": "{\"asks\": \"variety\", \"county\": null, \"needs\": [], \"else\": [\"my area\"]}", "usd": 7.840000000000001e-05}
+{"model": "bielik", "i": 38, "text": "{\"asks\": \"variety\", \"county\": \"Kiambu\", \"needs\": [], \"else\": [\"Ruiru\"]}", "usd": 8.26e-05}
+{"model": "bielik", "i": 32, "text": "{\"asks\": \"choice\", \"county\": null, \"needs\": [\"early\"], \"else\": [\"maize\", \"best variety\"]}", "usd": 8.180000000000001e-05}
+{"model": "bielik", "i": 36, "text": "{\"asks\": \"variety\", \"county\": \"Nairobi County\", \"needs\": [\"drought\"], \"else\": [\"best maize seed varieties\", \"dry areas\", \"[REDACTED]\"]}", "usd": 8.82e-05}
+{"model": "gptoss", "i": 5, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyandarua\",\n  \"needs\": [],\n  \"else\": [\"best time to plant maize\"]\n}", "usd": 0.0003951}
+{"model": "gptoss", "i": 12, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00024134999999999996}
+{"model": "gptoss", "i": 6, "text": "{\n  \"asks\": \"other\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\n    \"recommended seed rate for maize per acre\"\n  ]\n}", "usd": 0.00044445}
+{"model": "bielik", "i": 44, "text": "{\"asks\": \"variety\", \"county\": \"Nairobi County\", \"needs\": [\"early\"], \"else\": [\"Muguga\"]}", "usd": 8.32e-05}
+{"model": "gptoss", "i": 8, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [\"green\"],\n  \"else\": [\"producing\", \"sale\"]\n}", "usd": 0.0004545}
+{"model": "mistral", "i": 15, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"Are there any specific maize varieties that perform better with certain types of fertilizers?\"]\n}\n```", "usd": 7.840000000000001e-05}
+{"model": "mistral", "i": 21, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.369999999999999e-05}
+{"model": "mistral", "i": 18, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyamira\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.055e-05}
+{"model": "mistral", "i": 23, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Busia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.180000000000001e-05}
+{"model": "mistral", "i": 20, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.325e-05}
+{"model": "mistral", "i": 19, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Meru\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.285e-05}
+{"model": "bielik", "i": 45, "text": "{\"asks\": \"other\", \"county\": \"Narok\", \"needs\": [], \"else\": [\"identify healthy maize seed\", \"planting\"]}", "usd": 8.32e-05}
+{"model": "bielik", "i": 46, "text": "{\"asks\": \"variety\", \"county\": null, \"needs\": [\"lodging\"], \"else\": []}", "usd": 7.99e-05}
+{"model": "mistral", "i": 13, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.165000000000001e-05}
+{"model": "mistral", "i": 17, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.46e-05}
+{"model": "mistral", "i": 22, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.01e-05}
+{"model": "mistral", "i": 24, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Siaya\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.255000000000002e-05}
+{"model": "llama", "i": 32, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 0.0001451}
+{"model": "llama", "i": 28, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014065}
+{"model": "llama", "i": 31, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001455}
+{"model": "llama", "i": 34, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014480000000000002}
+{"model": "llama", "i": 29, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Bomet\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001472}
+{"model": "llama", "i": 25, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kitui\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014404999999999998}
+{"model": "llama", "i": 24, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Siaya\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00015135}
+{"model": "llama", "i": 30, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Migori\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014785}
+{"model": "llama", "i": 27, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\"pests\"],\n  \"else\": []\n}\n```", "usd": 0.000146}
+{"model": "llama", "i": 33, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [\"feed\"],\n  \"else\": []\n}\n```", "usd": 0.00014879999999999998}
+{"model": "gptoss", "i": 10, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00045809999999999997}
+{"model": "gptoss", "i": 15, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"certain types of fertilizers\"]\n}", "usd": 0.00024225}
+{"model": "gptoss", "i": 0, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Mombasa\",\n  \"needs\": [],\n  \"else\": [\"East African Seeds Company\"]\n}", "usd": 0.0005007}
+{"model": "llama", "i": 35, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisumu\",\n  \"needs\": [\"early\"],\n  \"else\": [\"maize and bean varieties\"]\n}\n```", "usd": 0.00015094999999999998}
+{"model": "llama", "i": 26, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\"Given the current humidity levels\"]\n}\n```", "usd": 0.00015869999999999998}
+{"model": "gptoss", "i": 16, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0002613}
+{"model": "mistral", "i": 25, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kitui\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.97e-05}
+{"model": "mistral", "i": 16, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.175e-05}
+{"model": "mistral", "i": 26, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\"Given the current humidity levels\"]\n}\n```", "usd": 7.759999999999999e-05}
+{"model": "mistral", "i": 30, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Migori\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.159999999999999e-05}
+{"model": "gptoss", "i": 18, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"other\": [],\n  \"county\": \"Nyamira\",\n  \"needs\": []\n}", "usd": 0.00024089999999999997}
+{"model": "gptoss", "i": 14, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00034334999999999997}
+{"model": "gptoss", "i": 13, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0003645}
+{"model": "gptoss", "i": 22, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00026759999999999995}
+{"model": "gptoss", "i": 17, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": [],\n  \"county\": \"Nairobi County\",\n  \"needs\": [],\n  \"else\": [\"best time to plant maize\"]\n}", "usd": 0.0005553}
+{"model": "llama", "i": 41, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00015164999999999997}
+{"model": "llama", "i": 38, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001468}
+{"model": "llama", "i": 42, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Migori\",\n  \"needs\": [],\n  \"else\": [\"Ntimaru\"]\n}\n```", "usd": 0.00014764999999999998}
+{"model": "llama", "i": 44, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi County\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 0.00014705}
+{"model": "gptoss", "i": 29, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Bomet\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0002847}
+{"model": "llama", "i": 45, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": \"Narok\",\n  \"needs\": [],\n  \"else\": [\"healthy maize seed\"]\n}\n```", "usd": 0.00014835}
+{"model": "mistral", "i": 38, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": [\"What maize varieties are suitable for planting\"]\n}\n```", "usd": 7.54e-05}
+{"model": "mistral", "i": 36, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [\"drought\"],\n  \"else\": [\"dry areas\"]\n}\n```", "usd": 7.545e-05}
+{"model": "mistral", "i": 39, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.785e-05}
+{"model": "mistral", "i": 37, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.934999999999999e-05}
+{"model": "gptoss", "i": 24, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Siaya\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00024419999999999997}
+{"model": "gptoss", "i": 30, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Migori\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0003015}
+{"model": "bielik", "i": 47, "text": "{\"asks\": \"variety\", \"county\": \"Tana River\", \"needs\": [], \"else\": []}", "usd": 7.94e-05}
+{"model": "llama", "i": 46, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"resistant to lodging\"]\n}\n```", "usd": 0.00014565000000000002}
+{"model": "bielik", "i": 53, "text": "{\"asks\": \"variety\", \"county\": \"Nyeri\", \"needs\": [\"green\"], \"else\": [\"best\", \"high quality\"]}", "usd": 8.3e-05}
+{"model": "bielik", "i": 54, "text": "{\"asks\": \"other\", \"county\": null, \"needs\": [], \"else\": [\"How many kilograms of maize seeds\", \"are required for planting one acre\"]}", "usd": 8.5e-05}
+{"model": "bielik", "i": 56, "text": "{\"asks\": \"asks\", \"county\": \"Muranga\", \"needs\": [], \"else\": [\"[REDACTED], [REDACTED]\"]}", "usd": 8.63e-05}
+{"model": "mistral", "i": 42, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Migori\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.04e-05}
+{"model": "bielik", "i": 57, "text": "{\"asks\": \"choice\", \"county\": \"Kwale\", \"needs\": [], \"else\": [\"maize seeds\", \"this season\", \"[REDACTED]\", \"[REDACTED]\"]}", "usd": 8.919999999999999e-05}
+{"model": "mistral", "i": 43, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"What are the best maize varieties to plant in Ngara East, considering my disappointment with variety 6213 last year?\"]\n}\n```", "usd": 8.54e-05}
+{"model": "bielik", "i": 58, "text": "{\"asks\": \"choice\", \"county\": null, \"needs\": [], \"else\": [\"this season\"]}", "usd": 7.87e-05}
+{"model": "bielik", "i": 59, "text": "{\"asks\": \"asks\", \"county\": \"Murang'a\", \"needs\": [\"early\"], \"else\": []}", "usd": 8.230000000000001e-05}
+{"model": "bielik", "i": 60, "text": "{\"asks\": \"asks\", \"county\": \"Kilgoris\", \"needs\": [], \"else\": []}", "usd": 8.010000000000001e-05}
+{"model": "bielik", "i": 61, "text": "{\"asks\": \"variety\", \"county\": \"Naivasha\", \"needs\": [], \"else\": [\"Munyu, Kinungi area of Naivasha subcounty\"]}", "usd": 8.690000000000001e-05}
+{"model": "bielik", "i": 62, "text": "{\"asks\": \"choice\", \"county\": \"Nandi\", \"needs\": [], \"else\": [\"seeds\", \"maize\", \"REDACTED\", \"REDACTED\", \"REDACTED\"]}", "usd": 9.1e-05}
+{"model": "llama", "i": 52, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kitui County\",\n  \"needs\": [],\n  \"else\": [\"in April\"]\n}\n```", "usd": 0.000155}
+{"model": "llama", "i": 53, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\"high quality\"]\n}\n```", "usd": 0.00014875}
+{"model": "llama", "i": 48, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": \"Kajiado\",\n  \"needs\": [],\n  \"else\": [\"healthy maize seed for planting\"]\n}\n```", "usd": 0.00015}
+{"model": "llama", "i": 37, "text": "```\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001426}
+{"model": "llama", "i": 49, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Bomet\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001465}
+{"model": "llama", "i": 51, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 0.00014335}
+{"model": "llama", "i": 39, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"in my area\"]\n}\n```", "usd": 0.0001436}
+{"model": "llama", "i": 36, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi County\",\n  \"needs\": [\"drought\"],\n  \"else\": []\n}\n```", "usd": 0.0001498}
+{"model": "gptoss", "i": 27, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi\",\n  \"needs\": [\"pests\"],\n  \"else\": []\n}", "usd": 0.00039434999999999996}
+{"model": "llama", "i": 40, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Muranga\",\n  \"needs\": [],\n  \"else\": [\"recommended maize number\"]\n}\n```", "usd": 0.0001498}
+{"model": "llama", "i": 50, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": \"Kakamega\",\n  \"needs\": [],\n  \"else\": [\"healthy maize seed\"]\n}\n```", "usd": 0.00014865}
+{"model": "mistral", "i": 28, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.77e-05}
+{"model": "mistral", "i": 29, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Bomet\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.105e-05}
+{"model": "mistral", "i": 27, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\"pests\"],\n  \"else\": []\n}\n```", "usd": 7.135e-05}
+{"model": "bielik", "i": 64, "text": "{\"asks\": \"variety\", \"county\": \"Laikipia\", \"needs\": [], \"else\": [\"cultivation\", \"best suited\", \"[REDACTED]\"]}", "usd": 8.67e-05}
+{"model": "llama", "i": 47, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Tana River\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001447}
+{"model": "gptoss", "i": 34, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00029055}
+{"model": "mistral", "i": 31, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"[REDACTED]\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.225e-05}
+{"model": "mistral", "i": 32, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.015000000000001e-05}
+{"model": "mistral", "i": 33, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [\"feed\"],\n  \"else\": []\n}\n```", "usd": 7.255e-05}
+{"model": "mistral", "i": 41, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.294999999999998e-05}
+{"model": "llama", "i": 43, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Ngara\",\n  \"needs\": [],\n  \"else\": [\"disappointment with variety 6213 last year\"]\n}\n```", "usd": 0.00015439999999999999}
+{"model": "gptoss", "i": 21, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00032445}
+{"model": "gptoss", "i": 33, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kiambu\",\n  \"needs\": [\"feed\"],\n  \"else\": []\n}", "usd": 0.000318}
+{"model": "mistral", "i": 35, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisumu\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.18e-05}
+{"model": "mistral", "i": 45, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Narok\",\n  \"needs\": [],\n  \"else\": [\"healthy maize seed\", \"for planting\"]\n}\n```", "usd": 7.51e-05}
+{"model": "mistral", "i": 34, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.92e-05}
+{"model": "gptoss", "i": 31, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00026264999999999996}
+{"model": "mistral", "i": 40, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": [\"at Maragwa Ridge\", \"what is the recommended maize number\"]\n}\n```", "usd": 7.875e-05}
+{"model": "gptoss", "i": 25, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kitui\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00027495}
+{"model": "bielik", "i": 65, "text": "{\"asks\": \"choice\", \"county\": \"Machakos\", \"needs\": [], \"else\": [\"best time to plant maize\", \"highest yield\", \"this season\"]}", "usd": 8.87e-05}
+{"model": "llama", "i": 54, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"kilograms of maize seeds\", \"one acre\"]\n}\n```", "usd": 0.00014925}
+{"model": "mistral", "i": 44, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nairobi\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.235e-05}
+{"model": "bielik", "i": 66, "text": "{\"asks\": \"variety\", \"county\": null, \"needs\": [], \"else\": [\"best maize seed\"]}", "usd": 7.860000000000001e-05}
+{"model": "bielik", "i": 67, "text": "{\"asks\": \"variety\", \"county\": \"Nairobi\", \"needs\": [], \"else\": [\"Golf Course\"]}", "usd": 8.18e-05}
+{"model": "bielik", "i": 63, "text": "{\"asks\": \"variety\", \"county\": null, \"needs\": [], \"else\": [\"best maize variety in my area\"]}", "usd": 7.97e-05}
+{"model": "llama", "i": 60, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kilgoris\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001457}
+{"model": "bielik", "i": 68, "text": "{\"asks\": \"other\", \"county\": null, \"needs\": [], \"else\": [\"hybrid seed maize h520\", \"suitable\"]}", "usd": 8.200000000000001e-05}
+{"model": "llama", "i": 63, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014194999999999998}
+{"model": "bielik", "i": 69, "text": "{\"asks\": \"choice\", \"county\": \"Nakuru\", \"needs\": [], \"else\": [\"best time to plant maize\", \"yield the highest this season\"]}", "usd": 8.659999999999999e-05}
+{"model": "llama", "i": 62, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001514}
+{"model": "bielik", "i": 70, "text": "{\"asks\": \"asks\", \"county\": \"Kiambu\", \"needs\": [], \"else\": [\"best time to plant maize\", \"yield the highest this season\"]}", "usd": 8.740000000000001e-05}
+{"model": "gptoss", "i": 23, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Busia\",\n  \"needs\": [],\n  \"else\": [\"best time to plant maize\"]\n}", "usd": 0.00035205}
+{"model": "llama", "i": 64, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Laikipia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014785}
+{"model": "llama", "i": 55, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001459}
+{"model": "bielik", "i": 72, "text": "{\"asks\": \"asks\", \"county\": \"Nandi County\", \"needs\": [\"early\"], \"else\": [\"short rains\"]}", "usd": 8.48e-05}
+{"model": "bielik", "i": 71, "text": "{\"asks\": \"variety\", \"county\": \"Nairobi\", \"needs\": [], \"else\": [\"Kimende area\", \"Nairobi County\", \"Kenya\"]}", "usd": 8.52e-05}
+{"model": "llama", "i": 56, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Muranga\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014895}
+{"model": "bielik", "i": 73, "text": "{\"asks\": \"choice\", \"county\": \"Nyeri\", \"needs\": [], \"else\": [\"REDACTED\", \"REDACTED\", \"REDACTED\"]}", "usd": 8.840000000000001e-05}
+{"model": "gptoss", "i": 32, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": []\n}", "usd": 0.0004026}
+{"model": "gptoss", "i": 35, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"other\": [],\n  \"county\": \"Kisumu\",\n  \"needs\": [\"early\"]\n}", "usd": 0.0002478}
+{"model": "llama", "i": 61, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\"Munyu, Kinungi area of Naivasha subcounty\"]\n}\n```", "usd": 0.00015695}
+{"model": "llama", "i": 57, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kwale\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000151}
+{"model": "bielik", "i": 75, "text": "{\"asks\": \"variety\", \"county\": \"Kirinyaga\", \"needs\": [\"feed\"], \"else\": [\"silage\", \"best\"]}", "usd": 8.27e-05}
+{"model": "bielik", "i": 74, "text": "{\"asks\": \"choice\", \"county\": \"Kisii\", \"needs\": [], \"else\": [\"best time to plant maize\", \"highest yield this season\"]}", "usd": 8.6e-05}
+{"model": "llama", "i": 59, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Murang'a\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 0.0001474}
+{"model": "mistral", "i": 46, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [\"disease\"],\n  \"else\": [\"resistant to lodging\"]\n}\n```", "usd": 7.355e-05}
+{"model": "mistral", "i": 48, "text": "```json\n{\n  \"county\": \"Kajiado\",\n  \"asks\": \"other\",\n  \"needs\": [],\n  \"else\": [\"healthy maize seed\"]\n}\n```", "usd": 7.305000000000001e-05}
+{"model": "bielik", "i": 76, "text": "{\"asks\": \"variety\", \"county\": \"Kisii\", \"needs\": [], \"else\": [\"best maize seed varieties\", \"Kisii region in Kenya\"]}", "usd": 8.4e-05}
+{"model": "mistral", "i": 49, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Bomet\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.075e-05}
+{"model": "mistral", "i": 55, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.01e-05}
+{"model": "mistral", "i": 47, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Tana River\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.19e-05}
+{"model": "mistral", "i": 52, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kitui\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.3e-05}
+{"model": "bielik", "i": 79, "text": "{\"asks\": \"best\", \"county\": \"Busia\", \"needs\": [], \"else\": [\"this season\"]}", "usd": 8.130000000000001e-05}
+{"model": "llama", "i": 65, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": [\"the best time to plant\"]\n}\n```", "usd": 0.00015659999999999998}
+{"model": "llama", "i": 68, "text": "```\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.000142}
+{"model": "llama", "i": 67, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\"Golf Course\"]\n}\n```", "usd": 0.00014769999999999999}
+{"model": "llama", "i": 66, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001403}
+{"model": "llama", "i": 69, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru County\",\n  \"needs\": [],\n  \"else\": [\"best time to plant maize\"]\n}\n```", "usd": 0.0001545}
+{"model": "llama", "i": 71, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\"Kimende area\"]\n}\n```", "usd": 0.00014769999999999999}
+{"model": "bielik", "i": 52, "text": "{\"asks\": \"best\", \"county\": \"Kitui\", \"needs\": [], \"else\": [\"April\", \"[REDACTED]\", \"[REDACTED]\", \"[REDACTED]\"]}", "usd": 8.980000000000001e-05}
+{"model": "llama", "i": 58, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014204999999999998}
+{"model": "llama", "i": 70, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": [\"best time to plant maize\"]\n}\n```", "usd": 0.00015419999999999998}
+{"model": "gptoss", "i": 39, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0003192}
+{"model": "llama", "i": 72, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 0.00014954999999999998}
+{"model": "llama", "i": 73, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001527}
+{"model": "mistral", "i": 54, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"How many kilograms of maize seeds are required for planting one acre?\"]\n}\n```", "usd": 7.7e-05}
+{"model": "mistral", "i": 50, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Kakamega\",\n  \"needs\": [],\n  \"else\": [\"How can I identify healthy maize seed for planting\"]\n}\n```", "usd": 7.659999999999999e-05}
+{"model": "mistral", "i": 51, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 6.94e-05}
+{"model": "mistral", "i": 57, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kwale\",\n  \"needs\": [],\n  \"else\": [\"What are some good varieties of maize seeds to plant this season in [REDACTED], [REDACTED], Kwale County, Kenya?\"]\n}\n```", "usd": 9.054999999999999e-05}
+{"model": "mistral", "i": 56, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Murang'a\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.235e-05}
+{"model": "gptoss", "i": 36, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nairobi\",\n  \"needs\": [\"drought\"],\n  \"else\": []\n}", "usd": 0.0003237}
+{"model": "llama", "i": 74, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisii\",\n  \"needs\": [],\n  \"else\": [\"best time to plant\"]\n}\n```", "usd": 0.00015179999999999998}
+{"model": "bielik", "i": 80, "text": "{\"asks\": \"variety\", \"county\": \"Othaya\", \"needs\": [], \"else\": [\"recommend\", \"specific\", \"maize\", \"perform\", \"well\", \"Othaya\", \"climate\"]}", "usd": 8.78e-05}
+{"model": "mistral", "i": 53, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\"high quality\"]\n}\n```", "usd": 7.28e-05}
+{"model": "mistral", "i": 58, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"best of this season\"]\n}\n```", "usd": 7.104999999999999e-05}
+{"model": "mistral", "i": 59, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Murang'a\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.195e-05}
+{"model": "gptoss", "i": 37, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": [\"what\", \"maize\", \"varieties\", \"planted\"]\n}", "usd": 0.00032385000000000004}
+{"model": "mistral", "i": 62, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.340000000000001e-05}
+{"model": "mistral", "i": 61, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\"suitable\"]\n}\n```", "usd": 7.340000000000001e-05}
+{"model": "mistral", "i": 60, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Kilgoris\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.259999999999999e-05}
+{"model": "mistral", "i": 63, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.77e-05}
+{"model": "gptoss", "i": 38, "text": "{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00036869999999999996}
+{"model": "gptoss", "i": 41, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0003135}
+{"model": "mistral", "i": 73, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.340000000000001e-05}
+{"model": "llama", "i": 78, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"this season of rain\"]\n}\n```", "usd": 0.000146}
+{"model": "gptoss", "i": 40, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"recommended maize number\"]\n}", "usd": 0.0004311}
+{"model": "llama", "i": 80, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Othaya\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014575}
+{"model": "llama", "i": 81, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": [\"during the sheep season\"]\n}\n```", "usd": 0.00014835}
+{"model": "gptoss", "i": 42, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"other\": null,\n  \"county\": \"Migori\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0003939}
+{"model": "llama", "i": 84, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"this zone\"]\n}\n```", "usd": 0.00014225}
+{"model": "gptoss", "i": 43, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": [\"6213\"],\n  \"other\": [\"disappointment\"],\n  \"county\": \"Kajiado\",\n  \"needs\": []\n}", "usd": 0.0004866}
+{"model": "gptoss", "i": 44, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"other\": [],\n  \"county\": \"Nairobi County\",\n  \"needs\": [\"early\"]\n}", "usd": 0.00034859999999999996}
+{"model": "mistral", "i": 64, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Laikipia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.23e-05}
+{"model": "bielik", "i": 82, "text": "{\"asks\": \"best\", \"county\": \"Nandi\", \"needs\": [], \"else\": [\"best maize seed variety to plant in [REDACTED], Nandi County, Kenya\"]}", "usd": 8.740000000000001e-05}
+{"model": "llama", "i": 77, "text": "```\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014164999999999997}
+{"model": "llama", "i": 79, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Busia\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014685}
+{"model": "mistral", "i": 76, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisii\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.04e-05}
+{"model": "llama", "i": 90, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kericho\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014890000000000001}
+{"model": "llama", "i": 85, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"pests\"],\n  \"else\": []\n}\n```", "usd": 0.0001485}
+{"model": "llama", "i": 88, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [\"disease\", \"pests\"],\n  \"else\": []\n}\n```", "usd": 0.00014729999999999998}
+{"model": "bielik", "i": 83, "text": "{\"asks\": \"other\", \"county\": \"Tharaka-Nithi\", \"needs\": [\"high-yield\"], \"else\": [\"price\", \"availability\"]}", "usd": 8.68e-05}
+{"model": "bielik", "i": 77, "text": "{\"asks\": \"other\", \"county\": null, \"needs\": [], \"else\": [\"How many varieties of maize are there?\"]}", "usd": 7.99e-05}
+{"model": "gptoss", "i": 50, "text": "{\n  \"asks\": \"other\",\n  \"variety\": null,\n  \"county\": \"Kakamega\",\n  \"needs\": [],\n  \"else\": [\"identify healthy maize seed\"]\n}", "usd": 0.00038265}
+{"model": "bielik", "i": 85, "text": "{\"asks\": \"best\", \"county\": null, \"needs\": [\"pests\"], \"else\": [\"best maize varieties to plant in [REDACTED] that are resistant to common pests\"]}", "usd": 8.790000000000001e-05}
+{"model": "gptoss", "i": 51, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": []\n}", "usd": 0.00033045}
+{"model": "llama", "i": 91, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\"drought\"],\n  \"else\": []\n}\n```", "usd": 0.00014705}
+{"model": "mistral", "i": 78, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 6.97e-05}
+{"model": "gptoss", "i": 47, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Tana River County\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00027780000000000003}
+{"model": "gptoss", "i": 48, "text": "{\n  \"asks\": \"other\",\n  \"variety\": null,\n  \"county\": \"Kajiado\",\n  \"needs\": [],\n  \"else\": [\"identify healthy maize seed\"]\n}", "usd": 0.00029534999999999994}
+{"model": "llama", "i": 87, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Uasin Gishu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00015404999999999998}
+{"model": "llama", "i": 93, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi County\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001485}
+{"model": "llama", "i": 94, "text": "```\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014094999999999998}
+{"model": "llama", "i": 75, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kirinyaga\",\n  \"needs\": [\"feed\"],\n  \"else\": []\n}\n```", "usd": 0.00014705}
+{"model": "llama", "i": 92, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001465}
+{"model": "llama", "i": 95, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": [\"maize seed code number\"]\n}\n```", "usd": 0.00014654999999999998}
+{"model": "mistral", "i": 67, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\"suitable for cultivation\"]\n}\n```", "usd": 7.344999999999998e-05}
+{"model": "bielik", "i": 86, "text": "{\"asks\": \"choice\", \"county\": null, \"needs\": [], \"else\": [\"best\", \"maize seed\", \"planting\", \"REDACTED\"]}", "usd": 8.43e-05}
+{"model": "bielik", "i": 48, "text": "{\"asks\": \"other\", \"county\": \"Kajiado\", \"needs\": [], \"else\": [\"identify healthy maize seed\", \"planting\"]}", "usd": 8.39e-05}
+{"model": "bielik", "i": 51, "text": "{\"asks\": \"best\", \"county\": null, \"needs\": [\"early\"], \"else\": [\"maize varieties\", \"short rainy seasons\"]}", "usd": 8.189999999999998e-05}
+{"model": "bielik", "i": 42, "text": "{\"asks\": \"variety\", \"county\": \"Migori\", \"needs\": [], \"else\": [\"Ntimaru\"]}", "usd": 8.08e-05}
+{"model": "bielik", "i": 50, "text": "{\"asks\": \"other\", \"county\": \"Kakamega\", \"needs\": [], \"else\": [\"healthy maize seed\", \"planting\"]}", "usd": 8.32e-05}
+{"model": "bielik", "i": 43, "text": "{\"asks\": \"best\", \"county\": \"Ngara East\", \"needs\": [], \"else\": [\"disappointment with variety 6213 last year\"]}", "usd": 8.59e-05}
+{"model": "bielik", "i": 49, "text": "{\"asks\": \"best\", \"county\": \"Bomet\", \"needs\": [], \"else\": [\"best maize varieties to plant in [REDACTED], Bomet, Kenya\"]}", "usd": 8.560000000000001e-05}
+{"model": "bielik", "i": 41, "text": "{\"asks\": \"choice\", \"county\": \"Nyeri\", \"needs\": [], \"else\": [\"REDACTED\", \"REDACTED\", \"REDACTED\"]}", "usd": 8.78e-05}
+{"model": "mistral", "i": 68, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"is suitable where?\"]\n}\n```", "usd": 7.159999999999999e-05}
+{"model": "llama", "i": 97, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001403}
+{"model": "bielik", "i": 84, "text": "{\"asks\": \"variety\", \"county\": null, \"needs\": [], \"else\": [\"maize seed\", \"best\", \"this zone\"]}", "usd": 8.04e-05}
+{"model": "llama", "i": 82, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.0001472}
+{"model": "bielik", "i": 89, "text": "{\"asks\": \"variety\", \"county\": \"Chinga Othaya\", \"needs\": [\"early\"], \"else\": []}", "usd": 8.26e-05}
+{"model": "bielik", "i": 88, "text": "{\"asks\": \"other\", \"county\": null, \"needs\": [\"disease\", \"pests\"], \"else\": [\"manage\", \"effectively\"]}", "usd": 8.290000000000001e-05}
+{"model": "bielik", "i": 92, "text": "{\"asks\": \"best\", \"county\": \"Nandi\", \"needs\": [], \"else\": [\"Chepkatet\", \"Nandi County\", \"Kenya\"]}", "usd": 8.550000000000002e-05}
+{"model": "bielik", "i": 90, "text": "{\"asks\": \"choice\", \"county\": \"Kericho\", \"needs\": [], \"else\": [\"new\", \"suitable\", \"planting\", \"Kericho County\"]}", "usd": 8.73e-05}
+{"model": "bielik", "i": 93, "text": "{\"asks\": \"choice\", \"county\": \"Nandi County\", \"needs\": [], \"else\": [\"breed\", \"maize seed\", \"plant\", \"REDACTED\"]}", "usd": 8.65e-05}
+{"model": "bielik", "i": 87, "text": "{\"asks\": \"variety\", \"county\": \"Uasin Gishu\", \"needs\": [], \"else\": [\"maize cultivation in [REDACTED], [REDACTED], [REDACTED]\"]}", "usd": 9.27e-05}
+{"model": "llama", "i": 98, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"local suppliers\"]\n}\n```", "usd": 0.00014854999999999998}
+{"model": "llama", "i": 86, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014379999999999997}
+{"model": "bielik", "i": 95, "text": "{\"asks\": \"variety\", \"county\": null, \"needs\": [\"early\"], \"else\": [\"maize seed code number\", \"2months period\"]}", "usd": 8.240000000000001e-05}
+{"model": "mistral", "i": 79, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Busia\",\n  \"needs\": [],\n  \"else\": [\"What is the best maize variety to plant\"]\n}\n```", "usd": 7.585e-05}
+{"model": "llama", "i": 96, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": [\"current price\", \"2kg packet\", \"maize seeds\"]\n}\n```", "usd": 0.00015905000000000002}
+{"model": "mistral", "i": 69, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\"the best time to plant maize\", \"which variety will yield the highest this season\"]\n}\n```", "usd": 8.185e-05}
+{"model": "gptoss", "i": 55, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00026189999999999997}
+{"model": "bielik", "i": 97, "text": "{\"asks\": \"asks\", \"county\": null, \"needs\": [], \"else\": [\"best maize variety to plant\"]}", "usd": 7.92e-05}
+{"model": "bielik", "i": 98, "text": "{\"asks\": \"other\", \"county\": null, \"needs\": [], \"else\": [\"local suppliers in [REDACTED], [REDACTED] for these maize varieties\"]}", "usd": 8.67e-05}
+{"model": "mistral", "i": 70, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kiambu\",\n  \"needs\": [\"early\"],\n  \"else\": [\"best time to plant maize\", \"highest yield\"]\n}\n```", "usd": 7.98e-05}
+{"model": "mistral", "i": 74, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisii\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.19e-05}
+{"model": "llama", "i": 83, "text": "```\n{\n  \"asks\": \"other\",\n  \"county\": \"Tharaka-Nithi\",\n  \"needs\": [],\n  \"else\": [\"price\", \"availability\", \"high-yield\"]\n}\n```", "usd": 0.00015805}
+{"model": "llama", "i": 99, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi County\",\n  \"needs\": [],\n  \"else\": [\"the best time to plant maize\"]\n}\n```", "usd": 0.000159}
+{"model": "gptoss", "i": 53, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\"high quality\"]\n}", "usd": 0.0003795}
+{"model": "mistral", "i": 72, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.259999999999999e-05}
+{"model": "mistral", "i": 75, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kirinyaga\",\n  \"needs\": [\"feed\"],\n  \"else\": []\n}\n```", "usd": 7.235e-05}
+{"model": "mistral", "i": 80, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.125e-05}
+{"model": "bielik", "i": 96, "text": "{\"asks\": \"other\", \"county\": \"Machakos\", \"needs\": [], \"else\": [\"current price\", \"2kg packet\", \"maize seeds\", \"[REDACTED]\"]}", "usd": 8.840000000000001e-05}
+{"model": "bielik", "i": 99, "text": "{\"asks\": \"variety\", \"county\": \"Nandi County\", \"needs\": [], \"else\": [\"best time\", \"highest yield\", \"this season\"]}", "usd": 8.9e-05}
+{"model": "bielik", "i": 55, "text": "{\"asks\": \"choice\", \"county\": null, \"needs\": [], \"else\": [\"best variety of maize to plant in [REDACTED], [REDACTED]\"]}", "usd": 8.65e-05}
+{"model": "mistral", "i": 81, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Nandi\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.18e-05}
+{"model": "llama", "i": 89, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 0.0001481}
+{"model": "mistral", "i": 82, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.105e-05}
+{"model": "gptoss", "i": 45, "text": "{\n  \"asks\": \"other\",\n  \"variety\": null,\n  \"county\": \"Narok\",\n  \"needs\": [],\n  \"else\": [\"identify healthy maize seed\"]\n}", "usd": 0.00031739999999999996}
+{"model": "mistral", "i": 84, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"maize seed best for this zone\"]\n}\n```", "usd": 7.194999999999999e-05}
+{"model": "mistral", "i": 83, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Tharaka-Nithi\",\n  \"needs\": [],\n  \"else\": [\"What is the price and availability of high-yield maize seeds in Tharaka-Nithi County?\"]\n}\n```", "usd": 8.609999999999999e-05}
+{"model": "bielik", "i": 94, "text": "{\"asks\": \"variety\", \"county\": null, \"needs\": [], \"else\": [\"maize\"]}", "usd": 7.82e-05}
+{"model": "gptoss", "i": 49, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Bomet\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00026339999999999995}
+{"model": "mistral", "i": 86, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"[REDACTED]\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.195e-05}
+{"model": "mistral", "i": 87, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Uasin Gishu\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.55e-05}
+{"model": "mistral", "i": 88, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"disease\", \"pests\"],\n  \"else\": []\n}\n```", "usd": 7.245e-05}
+{"model": "mistral", "i": 77, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.785e-05}
+{"model": "mistral", "i": 85, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"[REDACTED]\",\n  \"needs\": [\"pests\"],\n  \"else\": []\n}\n```", "usd": 7.434999999999999e-05}
+{"model": "gptoss", "i": 54, "text": "{\n  \"asks\": \"other\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"kilograms of maize seeds\", \"one acre\"]\n}", "usd": 0.00039795}
+{"model": "gptoss", "i": 46, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"other\": [\"resistant to lodging\"],\n  \"county\": null,\n  \"needs\": []\n}", "usd": 0.000381}
+{"model": "bielik", "i": 78, "text": "{\"asks\": \"variety\", \"county\": null, \"needs\": [], \"else\": [\"this season of rain\"]}", "usd": 8e-05}
+{"model": "mistral", "i": 89, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nyeri\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 7.209999999999999e-05}
+{"model": "gptoss", "i": 56, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Muranga\",\n  \"needs\": [],\n  \"else\": [\"best suited for cultivation\"]\n}", "usd": 0.00039705000000000003}
+{"model": "mistral", "i": 91, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [\"drought\"],\n  \"else\": []\n}\n```", "usd": 7.18e-05}
+{"model": "mistral", "i": 92, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.075e-05}
+{"model": "mistral", "i": 90, "text": "```json\n{\n  \"asks\": \"variety\",\n  \"county\": \"Kericho\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.205e-05}
+{"model": "mistral", "i": 93, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.105e-05}
+{"model": "mistral", "i": 94, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.755e-05}
+{"model": "gptoss", "i": 28, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00017444999999999998}
+{"model": "bielik", "i": 81, "text": "{\"asks\": \"variety\", \"county\": \"Nandi County\", \"needs\": [\"early\"], \"else\": [\"sheep season\"]}", "usd": 8.259999999999999e-05}
+{"model": "mistral", "i": 96, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": [\"the current price of a 2kg packet of maize seeds\"]\n}\n```", "usd": 7.965000000000001e-05}
+{"model": "mistral", "i": 95, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": []\n}\n```", "usd": 6.91e-05}
+{"model": "mistral", "i": 97, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.755e-05}
+{"model": "gptoss", "i": 58, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00033104999999999994}
+{"model": "mistral", "i": 98, "text": "```json\n{\n  \"asks\": \"other\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"Can you recommend any local suppliers in REDACTED, REDACTED for these maize varieties?\"]\n}\n```", "usd": 8.125e-05}
+{"model": "mistral", "i": 99, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.36e-05}
+{"model": "mistral", "i": 65, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 7.340000000000001e-05}
+{"model": "gptoss", "i": 26, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\"current humidity levels\"]\n}", "usd": 0.00029985}
+{"model": "bielik", "i": 91, "text": "{\"asks\": \"variety\", \"county\": \"Nandi Hills\", \"needs\": [\"drought\"], \"else\": [\"specific examples\", \"suitable\"]}", "usd": 8.410000000000001e-05}
+{"model": "gptoss", "i": 19, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Meru\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0003555}
+{"model": "llama", "i": 76, "text": "```\n{\n  \"asks\": \"choice\",\n  \"county\": \"Kisii\",\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 0.00014504999999999997}
+{"model": "mistral", "i": 71, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": [\"suitable\"]\n}\n```", "usd": 7.235e-05}
+{"model": "gptoss", "i": 57, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kwale\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00034724999999999996}
+{"model": "gptoss", "i": 20, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi County\",\n  \"needs\": [],\n  \"else\": [\n    \"Which maize variety is best suited for cultivation\"\n  ]\n}", "usd": 0.00037095}
+{"model": "gptoss", "i": 59, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Murang'a\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}", "usd": 0.00032415}
+{"model": "gptoss", "i": 60, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": [],\n  \"county\": \"Narok\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0002967}
+{"model": "gptoss", "i": 67, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00020280000000000002}
+{"model": "gptoss", "i": 62, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": [\"type of seeds\"]\n}", "usd": 0.00034229999999999997}
+{"model": "gptoss", "i": 63, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00030284999999999996}
+{"model": "gptoss", "i": 64, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Laikipia\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0002739}
+{"model": "gptoss", "i": 66, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0002397}
+{"model": "gptoss", "i": 71, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nairobi\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0002244}
+{"model": "gptoss", "i": 65, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": [\"best time to plant\"]\n}", "usd": 0.0004155}
+{"model": "gptoss", "i": 72, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}", "usd": 0.00026415}
+{"model": "gptoss", "i": 73, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00026115}
+{"model": "gptoss", "i": 70, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kiambu\",\n  \"needs\": [],\n  \"else\": [\"best time to plant\"]\n}", "usd": 0.000384}
+{"model": "mistral", "i": 66, "text": "```json\n{\n  \"asks\": \"choice\",\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}\n```", "usd": 6.755e-05}
+{"model": "gptoss", "i": 61, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"other\": null,\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0006297}
+{"model": "gptoss", "i": 68, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"suitable\", \"where\"]\n}", "usd": 0.00042015}
+{"model": "gptoss", "i": 69, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nakuru\",\n  \"needs\": [],\n  \"else\": [\"best time to plant maize\"]\n}", "usd": 0.00042239999999999997}
+{"model": "gptoss", "i": 75, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kirinyaga\",\n  \"needs\": [\"feed\"],\n  \"else\": []\n}", "usd": 0.0003966}
+{"model": "gptoss", "i": 52, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kitui\",\n  \"needs\": [],\n  \"else\": [\"April\"]\n}", "usd": 0.00045105}
+{"model": "gptoss", "i": 76, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kisii\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00040229999999999997}
+{"model": "gptoss", "i": 79, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Busia\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00024255000000000001}
+{"model": "gptoss", "i": 74, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kisii\",\n  \"needs\": [],\n  \"else\": [\"best time to plant maize\"]\n}", "usd": 0.00045660000000000004}
+{"model": "gptoss", "i": 84, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0001965}
+{"model": "gptoss", "i": 78, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00032534999999999997}
+{"model": "gptoss", "i": 82, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"other\": [],\n  \"county\": \"Nandi\",\n  \"needs\": []\n}", "usd": 0.0002577}
+{"model": "gptoss", "i": 86, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.000195}
+{"model": "gptoss", "i": 83, "text": "{\n  \"asks\": \"other\",\n  \"variety\": null,\n  \"county\": \"Tharaka-Nithi\",\n  \"needs\": [],\n  \"else\": [\"price\", \"availability\"]\n}", "usd": 0.00029414999999999997}
+{"model": "gptoss", "i": 80, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyeri\",\n  \"needs\": [],\n  \"else\": [\"perform well\"]\n}", "usd": 0.0003852}
+{"model": "gptoss", "i": 77, "text": "{\n  \"asks\": \"variety\",\n  \"variety\": null,\n  \"other\": [],\n  \"county\": null,\n  \"needs\": []\n}", "usd": 0.0005196}
+{"model": "gptoss", "i": 81, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi County\",\n  \"needs\": [],\n  \"else\": [\"sheep season\"]\n}", "usd": 0.0003714}
+{"model": "gptoss", "i": 89, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nyeri\",\n  \"needs\": [\"early\"],\n  \"else\": []\n}", "usd": 0.0002751}
+{"model": "gptoss", "i": 90, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Kericho\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00026054999999999996}
+{"model": "gptoss", "i": 92, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00022064999999999997}
+{"model": "gptoss", "i": 85, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [\"pests\"],\n  \"else\": []\n}", "usd": 0.0003657}
+{"model": "gptoss", "i": 97, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0002181}
+{"model": "gptoss", "i": 93, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0002937}
+{"model": "gptoss", "i": 88, "text": "{\n  \"asks\": \"other\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [\"pests\", \"disease\"],\n  \"else\": [\"manage\", \"effectively\"]\n}", "usd": 0.00042075}
+{"model": "gptoss", "i": 96, "text": "{\n  \"asks\": \"other\",\n  \"variety\": null,\n  \"county\": \"Machakos\",\n  \"needs\": [],\n  \"else\": [\"current price\", \"2kg packet of maize seeds\"]\n}", "usd": 0.0002796}
+{"model": "gptoss", "i": 98, "text": "{\n  \"asks\": \"other\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": [\"recommend any local suppliers\"]\n}", "usd": 0.0002382}
+{"model": "gptoss", "i": 91, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Nandi\",\n  \"needs\": [\"drought\"],\n  \"else\": [\"specific examples\"]\n}", "usd": 0.00043139999999999997}
+{"model": "gptoss", "i": 95, "text": "{\n  \"asks\": \"other\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [\"early\"],\n  \"else\": [\"maize seed code number\"]\n}", "usd": 0.00036314999999999996}
+{"model": "gptoss", "i": 94, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": null,\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.00038835}
+{"model": "gptoss", "i": 99, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"other\": [\"best time to plant\"],\n  \"county\": \"Nandi\",\n  \"needs\": []\n}", "usd": 0.00043125}
+{"model": "gptoss", "i": 87, "text": "{\n  \"asks\": \"choice\",\n  \"variety\": null,\n  \"county\": \"Uasin Gishu\",\n  \"needs\": [],\n  \"else\": []\n}", "usd": 0.0009094499999999999}

@@ -1,0 +1,21 @@
+{'answers': 11489, 'place known': 7604, 'a listed variety': 6665} | different questions with a known place 4452 | with a listed variety in the answer 3621 | run through the system 3617 in both 3617 | the same text in more than one place: 14 texts | records per kept question 1.85
+months of the kept questions: before February 2025 158 February 2025 70 later 3393
+why a question can be checked or not: {'service: range': 3593, 'service: names a variety, the list gives no range in metres': 28, 'system: question not about a choice, no variety named': 144, 'system, by kind: other without': 144, 'system: range': 3056, 'system, by kind: choice with varieties': 3356, 'system: names varieties, the list gives no range in metres': 408, 'system, by kind: variety with varieties': 108, 'system: no variety on the list suits most of the place': 9, 'system, by kind: choice without': 9}
+questions that can be checked for the service 3593 for the system 3056 for both 3033
+both sides, ranges widened by 0 m, limit 50%               service  2453 of 3033 (80.9%) | system   150 (4.9%)
+both sides, ranges widened by 100 m, limit 50%             service  2100 of 3033 (69.2%) | system    79 (2.6%)
+both, only the county known, ranges widened by 0 m, limit 50% service  2090 of 2567 (81.4%) | system   142 (5.5%)
+both, only the county known, ranges widened by 100 m, limit 50% service  1826 of 2567 (71.1%) | system    79 (3.1%)
+both, ward or sub-county named, ranges widened by 0 m, limit 50% service   363 of 466 (77.9%) | system     8 (1.7%)
+both, ward or sub-county named, ranges widened by 100 m, limit 50% service   274 of 466 (58.8%) | system     0 (0.0%)
+both sides, the first variety with a range only            service   771 of 3033 (25.4%) | system    79 (2.6%)
+both sides, original ranges, limit 80%                     service  2835 of 3033 (93.5%) | system  1433 (47.2%)
+both sides, widened by 100 m, limit 80%                    service  2492 of 3033 (82.2%) | system   246 (8.1%)
+both sides, fails for more than nine in ten                service  1259 of 3033 (41.5%) | system     0 (0.0%)
+own side, limit 50%, widened: service: 2559 of 3593 system: 79 of 3056 | original ranges: service: 2960 system: 156
+every named variety fails (service), both sides: 397
+varieties with a range per question, service 2.89 system 2.81
+share of named varieties that fail: service 3159 of 8763
+{('answers that name varieties whose range holds for less than 80%, for at least half', False): 2017, ('answers that name varieties whose range holds for less than 80%, for at least half', True): 1447}
+names without a range in metres in the answers of the system: 1640 of 10242
+the three most named: [('KALZm-H5-301', 1899), ('FS 787', 1871), ('DKC97-09', 1521)] at least one of them in 2184 only them in 1298 of 3464
